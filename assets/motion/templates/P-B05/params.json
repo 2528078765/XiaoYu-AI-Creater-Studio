@@ -1,0 +1,59 @@
+{
+  "name": "P-B05 两类需求翻卡",
+  "type": "motion-graphic",
+  "width": 600,
+  "height": 525,
+  "fps": 60,
+  "frames": 805,
+  "seconds": 13.416666666666666,
+  "properties": [
+    {
+      "key": "font",
+      "label": "font",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "accent",
+      "label": "accent",
+      "defaultValue": "#ed6327",
+      "type": "color"
+    },
+    {
+      "key": "ink",
+      "label": "ink",
+      "defaultValue": "#161d28",
+      "type": "color"
+    },
+    {
+      "key": "a",
+      "label": "a",
+      "defaultValue": "偶尔体验",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "b",
+      "defaultValue": "轻量使用",
+      "type": "text"
+    },
+    {
+      "key": "c",
+      "label": "c",
+      "defaultValue": "同时协作",
+      "type": "text"
+    },
+    {
+      "key": "d",
+      "label": "d",
+      "defaultValue": "多个项目",
+      "type": "text"
+    },
+    {
+      "key": "e",
+      "label": "e",
+      "defaultValue": "统一整理",
+      "type": "text"
+    }
+  ]
+}

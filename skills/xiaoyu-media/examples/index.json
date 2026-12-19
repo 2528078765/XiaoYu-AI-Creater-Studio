@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "compare",
+      "title": "转录前后差异",
+      "kind": "motion",
+      "tags": [
+        "差异",
+        "对比",
+        "对照"
+      ],
+      "path": null,
+      "license": "demo",
+      "author": "XiaoYu-AI-Creater-Studio",
+      "source": "文字示意",
+      "synthetic": true
+    },
+    {
+      "id": "waiting",
+      "title": "等待示意",
+      "kind": "b-roll",
+      "tags": [
+        "等待",
+        "过渡"
+      ],
+      "path": null,
+      "license": "demo",
+      "author": "XiaoYu-AI-Creater-Studio",
+      "source": "文字示意",
+      "synthetic": true
+    }
+  ]
+}

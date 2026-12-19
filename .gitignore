@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.xiaoyu-studio/
+.xiaoyu-local.json
+.agents/
+episodes/
+*.mp4
+!assets/b-roll/clips/B*.mp4
+*.mov
+*.wav
+*.srt
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,113 @@
+{
+  "name": "M06 本地与云端协作",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 210,
+  "seconds": 7.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "标题",
+      "type": "text",
+      "defaultValue": "点了提交，谁在算？"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "type": "text",
+      "defaultValue": "流程示意"
+    },
+    {
+      "key": "pc",
+      "label": "设备",
+      "type": "text",
+      "defaultValue": "本地电脑"
+    },
+    {
+      "key": "gpu",
+      "label": "算力",
+      "type": "text",
+      "defaultValue": "云端 GPU"
+    },
+    {
+      "key": "button",
+      "label": "按钮",
+      "type": "text",
+      "defaultValue": "提交任务"
+    },
+    {
+      "key": "sent",
+      "label": "提交反馈",
+      "type": "text",
+      "defaultValue": "已提交"
+    },
+    {
+      "key": "task",
+      "label": "任务",
+      "type": "text",
+      "defaultValue": "渲染视频"
+    },
+    {
+      "key": "received",
+      "label": "返回反馈",
+      "type": "text",
+      "defaultValue": "结果已收到"
+    },
+    {
+      "key": "clickAt",
+      "label": "点击 / 秒",
+      "type": "number",
+      "defaultValue": 0.88
+    },
+    {
+      "key": "compute",
+      "label": "运算 / 秒",
+      "type": "number",
+      "defaultValue": 2.07
+    },
+    {
+      "key": "back",
+      "label": "回传 / 秒",
+      "type": "number",
+      "defaultValue": 4.4
+    },
+    {
+      "key": "arrive",
+      "label": "到达 / 秒",
+      "type": "number",
+      "defaultValue": 5.52
+    },
+    {
+      "key": "accent",
+      "label": "重点色",
+      "type": "color",
+      "defaultValue": "#F26924"
+    },
+    {
+      "key": "ink",
+      "label": "文字",
+      "type": "color",
+      "defaultValue": "#242528"
+    },
+    {
+      "key": "bg",
+      "label": "底色",
+      "type": "color",
+      "defaultValue": "#F5F1EB"
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "type": "font",
+      "defaultValue": "Noto Sans SC"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "type": "boolean",
+      "defaultValue": false
+    }
+  ]
+}

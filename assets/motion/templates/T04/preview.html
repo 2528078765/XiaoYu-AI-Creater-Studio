@@ -1,0 +1,269 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>动态预览 · XiaoYu-AI-Creater-Studio</title>
+<style>*{box-sizing:border-box}body{margin:2% auto;max-width:1120px;padding:0 16px;font:15px system-ui;color:#272722;background:#faf8f3}header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}section{background:#eee8df;overflow:hidden;border-radius:12px}#view{transform-origin:top left;position:relative;overflow:hidden}h2{margin:0 auto 0 0}button,select,input{font:inherit;border:1px solid #deded5;border-radius:8px;padding:7px;background:white;accent-color:#cc4e11}button{cursor:pointer}#play{background:#222;color:white}#range{flex:1;min-width:110px}#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:10px}label{font-size:13px}label input,select{display:block;margin-top:4px;width:100%;height:37px}input[type=checkbox]{width:20px}footer{margin:15px 0;color:#746e63}</style>
+<header><h2 id="title"></h2><button id="reset">恢复默认</button><button id="save">保存属性 JSON</button></header>
+<section><div id="view"></div></section>
+<nav><button id="play">播放</button><input aria-label="帧" type="range" id="range" min="0"><output id="out"></output></nav>
+<div id="fields"></div><footer>离线示意 · 暖灰底衬托透明层。改动仅用于试看，导出属性可用于源模板。正式排版与节拍以宿主为准。<br>XiaoYu-AI-Creater-Studio · 原创画面 CC BY 4.0 · 播放器 MIT</footer>
+<script src="../../player.js"></script><script>
+mount({
+  "name": "T04 额度槽与双柱",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 210,
+  "seconds": 7.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "主标题",
+      "defaultValue": "同一个任务，额度用在哪？",
+      "type": "text"
+    },
+    {
+      "key": "tag",
+      "label": "口径说明",
+      "defaultValue": "数据示意",
+      "type": "text"
+    },
+    {
+      "key": "slot",
+      "label": "槽标题",
+      "defaultValue": "单次消耗",
+      "type": "text"
+    },
+    {
+      "key": "before",
+      "label": "原值说明",
+      "defaultValue": "调整前",
+      "type": "text"
+    },
+    {
+      "key": "after",
+      "label": "新值说明",
+      "defaultValue": "调整后",
+      "type": "text"
+    },
+    {
+      "key": "saved",
+      "label": "结论口径",
+      "defaultValue": "相对原用量少用",
+      "type": "text"
+    },
+    {
+      "key": "unit",
+      "label": "单位",
+      "defaultValue": "%",
+      "type": "text"
+    },
+    {
+      "key": "initial",
+      "label": "原消耗 %",
+      "type": "number",
+      "defaultValue": 100
+    },
+    {
+      "key": "final",
+      "label": "新消耗 %",
+      "type": "number",
+      "defaultValue": 20
+    },
+    {
+      "key": "showBars",
+      "label": "展示双柱",
+      "defaultValue": true,
+      "type": "boolean"
+    },
+    {
+      "key": "baseAt",
+      "label": "原消耗",
+      "type": "number",
+      "defaultValue": 0.22
+    },
+    {
+      "key": "fall",
+      "label": "下降",
+      "type": "number",
+      "defaultValue": 1.48
+    },
+    {
+      "key": "answer",
+      "label": "揭晓比例",
+      "type": "number",
+      "defaultValue": 3.12
+    },
+    {
+      "key": "bars",
+      "label": "切换双柱",
+      "type": "number",
+      "defaultValue": 4.16
+    },
+    {
+      "key": "seconds",
+      "label": "总时长（秒）",
+      "type": "number",
+      "defaultValue": 7
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "bgLight",
+      "label": "暖白底",
+      "defaultValue": "#F5F2EB",
+      "type": "color"
+    },
+    {
+      "key": "surfaceWhite",
+      "label": "白卡",
+      "defaultValue": "#FFFFFF",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream3D",
+      "label": "厚卡",
+      "defaultValue": "#EFECE6",
+      "type": "color"
+    },
+    {
+      "key": "edge",
+      "label": "纸边",
+      "defaultValue": "#C9C4BA",
+      "type": "color"
+    },
+    {
+      "key": "accentOrange",
+      "label": "强调橙",
+      "defaultValue": "#EE6B2F",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeDeep",
+      "label": "深橙",
+      "defaultValue": "#D9541E",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeSoft",
+      "label": "桃橙",
+      "defaultValue": "#FCE6DA",
+      "type": "color"
+    },
+    {
+      "key": "textDark",
+      "label": "正文",
+      "defaultValue": "#1A1C20",
+      "type": "color"
+    },
+    {
+      "key": "textMuted",
+      "label": "次要字",
+      "defaultValue": "#64605B",
+      "type": "color"
+    },
+    {
+      "key": "grid",
+      "label": "细网格",
+      "defaultValue": "#E9E5DD",
+      "type": "color"
+    },
+    {
+      "key": "shade",
+      "label": "阴影",
+      "defaultValue": "#795638",
+      "type": "color"
+    },
+    {
+      "key": "light",
+      "label": "亮面",
+      "defaultValue": "#FFB58D",
+      "type": "color"
+    },
+    {
+      "key": "question",
+      "label": "待揭晓",
+      "defaultValue": "？",
+      "type": "text"
+    }
+  ]
+}
+,(__jsx,useCurrentFrame,useVideoConfig,AbsoluteFill,spring)=>{
+
+const DEFAULTS = {
+  "title": "同一个任务，额度用在哪？",
+  "tag": "数据示意",
+  "slot": "单次消耗",
+  "before": "调整前",
+  "after": "调整后",
+  "saved": "相对原用量少用",
+  "unit": "%",
+  "initial": 100,
+  "final": 20,
+  "showBars": true,
+  "baseAt": 0.22,
+  "fall": 1.48,
+  "answer": 3.12,
+  "bars": 4.16,
+  "seconds": 7,
+  "font": "Noto Sans SC",
+  "transparentBackground": false,
+  "bgLight": "#F5F2EB",
+  "surfaceWhite": "#FFFFFF",
+  "surfaceCream3D": "#EFECE6",
+  "edge": "#C9C4BA",
+  "accentOrange": "#EE6B2F",
+  "accentOrangeDeep": "#D9541E",
+  "accentOrangeSoft": "#FCE6DA",
+  "textDark": "#1A1C20",
+  "textMuted": "#64605B",
+  "grid": "#E9E5DD",
+  "shade": "#795638",
+  "light": "#FFB58D",
+  "question": "？"
+};
+const clamp=x=>Math.min(1,Math.max(0,x));
+const rect=(left,top,width,height)=>({position:"absolute",left,top,width,height});
+const flex=(gap=0,justifyContent="center",flexDirection="row")=>({display:"flex",alignItems:"center",gap,justifyContent,flexDirection});
+const stack=(gap=0,alignItems="center")=>({...flex(gap,"center","column"),alignItems});
+function Template({item}){
+  const frame=useCurrentFrame();
+  const {fps}=useVideoConfig();
+  const props={...DEFAULTS,...item.props};
+  const time=frame / fps;
+  const t=Math.min(time,props.seconds);
+  const q=(at,d=.42)=>clamp((t-at)/d);
+  const ease=(at,d)=>1-(1-q(at,d))**3;
+  const pop=(at,d=.42,tilt=0)=>{
+    const v=q(at,d),r=1-v,s=1+0.16*r*r*(3*v-1);
+    return {opacity:clamp(v*5),transform:"translateY("+(54*r*r*r)+"px) rotate("+tilt+"deg) scale("+s+")"};
+  };
+  const {surfaceWhite:W,accentOrange:O,accentOrangeDeep:D,accentOrangeSoft:P,textDark:K,textMuted:M,edge:E}=props;
+  const paper={backgroundColor:W,borderRadius:36,boxShadow:"0 6px 0 "+props.surfaceCream3D+", 0 22px 38px "+props.shade+"1C"};
+  const type=(s,w=800,color=K)=>({fontSize:s,fontWeight:w,color,lineHeight:1.32,whiteSpace:"nowrap"});
+  const label=(str,size,width,w=800,color=K)=> {
+    const units=Array.from(String(str)).reduce((a,c)=>a+(/[ilI .]/.test(c)?.38:/[a-z0-9]/.test(c)?.67:/[A-Z]/.test(c)?.86:1.04),0);
+    return __jsx("div",{"style":type(Math.min(size,Math.floor(width/Math.max(1,units))),w,color)},(str));
+  };
+  const pill=(str,width,size=34,bg=O,fg=W)=> __jsx("div",{"style":{...flex(),width,height:size*1.85,borderRadius:99,backgroundColor:bg}},(label(str,size,width-34,800,fg)));
+  const logo=(id,size)=>__jsx("div",{"style":{width:size,height:size,borderRadius:size*.28,background:props.accentOrange,color:"white",display:"grid",placeItems:"center",fontSize:size*.6,fontWeight:800}},(id));
+  const head=(str,sub)=> __jsx("div",{"style":{...rect(142,84,1636,128),...flex(24,"space-between")}},(__jsx("div",{"style":flex(26)},(__jsx("div",{"style":{width:15,height:78,backgroundColor:O,borderRadius:8}})),(label(str,84,1170,900)))),(pill(sub,330,32,W,D)));
+  const ground=props.transparentBackground?null:__jsx(AbsoluteFill,{"style":{backgroundColor:props.bgLight}},(__jsx("svg",{"width":1920,"height":1080},(__jsx("path",{"d":Array.from({length:30},(_,i)=>"M"+(i*72+24)+" 0v1080 M0 "+(i*72)+"h1920").join(" "),"fill":"none","stroke":props.grid,"strokeWidth":"1.4"})))));
+  const a=Math.max(1,Math.min(100,props.initial)),b=Math.max(0,Math.min(a,props.final));
+  const n=Math.round(a-(a-b)*ease(props.fall,1.1)),cut=Math.round(100*(a-b)/a);
+  const flip=props.showBars?ease(props.bars,.62):0;
+  const scene=__jsx("",{},(head(props.title,props.tag)),(__jsx("div",{"style":{...rect(142,274,1636,606),...paper,...pop(props.baseAt,.48)}},(__jsx("div",{"style":{...rect(976,78,2,450),backgroundColor:props.surfaceCream3D}})),(__jsx("div",{"style":{...rect(62,0,850,606),...stack(42),opacity:1-clamp(flip*2.3),transform:"translateX("+(-flip*80)+"px)"}},(__jsx("div",{"style":{...flex(48,"space-between"),width:815}},(label(props.slot,53,450,800)),(label(n+props.unit,102,315,900,O)))),(__jsx("div",{"style":{width:820,height:96,borderRadius:26,backgroundColor:props.surfaceCream3D,position:"relative"}},(__jsx("div",{"style":{...rect(0,0,8.2*n,96),backgroundColor:O,borderRadius:Math.min(26,4*n)}})),(Array.from({length:9},(_,j)=>__jsx("div",{"key":j,"style":{...rect(82*(j+1)-2,0,4,96),backgroundColor:W}}))))),(__jsx("div",{"style":{width:820,...flex(0,"space-between"),opacity:ease(props.fall,.24)}},(label(props.before+"  "+a+props.unit,37,380,700,M)),(label(props.after+"  "+n+props.unit,37,380,700,D)))))),(__jsx("div",{"style":{...rect(65,12,830,568),opacity:clamp((flip-.46)/.54),transform:"translateY("+(70*(1-flip))+"px)"}},(__jsx("svg",{"width":830,"height":568},(__jsx("path",{"d":"M32 470H796","stroke":E,"strokeWidth":3})),(__jsx("path",{"d":"M55 "+(444-a*3.1)+"h708","stroke":O,"strokeDasharray":"12 12","strokeWidth":3})),([a,b].map((v,i)=>{const x=121+i*369,y=470-v*3.1;return v===0?null:__jsx("g",{"key":i},(__jsx("rect",{"x":x,"y":y,"width":194,"height":470-y,"fill":i?O:props.light})),(__jsx("path",{"d":"M"+x+" "+y+"l46 -26h194l-46 26Z","fill":i?props.light:P})),(__jsx("path",{"d":"M"+(x+194)+" "+y+"l46 -26V444l-46 26Z","fill":i?D:O})))})))),([a,b].map((v,i)=>__jsx("div",{"key":i},(__jsx("div",{"style":{...rect(88+i*369,349-v*3.1,290,80),...flex()}},(label(v+props.unit,61,264,900,i?D:K)))),(__jsx("div",{"style":{...rect(88+i*369,480,290,76),...flex()}},(label(i?props.after:props.before,40,272,700,M))))))))),(__jsx("div",{"style":{...rect(990,0,625,606),...stack(14)}},(pill(props.saved,410,43,P,D)),(__jsx("div",{"style":{...flex(),height:298,...(t<props.answer?{}:pop(props.answer,.47))}},(t<props.answer?label(props.question,219,510,900,E):label(cut+props.unit,242,575,900,D)))))))));
+  return __jsx(AbsoluteFill,{"style":{fontFamily:props.font,color:K}},(ground),(scene));
+}
+
+return Template
+})
+</script></html>

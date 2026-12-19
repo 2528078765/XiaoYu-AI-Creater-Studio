@@ -1,0 +1,4 @@
+interface:
+  display_name: "XiaoYu-Say"
+  short_description: "从实际朗读和听众理解出发修改口播，保留限定词与指定句"
+  default_prompt: "用 $xiaoyu-say 只改这段念起来费劲的句子，保留指定句和事实边界。"

@@ -1,0 +1,167 @@
+{
+  "name": "T01 开场堆叠白卡",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 150,
+  "seconds": 5.0,
+  "properties": [
+    {
+      "key": "series",
+      "label": "栏目",
+      "defaultValue": "AI 实践工坊",
+      "type": "text"
+    },
+    {
+      "key": "title",
+      "label": "上行",
+      "defaultValue": "一个人",
+      "type": "text"
+    },
+    {
+      "key": "lead",
+      "label": "下行",
+      "defaultValue": "搭个 AI 团队",
+      "type": "text"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "defaultValue": "从一份需求，到一个能用的网页",
+      "type": "text"
+    },
+    {
+      "key": "a",
+      "label": "工具一",
+      "defaultValue": "策划组",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "工具二",
+      "defaultValue": "开发组",
+      "type": "text"
+    },
+    {
+      "key": "jobA",
+      "label": "分工一",
+      "defaultValue": "拆任务",
+      "type": "text"
+    },
+    {
+      "key": "jobB",
+      "label": "分工二",
+      "defaultValue": "写代码",
+      "type": "text"
+    },
+    {
+      "key": "badge",
+      "label": "卖点",
+      "defaultValue": "上手指南",
+      "type": "text"
+    },
+    {
+      "key": "payoff",
+      "label": "结论",
+      "defaultValue": "把想法做成网页",
+      "type": "text"
+    },
+    {
+      "key": "row1",
+      "label": "首行",
+      "type": "number",
+      "defaultValue": 0.45
+    },
+    {
+      "key": "row2",
+      "label": "次行",
+      "type": "number",
+      "defaultValue": 1.36
+    },
+    {
+      "key": "row3",
+      "label": "结论白卡",
+      "type": "number",
+      "defaultValue": 2.34
+    },
+    {
+      "key": "seal",
+      "label": "橙色胶囊",
+      "type": "number",
+      "defaultValue": 3.02
+    },
+    {
+      "key": "seconds",
+      "label": "总时长（秒）",
+      "type": "number",
+      "defaultValue": 5
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "bgLight",
+      "label": "暖白底",
+      "defaultValue": "#F5F2EB",
+      "type": "color"
+    },
+    {
+      "key": "surfaceWhite",
+      "label": "白卡",
+      "defaultValue": "#FFFFFF",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream3D",
+      "label": "厚卡",
+      "defaultValue": "#EFECE6",
+      "type": "color"
+    },
+    {
+      "key": "accentOrange",
+      "label": "强调橙",
+      "defaultValue": "#EE6B2F",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeDeep",
+      "label": "深橙",
+      "defaultValue": "#D9541E",
+      "type": "color"
+    },
+    {
+      "key": "textDark",
+      "label": "正文",
+      "defaultValue": "#1A1C20",
+      "type": "color"
+    },
+    {
+      "key": "textMuted",
+      "label": "次要字",
+      "defaultValue": "#64605B",
+      "type": "color"
+    },
+    {
+      "key": "grid",
+      "label": "细网格",
+      "defaultValue": "#E9E5DD",
+      "type": "color"
+    },
+    {
+      "key": "shade",
+      "label": "阴影",
+      "defaultValue": "#795638",
+      "type": "color"
+    }
+  ]
+}

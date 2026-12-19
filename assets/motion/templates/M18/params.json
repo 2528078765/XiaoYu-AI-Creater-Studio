@@ -1,0 +1,143 @@
+{
+  "name": "M18 五件成果收束",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 180,
+  "seconds": 6.0,
+  "properties": [
+    {
+      "key": "product",
+      "label": "项目",
+      "type": "text",
+      "defaultValue": "橙点随身音箱"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "type": "text",
+      "defaultValue": "虚构项目 · 示意"
+    },
+    {
+      "key": "text1",
+      "label": "产品图",
+      "type": "text",
+      "defaultValue": "产品图"
+    },
+    {
+      "key": "text2",
+      "label": "需求稿",
+      "type": "text",
+      "defaultValue": "需求稿"
+    },
+    {
+      "key": "text3",
+      "label": "详情图",
+      "type": "text",
+      "defaultValue": "详情图"
+    },
+    {
+      "key": "text4",
+      "label": "宣传片",
+      "type": "text",
+      "defaultValue": "宣传片"
+    },
+    {
+      "key": "text5",
+      "label": "官网",
+      "type": "text",
+      "defaultValue": "官网"
+    },
+    {
+      "key": "text6",
+      "label": "五件已归档",
+      "type": "text",
+      "defaultValue": "五件已归档"
+    },
+    {
+      "key": "beat1",
+      "label": "动作 1（秒）",
+      "type": "number",
+      "defaultValue": 0.32,
+      "min": 0,
+      "max": 6,
+      "step": 0.01
+    },
+    {
+      "key": "beat2",
+      "label": "动作 2（秒）",
+      "type": "number",
+      "defaultValue": 1.26,
+      "min": 0,
+      "max": 6,
+      "step": 0.01
+    },
+    {
+      "key": "beat3",
+      "label": "动作 3（秒）",
+      "type": "number",
+      "defaultValue": 3.84,
+      "min": 0,
+      "max": 6,
+      "step": 0.01
+    },
+    {
+      "key": "beat4",
+      "label": "动作 4（秒）",
+      "type": "number",
+      "defaultValue": 4.65,
+      "min": 0,
+      "max": 6,
+      "step": 0.01
+    },
+    {
+      "key": "beat5",
+      "label": "动作 5（秒）",
+      "type": "number",
+      "defaultValue": 5.1,
+      "min": 0,
+      "max": 6,
+      "step": 0.01
+    },
+    {
+      "key": "zoom",
+      "label": "主体缩放",
+      "type": "number",
+      "defaultValue": 1,
+      "min": 0.6,
+      "max": 1.05,
+      "step": 0.01
+    },
+    {
+      "key": "accent",
+      "label": "强调色",
+      "type": "color",
+      "defaultValue": "#ed6424"
+    },
+    {
+      "key": "ink",
+      "label": "字色",
+      "type": "color",
+      "defaultValue": "#24272b"
+    },
+    {
+      "key": "paper",
+      "label": "纸色",
+      "type": "color",
+      "defaultValue": "#f7f3ea"
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "type": "font",
+      "defaultValue": "Noto Sans SC"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "type": "boolean",
+      "defaultValue": false
+    }
+  ]
+}

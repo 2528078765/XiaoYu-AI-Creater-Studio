@@ -1,0 +1,143 @@
+{
+  "name": "M07 共享容量分配",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 210,
+  "seconds": 7.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "标题",
+      "type": "text",
+      "defaultValue": "加一个文件，还剩多少空间？"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "type": "text",
+      "defaultValue": "共享容量示意"
+    },
+    {
+      "key": "total",
+      "label": "总容量",
+      "type": "number",
+      "defaultValue": 120
+    },
+    {
+      "key": "photo",
+      "label": "图像容量",
+      "type": "number",
+      "defaultValue": 29
+    },
+    {
+      "key": "video",
+      "label": "视频容量",
+      "type": "number",
+      "defaultValue": 42
+    },
+    {
+      "key": "other",
+      "label": "其他容量",
+      "type": "number",
+      "defaultValue": 18
+    },
+    {
+      "key": "file",
+      "label": "新增视频",
+      "type": "number",
+      "defaultValue": 16
+    },
+    {
+      "key": "unit",
+      "label": "单位",
+      "type": "text",
+      "defaultValue": "GB"
+    },
+    {
+      "key": "a1",
+      "label": "分类一",
+      "type": "text",
+      "defaultValue": "图像"
+    },
+    {
+      "key": "a2",
+      "label": "分类二",
+      "type": "text",
+      "defaultValue": "视频"
+    },
+    {
+      "key": "a3",
+      "label": "分类三",
+      "type": "text",
+      "defaultValue": "其他"
+    },
+    {
+      "key": "free",
+      "label": "余量",
+      "type": "text",
+      "defaultValue": "可用"
+    },
+    {
+      "key": "fail",
+      "label": "放不下",
+      "type": "text",
+      "defaultValue": "空间不足"
+    },
+    {
+      "key": "split",
+      "label": "分区 / 秒",
+      "type": "number",
+      "defaultValue": 0.38
+    },
+    {
+      "key": "drop",
+      "label": "文件投入 / 秒",
+      "type": "number",
+      "defaultValue": 2.76
+    },
+    {
+      "key": "merge",
+      "label": "入库 / 秒",
+      "type": "number",
+      "defaultValue": 3.8
+    },
+    {
+      "key": "sum",
+      "label": "余量确认 / 秒",
+      "type": "number",
+      "defaultValue": 5.15
+    },
+    {
+      "key": "accent",
+      "label": "重点色",
+      "type": "color",
+      "defaultValue": "#F26924"
+    },
+    {
+      "key": "ink",
+      "label": "文字",
+      "type": "color",
+      "defaultValue": "#242528"
+    },
+    {
+      "key": "bg",
+      "label": "底色",
+      "type": "color",
+      "defaultValue": "#F5F1EB"
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "type": "font",
+      "defaultValue": "Noto Sans SC"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "type": "boolean",
+      "defaultValue": false
+    }
+  ]
+}

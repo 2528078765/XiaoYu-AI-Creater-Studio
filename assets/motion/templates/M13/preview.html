@@ -1,0 +1,172 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>动态预览 · XiaoYu-AI-Creater-Studio</title>
+<style>*{box-sizing:border-box}body{margin:2% auto;max-width:1120px;padding:0 16px;font:15px system-ui;color:#272722;background:#faf8f3}header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}section{background:#eee8df;overflow:hidden;border-radius:12px}#view{transform-origin:top left;position:relative;overflow:hidden}h2{margin:0 auto 0 0}button,select,input{font:inherit;border:1px solid #deded5;border-radius:8px;padding:7px;background:white;accent-color:#cc4e11}button{cursor:pointer}#play{background:#222;color:white}#range{flex:1;min-width:110px}#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:10px}label{font-size:13px}label input,select{display:block;margin-top:4px;width:100%;height:37px}input[type=checkbox]{width:20px}footer{margin:15px 0;color:#746e63}</style>
+<header><h2 id="title"></h2><button id="reset">恢复默认</button><button id="save">保存属性 JSON</button></header>
+<section><div id="view"></div></section>
+<nav><button id="play">播放</button><input aria-label="帧" type="range" id="range" min="0"><output id="out"></output></nav>
+<div id="fields"></div><footer>离线示意 · 暖灰底衬托透明层。改动仅用于试看，导出属性可用于源模板。正式排版与节拍以宿主为准。<br>XiaoYu-AI-Creater-Studio · 原创画面 CC BY 4.0 · 播放器 MIT</footer>
+<script src="../../player.js"></script><script>
+mount({
+  "name": "M13 工作区边界与命名",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 180,
+  "seconds": 6.0,
+  "properties": [
+    {
+      "key": "product",
+      "label": "项目",
+      "type": "text",
+      "defaultValue": "橙点随身音箱"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "type": "text",
+      "defaultValue": "虚构项目 · 示意"
+    },
+    {
+      "key": "text1",
+      "label": "橙点随身音箱",
+      "type": "text",
+      "defaultValue": "橙点随身音箱"
+    },
+    {
+      "key": "text2",
+      "label": "工作区",
+      "type": "text",
+      "defaultValue": "工作区"
+    },
+    {
+      "key": "text3",
+      "label": "项目文件夹",
+      "type": "text",
+      "defaultValue": "项目文件夹"
+    },
+    {
+      "key": "text4",
+      "label": "素材草稿",
+      "type": "text",
+      "defaultValue": "素材草稿"
+    },
+    {
+      "key": "text5",
+      "label": "过往项目",
+      "type": "text",
+      "defaultValue": "过往项目"
+    },
+    {
+      "key": "beat1",
+      "label": "动作 1（秒）",
+      "type": "number",
+      "defaultValue": 0.82,
+      "min": 0,
+      "max": 6,
+      "step": 0.01
+    },
+    {
+      "key": "beat2",
+      "label": "动作 2（秒）",
+      "type": "number",
+      "defaultValue": 2,
+      "min": 0,
+      "max": 6,
+      "step": 0.01
+    },
+    {
+      "key": "beat3",
+      "label": "动作 3（秒）",
+      "type": "number",
+      "defaultValue": 3.48,
+      "min": 0,
+      "max": 6,
+      "step": 0.01
+    },
+    {
+      "key": "beat4",
+      "label": "动作 4（秒）",
+      "type": "number",
+      "defaultValue": 4.55,
+      "min": 0,
+      "max": 6,
+      "step": 0.01
+    },
+    {
+      "key": "zoom",
+      "label": "主体缩放",
+      "type": "number",
+      "defaultValue": 1,
+      "min": 0.6,
+      "max": 1.05,
+      "step": 0.01
+    },
+    {
+      "key": "accent",
+      "label": "强调色",
+      "type": "color",
+      "defaultValue": "#ed6424"
+    },
+    {
+      "key": "ink",
+      "label": "字色",
+      "type": "color",
+      "defaultValue": "#24272b"
+    },
+    {
+      "key": "paper",
+      "label": "纸色",
+      "type": "color",
+      "defaultValue": "#f7f3ea"
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "type": "font",
+      "defaultValue": "Noto Sans SC"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "type": "boolean",
+      "defaultValue": false
+    }
+  ]
+}
+,(__jsx,useCurrentFrame,useVideoConfig,AbsoluteFill,spring)=>{
+function Template({item}){
+ const frame=useCurrentFrame(),{fps}=useVideoConfig(),t=frame/fps;
+ const p=item.props,A=p.accent,D=p.ink,W='#ffffff',L='#e3dbd0',P='#ffe6d0',M='#746c64';
+ const B=[p.beat1,p.beat2,p.beat3,p.beat4],T=[p.text1,p.text2,p.text3,p.text4,p.text5];
+ const clamp=x=>Math.min(1,Math.max(0,x)),e=(a,d=.52)=>1-(1-clamp((t-a)/d))**3,u=(a,d=.7)=>{let n=clamp((t-a)/d);return n*n*(3-2*n)},mix=(a,b,s)=>a+(b-a)*s;
+ const g=(x,y,s,c,o=1,r=0)=>__jsx("g",{"transform":'translate('+x+' '+y+') rotate('+r+') scale('+s+')',"opacity":clamp(o)},(c));
+ const rect=(x,y,w,h,r,f,b='none',z=2)=>__jsx("rect",{"x":x-w/2,"y":y-h/2,"width":w,"height":h,"rx":r,"fill":f,"stroke":b,"strokeWidth":z});
+ const dot=(x,y,r,c=A)=>__jsx("circle",{"cx":x,"cy":y,"r":r,"fill":c});
+ const line=(d,c=A,z=7,dash='none')=>__jsx("path",{"d":d,"fill":"none","stroke":c,"strokeWidth":z,"strokeLinecap":"round","strokeLinejoin":"round","strokeDasharray":dash});
+ const txt=(x,y,v,size=48,w=460,c=D)=>__jsx("text",{"x":x,"y":y+size*.34,"textAnchor":"middle","fill":c,"fontFamily":p.font,"style":{fontFamily:p.font},"fontWeight":"700","fontSize":Math.min(size,w/Math.max(1,String(v).length))},(v));
+ const panel=(x,y,w,h,r=32,f='url(#ivory)',b=L)=>__jsx("g",{},([5,12,20,29].map(n=>__jsx("rect",{"x":x-w/2-n/3,"y":y-h/2+n,"width":w+n*2/3,"height":h,"rx":r+n/3,"fill":"#6b4825","opacity":.034}))),(rect(x,y+7,w,h,r,'#d8cfc2')),(rect(x,y,w,h,r,f,b,3)));
+ const tag=(x,y,v,w=280,h=84,hot=false)=>__jsx("g",{},(rect(x,y,w,h,h/2,hot?A:W,hot?A:L,3)),(txt(x,y,v,h*.55,w-32,hot?W:D)));
+ const tick=(x,y,s=1)=>g(x,y,s,__jsx("g",{},(dot(0,0,37)),(line('M-16 0 L-4 13 18 -13',W,9))));
+ const pen=__jsx("g",{},(__jsx("path",{"d":"M-84 82 L-55 -39 39 -78 79 -38 42 56Z","fill":A})),(line('M-77 75 L-4 1',W,11)),(dot(0,0,22,W)),(line('M42 -93 L96 -39',D,16)));
+ const role=(i,x,y,s=1,o=1,r=0)=>g(x,y,s,__jsx("g",{},(panel(0,0,268,268,74)),(i===0?pen:__jsx("g",{},(i===1?__jsx("g",{},(rect(0,0,173,143,19,A)),(dot(42,-30,17,W)),(__jsx("path",{"d":"M-70 50L-23 -21 12 19 32 -2 70 50Z","fill":W}))):line("M-35 -46L-80 0 -35 46 M35 -46L80 0 35 46 M17 -61L-17 61",A,15))))),o,r);
+ const folder=(x,y,s)=>g(x,y,s,__jsx("g",{},(__jsx("path",{"fill":"#cd521b","d":"M-126 70V-79Q-126 -99 -105 -99H-35L-6 -70H105Q126 -70 126 -50V70Z"})),(rect(0,0,220,110,10,W)),(__jsx("path",{"fill":A,"d":"M-123 75L-142 -27Q-145 -45 -125 -45H125Q145 -45 142 -27L123 75Q120 92 100 92H-100Q-120 92 -123 75Z"})),(rect(0,12,64,10,5,W))));
+ const cursor=(x,y,s=1)=>g(x,y,s,__jsx("path",{"d":"M0 0L8 95 31 71 56 113 76 100 51 59 86 53Z","fill":D,"stroke":W,"strokeWidth":"6"}));
+ const windowBox=(x,y,w,h)=>__jsx("g",{},(panel(x,y,w,h,36,W)),([0,1,2].map(i=>dot(x-w/2+45+i*31,y-h/2+36,10,i?L:A))),(rect(x,y-h/2+71,w,3,0,L)));
+
+ // Original illustrations. Each file retains its identity as it travels.
+ const speaker=(x,y,s=1,r=0)=>g(x,y,s,__jsx("g",{},(__jsx("ellipse",{"cx":"0","cy":"104","rx":"151","ry":"22","fill":"#6a4926","opacity":".12"})),(line('M98 -46C226 -152 217 8 138 57',A,17)),(rect(0,0,306,200,64,'url(#metal)')),(rect(-7,-8,297,189,60,'url(#ivory)','#d6d1c7',4)),(rect(-37,-7,188,151,48,'url(#metal)','#b3ada3',3)),(Array.from({length:10},(_,i)=>Array.from({length:13},(_,j)=>Math.abs(i-4.5)+Math.abs(j-6)<9.8?dot(-115+j*13+(i%2)*4,-65+i*13,3.7,'#565450'):null))),(dot(96,-42,24,'#c85422')),(dot(95,-45,22)),(line('M95 -54v18 M86 -45h18',W,4)),(dot(95,14,6,D)),(dot(95,38,6,L))),1,r);
+ const file=(i,x,y,s=1,o=1,r=0)=>g(x,y,s,__jsx("g",{},(panel(0,0,242,262,26,W)),(i===0?__jsx("g",{},(rect(-35,-87,118,16,6,A)),([140,182,155,171,104].map((w,j)=>rect(-91+w/2,-34+j*29,w,10,5,j===0?D:L)))):
+ i===1?__jsx("g",{},(dot(0,0,100,P)),(speaker(-6,0,.58,-14))):
+ i===2?__jsx("g",{},(rect(0,0,208,226,14,P)),(speaker(-4,-12,.56)),(dot(0,35,44)),(__jsx("path",{"d":"M-12 12L24 35 -12 57Z","fill":W})),(rect(0,96,178,6,3,W))):
+ i===3?__jsx("g",{},([0,1,2].map(j=>dot(-88+j*17,-99,5,j===0?A:L))),(rect(0,-71,210,3,0,L)),(speaker(-46,-7,.32)),(rect(57,-16,72,13,5,D)),(rect(53,8,64,8,4,L)),(rect(0,76,126,32,16,A))):
+ __jsx("g",{},(rect(0,-50,206,127,12,P)),(speaker(0,-49,.43,5)),([192,167,127].map((w,j)=>rect(-96+w/2,40+j*29,w,12,5,j?L:D)))))),o,r);
+ function scene(){
+const a=e(B[0]-.68,.88),b=clamp((t-B[1]+.32)/.72),c=u(B[2]-.68,.75),d=e(B[3]-.78,.84);
+ return __jsx("g",{},(g(960,542,1,__jsx("g",{},(windowBox(0,0,1330,715)),(txt(0,-320,T[2],38,420)),([T[3],T[0],T[4]].map((v,i)=>g(0,-172+i*201,1,__jsx("g",{},(rect(0,0,1160,159,23,i===1?P:'#f8f6f2',i===1?A:W,4)),(folder(-428,0,.5)),(txt(0,0,v,52,610))),i===1?d:1)))),c)),(g(960-428*c,564+7*c,1-.85*c,__jsx("g",{},(rect(0,0,1170,611,42,W)),(__jsx("rect",{"x":"-585","y":"-306","width":"1170","height":"612","rx":"42","stroke":A,"fill":"none","strokeWidth":"8","strokeDasharray":3564*a+' 3800'})),(g(0,0,1,tag(0,-300,T[1],300,87,true),1-c)),(folder(0,-59+59*c,1.21+2.05*c)),(g(0,0,1,txt(0,179,T[0].slice(0,Math.ceil(b*T[0].length)),72,953),1-c))),1-d)),(cursor(1510-705*d,882-284*d,1.26-.23*d)))
+ }
+ return __jsx("svg",{"width":"1920","height":"1080","viewBox":"0 0 1920 1080"},(__jsx("defs",{},(__jsx("linearGradient",{"id":"ivory","x1":"0%","y1":"0%","x2":"70%","y2":"100%"},(__jsx("stop",{"offset":"0%","stopColor":"#fff"})),(__jsx("stop",{"offset":"100%","stopColor":"#f6f2eb"})))),(__jsx("radialGradient",{"id":"base"},(__jsx("stop",{"offset":"0%","stopColor":W})),(__jsx("stop",{"offset":"100%","stopColor":p.paper})))),(__jsx("linearGradient",{"id":"metal"},(__jsx("stop",{"offset":"0%","stopColor":"#64625e"})),(__jsx("stop",{"offset":"48%","stopColor":"#dfddd5"})),(__jsx("stop",{"offset":"100%","stopColor":"#88857e"})))))),(!p.transparentBackground&&rect(960,540,1920,1080,0,'url(#base)')),(g(960,540,p.zoom,g(-960,-540,1,scene()))),(dot(97,87,12)),(txt(300,86,p.product,35,350)),(txt(1685,86,p.note,32,330,M)))
+}
+
+return Template
+})
+</script></html>

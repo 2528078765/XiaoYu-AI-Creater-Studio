@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><title>选题分工 · 三种剪法</title>
+<style>body{font:16px 'Microsoft YaHei';background:#fbf7f2;color:#35271d;max-width:1100px;margin:32px auto}canvas{display:block;width:100%;box-shadow:0 10px 30px #80440018}nav,.transport,.line{display:flex;gap:16px;align-items:center;margin:20px 0}input{flex:1;accent-color:#dc561d}button{background:#fff;border:1px solid #efcfb4;color:#933b18;border-radius:9px;font:inherit;padding:10px 18px;cursor:pointer}b{margin-right:10px}button[aria-pressed=true]{background:#cc490e;color:white}strong{color:#ac4012}</style>
+<h1>一份任务，两个 AI</h1>原创示意 · 每种 12 秒 · 空格暂停，A / B / C 切换<nav id="nav"><button aria-pressed="true"><b>A</b>图解推演</button><button aria-pressed="false"><b>B</b>任务动效</button><button aria-pressed="false"><b>C</b>界面特写</button></nav>
+<section><canvas width="1280" height="720" id="film" aria-label="分给两个 AI 的选题任务"></canvas>
+<div class="transport"><button id="play">暂停</button><input id="timeline" type="range" min="0" max="12" step=".01" value="0" aria-label="进度"><time id="counter"></time><button id="reset">重播</button></div></section>
+<div class="line"><strong id="tag"></strong><p id="note"></p></div>
+<script>const $=x=>document.getElementById(x),ctx=$('film').getContext('2d'),g=ctx,pi=Math.PI,ink='#212421',red='#cf490e',blue='#ae4b15',mint='#d3571e',white='#fff';
+let t=0,mode=0,playing=true;
+const font='MiSans,"Microsoft YaHei",sans-serif',heavy='"Noto Sans SC Black","Microsoft YaHei",sans-serif',mono='Consolas,monospace';
+function setFont(sz,wt=600,f=font){g.font=wt+' '+sz+'px '+f}
+function tx(s,x,y,sz,c=ink,w=650,a='center',f=font){setFont(sz,w,f);g.fillStyle=c;g.textAlign=a;g.textBaseline='middle';g.fillText(s,x,y)}
+function box(x,y,w,h,r,c,b='',l=2){g.beginPath();g.roundRect(x,y,w,h,r);if(c){g.fillStyle=c;g.fill()}if(b){g.strokeStyle=b;g.lineWidth=l;g.stroke()}}
+function pen(x,y,X,Y,c=ink,l=3){g.strokeStyle=c;g.lineWidth=l;g.beginPath();g.moveTo(x,y);g.lineTo(X,Y);g.stroke()}
+function dot(x,y,r,c){g.fillStyle=c;g.beginPath();g.arc(x,y,r,0,2*pi);g.fill()}
+function group(x,y,sc,rot,alpha,fn){if(alpha<=0)return;g.save();g.globalAlpha*=Math.min(alpha,1);g.translate(x,y);g.rotate(rot);g.scale(sc,sc);fn();g.restore()}
+const clamp=v=>Math.max(0,Math.min(1,v)),p=(at,len=.55)=>clamp((t-at)/len),out=(at,len)=>1-Math.pow(1-p(at,len),3),ease=(at,len)=>.5-.5*Math.cos(pi*p(at,len));
+function cast(x,y,w,h,r,c,alpha=.13){g.save();g.shadowBlur=32;g.shadowOffsetY=14;g.shadowColor='rgba(14,22,48,'+alpha+')';box(x,y,w,h,r,c);g.restore()}
+function drawPath(d,c,width,k=1){if(k<=0)return;g.save();let o=new Path2D(d);g.lineWidth=width;g.strokeStyle=c;g.setLineDash([k*1200,1500]);g.stroke(o);g.restore()}
+function check(x,y,c=ink){pen(x-10,y,x-3,y+7,c,4);pen(x-3,y+7,x+11,y-8,c,4)}
+function grid(bg,c,step=40,dots=false){box(0,0,1280,720,0,bg);for(let x=0;x<1280;x+=step){if(dots){for(let y=0;y<720;y+=step)dot(x,y,1.5,c)}else pen(x,0,x,720,c,1)}if(!dots)for(let y=0;y<720;y+=step)pen(0,y,1280,y,c,1)}
+function sym(x,y,s,id,c){group(x,y,s,0,1,()=>{if(id===0){box(-22,-24,44,48,6,'',c,4);for(let i=0;i<3;i++)pen(-12,-11+i*11,i===2?3:12,-11+i*11,c,4)}else if(id===1){box(-24,-19,48,34,10,'',c,4);pen(-9,15,-13,23,c,4);[-10,0,10].forEach(n=>dot(n,-2,2.6,c))}else{box(-26,-22,52,44,5,'',c,4);pen(-24,-8,24,-8,c,4);pen(-9,-6,-9,20,c,4)}})}
+const jobs=['拆热门标题','读用户评论'],finds=['AI 会员怎么选？','偶尔用也得付费吗？'],result='偶尔用 AI，值得开会员吗？';
+function sheet(){
+grid('#f8f5eb','#e1dbcd',30,true);let k=ease(1.08,.82),join=out(7.65,.8);
+tx('本期选题笔记',53,48,22,'#625f56',700,'left');tx('01   /   分工',1225,48,21,'#625f56',650,'right');
+group(640,311-194*k,1.46-.46*k,-.025*(1-k),1,()=>{
+box(-179,-39,367,88,10,ink);box(-184,-47,368,88,10,'#ffb969',ink,3);tx('帮我找个选题',0,-4,42,ink,900,'center',heavy);
+pen(-102,27,-102+209*out(.1,.55),22,red,4)});
+for(let i=0;i<2;i++){let s=i?1:-1,x=640+s*265,co=i?blue:red,show=out(1.84+i*.18,.58),hit=out(i?5.25:3,.45),q=out(i?5.7:3.45,.75);
+drawPath('M640 162 C640 213 '+x+' 170 '+x+' 258',ink,3.5,.27*ease(1.62,.72));if(t>2.24){pen(x,255,x-9,241,ink,3);pen(x,255,x+9,241,ink,3)}
+group(x,331+(1-show)*30,.94+.06*show,(i?.018:-.015)*show,show,()=>{
+box(-211,-65,428,145,11,'#252725');box(-216,-72,426,144,11,white,ink,3);box(-37,-87,74,24,2,'#e5d4a1c0');sym(-155,-13,.94,i,co);tx('AI 0'+(i+1),-104,-38,19,co,800,'left',mono);tx(jobs[i],-106,-4,34,ink,900,'left',heavy);
+if(hit>0){box(-111,29,288*q,29,1,i?'#ffdec1':'#ffdbbf');group(-105,44,1,0,hit,()=>tx(finds[i],0,0,25,ink,650,'left'))}
+});drawPath('M'+x+' 414 C'+x+' 481 640 439 640 488',co,4,.28*ease(7.35,.62))}
+group(640,541+15*(1-join),.9+join*.1,0,join,()=>{box(-355,-51,710,101,14,red);sym(-299,0,.83,2,'#ffe174');tx(result,35,0,39,white,800);pen(-73,31,-73+295*out(8.5,.6),29,'#ffe174',4)})}
+function flow(){
+grid('#fffdf8','#f6eadb',48);
+let shade=g.createRadialGradient(550,320,120,550,320,710);shade.addColorStop(0,'#ffffff75');shade.addColorStop(1,'#ffe5ce44');box(0,0,1280,720,0,shade);
+tx('多 AI 协作',63,60,27,ink,750,'left');tx('TASK FLOW     /     02',1216,60,18,'#765349',700,'right',mono);
+let spread=ease(.92,.96),merge=ease(7.88,.86),X=640-485*spread;
+group(X,332,1.48-.48*spread,0,1-.67*merge,()=>{
+for(let i=0;i<3;i++){g.beginPath();g.strokeStyle=['#ff852d','#f8b678','#c65a1c'][i];g.lineWidth=3.2-i*.5;let ang=i*2*pi/3+.56*t;g.arc(0,0,70+i*10,ang,ang+1.74*pi);g.stroke()}
+sym(0,0,1.15,0,'#db5812');tx('找个选题',0,124,28,ink,700)});
+for(let i=0;i<2;i++){let dy=i?99:-117,y=332+dy,co=i?'#b64509':'#cf4c10',start=i?5.25:3,appear=out(1.9+i*.12,.56),progress=ease(2.93,i?4.17:1.9),active=out(start,.35),done=out(start+1.62,.32);
+let connections=['M248 332 C336 332 278 '+y+' 398 '+y,'M776 '+y+' C879 '+y+' 822 332 947 332'];
+connections.forEach((d,j)=>{let u=ease(j?7.25:1.68,.87);drawPath(d,'#edc2a2',3,u*.22);if(u>0&&u<1){g.save();g.shadowBlur=18;g.shadowColor=co;drawPath(d,co,5,.18*u);g.restore()} else if(u===1){drawPath(d,co+'a2',3)}});
+group(587,y,.92+.08*appear,0,appear*(1-.52*merge),()=>{
+g.save();g.shadowColor=co;g.shadowBlur=(1-progress)*active*22;box(-190,-81,380,162,29,'#ffffff',active?co:'#efccb6',2.5);g.restore();
+sym(-137,-20,.83,i,co);tx(jobs[i],-88,-21,31,ink,750,'left');
+box(-153,31,302,8,4,'#f4e6d9');if(progress>0)box(-153,31,302*progress,8,4,co);
+if(done>0)group(145,-24,done,0,done,()=>{dot(0,0,18,co);check(0,0,ink)})
+});
+group(587,y+105,.97,0,done*(1-merge),()=>tx(finds[i],0,0,23,co,700))
+}
+group(1060,332,.8+.2*merge,0,out(7.85),()=>{
+g.save();g.shadowBlur=34;g.shadowColor='#ff914745';box(-112,-102,224,204,34,'#ffe0b3');g.restore();sym(0,-24,1.12,2,ink);tx('选题表',0,48,32,ink,850)});
+let z=out(8.43,.68);group(640,562+(1-z)*24,1,0,z,()=>{box(-327,-39,654,78,39,'#ffc67e');tx(result,0,0,38,ink,900,'center',heavy)})}
+function ui(){
+let bg=g.createLinearGradient(0,0,1280,720);bg.addColorStop(0,'#fff7e9');bg.addColorStop(.6,'#ffffff');bg.addColorStop(1,'#ffd6b7');box(0,0,1280,720,0,bg);
+let a=ease(1.14,1),b=ease(2.82,.6),c=ease(5.08,.6),d=ease(7.41,.75),zoom=1+.18*(b-d),shift=125*(b-2*c+d);
+group(640+shift,320-19*(b-d),zoom,0,1,()=>{
+cast(-505,-245,1010,494,23,white,.19);box(-505,-245,1010,69,[23,23,0,0],'#f9faff');['#ff7358','#ffca53','#68c89b'].forEach((c,i)=>dot(-472+i*22,-210,6,c));tx('选题工作台',0,-211,23,'#383b57',700);tx('界面示意',464,-211,17,'#686979',650,'right');pen(-505,-176,505,-176,'#e8eaf0',2);
+let yy=4-119*a;group(0,yy,1.12-.12*a,0,1,()=>{
+box(-289,-35,578,70,35,'#f5f6fc','#e2e6f3');let s='帮我找个 AI 会员相关的选题'.slice(0,Math.floor(5+18*out(0,1)));tx(s,-253,0,26,ink,700,'left');dot(250,0,24,'#dd5415');pen(250,-11,250,11,white,3);pen(250,-11,241,-2,white,3);pen(250,-11,259,-2,white,3)});
+for(let i=0;i<2;i++){let x=i?227:-227,y=30-24*d,co=i?'#ad4e12':blue,live=i?c-d:b-c,show=out(i?1.85:1.63,.5),go=out(i?5.53:3.34,.7);
+group(x,y+36*(1-show),1+.055*live,0,show*(1-.25*d),()=>{cast(-201,-82,402,164,16,white,.05+live*.14);box(-201,-82,402,164,16,'',live>.2?co:'#e2e5f2',2.2);
+box(-178,-62,39,39,9,i?'#ffeede':'#fff3ea');sym(-158,-42,.49,i,co);tx(i?'评论区提问':'热门标题',-126,-42,21,co,750,'left');tx('AI 0'+(i+1),176,-42,17,'#797e98',600,'right',mono);
+if(go<1)group(0,17,1,0,1-go,()=>{for(let j=0;j<3;j++)dot(-16+j*16,0,4,'#a2aec9')});
+if(go>0)group(0,12+10*(1-go),1,0,go,()=>{tx(finds[i],-165,0,30,'#222841',760,'left');box(-165,30,(i?273:207)*go,4,2,i?'#ffaf6c':'#fe9743')})})}
+let pop=out(7.96,.6);group(0,170,1,0,pop,()=>{box(-429,-49,858,98,13,'#bf450e');sym(-387,0,.67,2,white);tx('选题表',-347,0,23,white,650,'left');pen(-248,-26,-248,26,'#ffac75',2);tx(result,-208,0,32,white,760,'left');dot(373,0,16,'#ffe0ad');check(373,0,ink)});
+if(t>1.1&&t<8.55){let x=240-432*b+524*c-35*d,y=yy+10+171*b+114*d;group(x,y,1,0,1-ease(8,.55),()=>{drawPath('M0 0 L5 35 L13 26 L22 42 L29 38 L19 23 L32 21 Z','#fff',5);g.fillStyle='#252837';g.fill(new Path2D('M0 0 L5 35 L13 26 L22 42 L29 38 L19 23 L32 21 Z'))})}
+})}
+const captions=['我把找选题的活儿分给两个 AI','一个拆解热门标题','另一个去看评论','最后合成一张选题表'];
+const labels=['图解推演','任务动效','界面特写'],notes=['先让观众认清总任务，分支和结果依次补到同一张纸上。适合第一次解释多 Agent 分工。','同一条任务线分成两路，进度条分别亮起，结果再汇合。适合解释同时处理和交接。','镜头靠近标题和评论，最后拉回结果表。这里用虚构界面试构图，实测片应换上真实录屏。'];
+function draw(m,seconds){
+t=seconds;mode=m;g.setTransform(1,0,0,1,0,0);g.lineCap=g.lineJoin='round';[sheet,flow,ui][m]();let s=captions[t<3?0:t<5.25?1:t<7.65?2:3];
+setFont(36,650);let w=g.measureText(s).width+50;box(640-w/2,620,w,68,11,'#ffffff');tx(s,640,654,36,ink,650);$('counter').textContent=t.toFixed(1).padStart(4,'0')+' / 12 s';$('timeline').value=t}
+function choose(i){[...$('nav').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('tag').textContent='ABC'[i]+' · '+labels[i];$('note').textContent=notes[i];draw(i,t)}
+function run(val){playing=val;$('play').textContent=playing?'暂停':'播放'}
+let prev=performance.now();function tick(now){if(playing&&!document.hidden)draw(mode,(t+Math.min(.1,(now-prev)/1000))%12);prev=now;requestAnimationFrame(tick)}
+Array.from($('nav').children).forEach((b,i)=>b.onclick=()=>choose(i));$('timeline').oninput=e=>{run(false);draw(mode,+e.target.value)};
+$('play').onclick=$('film').onclick=()=>run(!playing);$('reset').onclick=()=>{draw(mode,0);run(true)};
+document.addEventListener('keydown',e=>{if(e.key===' '&&e.target===document.body){e.preventDefault();run(!playing)}if(['a','b','c'].includes(e.key.toLowerCase()))choose('abc'.indexOf(e.key.toLowerCase()))});
+choose(0);requestAnimationFrame(tick);
+</script></html>

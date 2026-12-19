@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>动态预览 · XiaoYu-AI-Creater-Studio</title>
+<style>*{box-sizing:border-box}body{margin:2% auto;max-width:1120px;padding:0 16px;font:15px system-ui;color:#272722;background:#faf8f3}header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}section{background:#eee8df;overflow:hidden;border-radius:12px}#view{transform-origin:top left;position:relative;overflow:hidden}h2{margin:0 auto 0 0}button,select,input{font:inherit;border:1px solid #deded5;border-radius:8px;padding:7px;background:white;accent-color:#cc4e11}button{cursor:pointer}#play{background:#222;color:white}#range{flex:1;min-width:110px}#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:10px}label{font-size:13px}label input,select{display:block;margin-top:4px;width:100%;height:37px}input[type=checkbox]{width:20px}footer{margin:15px 0;color:#746e63}</style>
+<header><h2 id="title"></h2><button id="reset">恢复默认</button><button id="save">保存属性 JSON</button></header>
+<section><div id="view"></div></section>
+<nav><button id="play">播放</button><input aria-label="帧" type="range" id="range" min="0"><output id="out"></output></nav>
+<div id="fields"></div><footer>离线示意 · 暖灰底衬托透明层。改动仅用于试看，导出属性可用于源模板。正式排版与节拍以宿主为准。<br>XiaoYu-AI-Creater-Studio · 原创画面 CC BY 4.0 · 播放器 MIT</footer>
+<script src="../../player.js"></script><script>
+mount({
+  "name": "P-C10 钥匙入锁提醒",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 408,
+  "seconds": 13.6,
+  "properties": []
+}
+,(__jsx,useCurrentFrame,useVideoConfig,AbsoluteFill,spring)=>{
+// 钥匙入锁提醒 ｜ 左肩提示，2.37秒移入，5.7秒落锁。改label和lead分支。
+
+const O='#F26017',T='#2F2822',S='#756252',P='#FFE8D7',B='#FFF9F1',W='#FFFFFF'
+const ac=(left,top,width,height,more={})=>({position:'absolute',left,top,width,height,...more})
+const font='Noto Sans SC'
+const c=x=>Math.max(0,Math.min(x,1)),e=x=>1-(1-c(x))**3,m=x=>c(x)**2*(3-2*c(x))
+const shade='0 18px 46px rgba(149,79,23,.13),0 3px 5px rgba(171,93,43,.08)'
+const paper={boxSizing:'border-box',border:'2px solid #F6DEC7',background:W,borderRadius:32,boxShadow:shade}
+const stage=ac(0,0,1920,1080,{fontFamily:font,color:T,overflow:'hidden',fontWeight:700,whiteSpace:'nowrap'})
+const ground={...stage,background:'radial-gradient(ellipse at 50% 32%,#FFFFFF 28%,#FFF8EF 82%,#FFEBD9 120%)'}
+const tick=(p,r=60)=> __jsx("svg",{"width":r,"height":r,"viewBox":"0 0 64 64"},(__jsx("circle",{"cx":"32","cy":"32","r":"30","fill":O})),(__jsx("path",{"d":"M16 32L27 43L48 20","fill":"none","stroke":"white","strokeWidth":"7","strokeLinecap":"round","strokeLinejoin":"round","pathLength":"1","strokeDasharray":"1","strokeDashoffset":1-c(p)})))
+
+function Template(){
+ const f=useCurrentFrame(),{fps,durationInFrames}=useVideoConfig(),t=f/fps,L=durationInFrames/fps,p=e(t/.36),z=m((L-t)/.22)
+ const label=(str,x,y,s=40,col=T,w=620)=> __jsx("div",{"style":ac(x,y,w,'auto',{fontSize:s,color:col,lineHeight:1.36})},(str))
+ const enter=(x,y,w,h,o={})=>ac(x,y+35*(1-p),w,h,{opacity:p*z,...o})
+
+ const k=e((t-.23)/.82),u=m((t-2.37)/.97),lock=m((t-5.7)/.65),seal=e((t-6.41)/.47)
+ const lead=m((t-8.91)/.54)
+ return __jsx("div",{"style":stage},(__jsx("div",{"style":enter(98,153,510,610)},(__jsx("div",{"style":ac(0,0,504,120,{...paper,transform:'rotate(-2deg)'})},(label('登录信息',27,27,46)),(label('请勿外发',264,27,46,O)))),(__jsx("div",{"style":ac(25,156,457,318,{...paper,transform:'rotate(3deg)',background:'linear-gradient(145deg,#FFFDFC,#FFECD7)'})},(__jsx("svg",{"width":"458","height":"314","strokeLinejoin":"round","strokeLinecap":"round"},(__jsx("circle",{"cx":"231","cy":"149","r":"119","fill":"white"})),(__jsx("circle",{"cx":"231","cy":"149","r":"119","fill":"none","stroke":"#F1BD8A","strokeDasharray":"4 13","strokeWidth":"4","transform":'rotate('+t*7+' 231 149)'})),(__jsx("g",{"transform":'translate('+(90+52*u)+' '+(152-152*(1-k)+22*u)+') rotate('+(-24+24*u)+') scale('+(1-.35*u)+')',"opacity":1-lock},(__jsx("path",{"d":"M99 -20H278L294 0L277 21H253V44H225V22H200V49H168V21H99Z","fill":"#FA7823"})),(__jsx("circle",{"cx":"57","cy":"0","r":"64","fill":"#FF9238"})),(__jsx("circle",{"cx":"41","cy":"0","r":"21","fill":"white"})))),(__jsx("g",{"transform":'translate(230 142) scale('+lock+')'},(__jsx("path",{"d":"M-49 6V-33A49 49 0 1 1 49 -33V8","fill":"none","stroke":"#CF580B","strokeWidth":"17","transform":'translate(0 '+(-29*(1-seal))+')'})),(__jsx("rect",{"x":"-86","y":"-13","width":"172","height":"115","rx":"23","fill":O})),(__jsx("circle",{"r":"14","cy":"33","fill":"white"})),(__jsx("path",{"d":"M0 40V67","stroke":"white","strokeWidth":"14"})))))))),(__jsx("div",{"style":ac(7,499,493,94,{...paper,fontSize:34,textAlign:'center',lineHeight:'87px',opacity:1-4*lead*(1-lead)})},(lead<.5?'验证码只供本人使用':'不要转发登录会话'))))))
+}
+
+
+return Template
+})
+</script></html>

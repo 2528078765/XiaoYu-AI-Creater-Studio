@@ -1,0 +1,233 @@
+{
+  "name": "T06 截图配置总表",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 240,
+  "seconds": 8.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "标题",
+      "defaultValue": "报名页分工清单",
+      "type": "text"
+    },
+    {
+      "key": "tag",
+      "label": "说明",
+      "defaultValue": "配置示意",
+      "type": "text"
+    },
+    {
+      "key": "keep",
+      "label": "提示",
+      "defaultValue": "截图保存",
+      "type": "text"
+    },
+    {
+      "key": "a",
+      "label": "工具一",
+      "defaultValue": "策划组",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "工具二",
+      "defaultValue": "开发组",
+      "type": "text"
+    },
+    {
+      "key": "c",
+      "label": "工具三",
+      "defaultValue": "设计组",
+      "type": "text"
+    },
+    {
+      "key": "roleA",
+      "label": "分工一",
+      "defaultValue": "统筹任务",
+      "type": "text"
+    },
+    {
+      "key": "roleB",
+      "label": "分工二",
+      "defaultValue": "编写表单",
+      "type": "text"
+    },
+    {
+      "key": "roleC",
+      "label": "分工三",
+      "defaultValue": "设计页面",
+      "type": "text"
+    },
+    {
+      "key": "lineA",
+      "label": "任务一",
+      "defaultValue": "列出报名字段",
+      "type": "text"
+    },
+    {
+      "key": "lineB",
+      "label": "任务二",
+      "defaultValue": "检查必填项",
+      "type": "text"
+    },
+    {
+      "key": "lineC",
+      "label": "任务三",
+      "defaultValue": "手机优先排版",
+      "type": "text"
+    },
+    {
+      "key": "lineD",
+      "label": "交付一",
+      "defaultValue": "约定交付格式",
+      "type": "text"
+    },
+    {
+      "key": "lineE",
+      "label": "交付二",
+      "defaultValue": "提交后显示结果",
+      "type": "text"
+    },
+    {
+      "key": "lineF",
+      "label": "交付三",
+      "defaultValue": "首屏放报名按钮",
+      "type": "text"
+    },
+    {
+      "key": "warnA",
+      "label": "提醒一",
+      "defaultValue": "别漏验收条件",
+      "type": "text"
+    },
+    {
+      "key": "warnB",
+      "label": "提醒二",
+      "defaultValue": "防止重复提交",
+      "type": "text"
+    },
+    {
+      "key": "warnC",
+      "label": "提醒三",
+      "defaultValue": "留出键盘空间",
+      "type": "text"
+    },
+    {
+      "key": "one",
+      "label": "第一列",
+      "defaultValue": 0.24,
+      "type": "number"
+    },
+    {
+      "key": "two",
+      "label": "第二列",
+      "defaultValue": 1.12,
+      "type": "number"
+    },
+    {
+      "key": "three",
+      "label": "第三列",
+      "defaultValue": 2.02,
+      "type": "number"
+    },
+    {
+      "key": "save",
+      "label": "截图提示",
+      "defaultValue": 3.28,
+      "type": "number"
+    },
+    {
+      "key": "seconds",
+      "label": "总时长（秒）",
+      "type": "number",
+      "defaultValue": 8
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "bgLight",
+      "label": "暖白底",
+      "defaultValue": "#F5F2EB",
+      "type": "color"
+    },
+    {
+      "key": "surfaceWhite",
+      "label": "白卡",
+      "defaultValue": "#FFFFFF",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream",
+      "label": "米白",
+      "defaultValue": "#F7F6F2",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream3D",
+      "label": "厚卡",
+      "defaultValue": "#EFECE6",
+      "type": "color"
+    },
+    {
+      "key": "edge",
+      "label": "纸边",
+      "defaultValue": "#C9C4BA",
+      "type": "color"
+    },
+    {
+      "key": "accentOrange",
+      "label": "强调橙",
+      "defaultValue": "#EE6B2F",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeDeep",
+      "label": "深橙",
+      "defaultValue": "#D9541E",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeSoft",
+      "label": "桃橙",
+      "defaultValue": "#FCE6DA",
+      "type": "color"
+    },
+    {
+      "key": "textDark",
+      "label": "正文",
+      "defaultValue": "#1A1C20",
+      "type": "color"
+    },
+    {
+      "key": "textMuted",
+      "label": "次要字",
+      "defaultValue": "#64605B",
+      "type": "color"
+    },
+    {
+      "key": "grid",
+      "label": "细网格",
+      "defaultValue": "#E9E5DD",
+      "type": "color"
+    },
+    {
+      "key": "shade",
+      "label": "阴影",
+      "defaultValue": "#795638",
+      "type": "color"
+    }
+  ]
+}

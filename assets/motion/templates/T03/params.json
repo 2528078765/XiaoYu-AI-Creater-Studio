@@ -1,0 +1,179 @@
+{
+  "name": "T03 观点对比盖章",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 180,
+  "seconds": 6.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "问题",
+      "defaultValue": "让 AI 写网页，先说什么？",
+      "type": "text"
+    },
+    {
+      "key": "before",
+      "label": "旧标签",
+      "defaultValue": "以前我会说",
+      "type": "text"
+    },
+    {
+      "key": "after",
+      "label": "新标签",
+      "defaultValue": "现在我会说",
+      "type": "text"
+    },
+    {
+      "key": "a",
+      "label": "旧做法",
+      "defaultValue": "做个好看的网页",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "新做法",
+      "defaultValue": "做个报名页",
+      "type": "text"
+    },
+    {
+      "key": "x",
+      "label": "旧解释",
+      "defaultValue": "好看，究竟是哪一种？",
+      "type": "text"
+    },
+    {
+      "key": "y",
+      "label": "新解释",
+      "defaultValue": "手机打开，首屏就能报名",
+      "type": "text"
+    },
+    {
+      "key": "stamp",
+      "label": "结论",
+      "defaultValue": "说清用途",
+      "type": "text"
+    },
+    {
+      "key": "tag",
+      "label": "角标",
+      "defaultValue": "提示词示例",
+      "type": "text"
+    },
+    {
+      "key": "one",
+      "label": "旧说出现",
+      "type": "number",
+      "defaultValue": 0.2
+    },
+    {
+      "key": "gray",
+      "label": "降灰",
+      "type": "number",
+      "defaultValue": 1.32
+    },
+    {
+      "key": "strike",
+      "label": "划线",
+      "type": "number",
+      "defaultValue": 1.92
+    },
+    {
+      "key": "two",
+      "label": "新说出现",
+      "type": "number",
+      "defaultValue": 2.7
+    },
+    {
+      "key": "seal",
+      "label": "章开始落下",
+      "type": "number",
+      "defaultValue": 3.91
+    },
+    {
+      "key": "seconds",
+      "label": "总时长（秒）",
+      "type": "number",
+      "defaultValue": 6
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "bgLight",
+      "label": "暖白底",
+      "defaultValue": "#F5F2EB",
+      "type": "color"
+    },
+    {
+      "key": "surfaceWhite",
+      "label": "白卡",
+      "defaultValue": "#FFFFFF",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream3D",
+      "label": "厚卡",
+      "defaultValue": "#EFECE6",
+      "type": "color"
+    },
+    {
+      "key": "edge",
+      "label": "纸边",
+      "defaultValue": "#C9C4BA",
+      "type": "color"
+    },
+    {
+      "key": "accentOrange",
+      "label": "强调橙",
+      "defaultValue": "#EE6B2F",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeDeep",
+      "label": "深橙",
+      "defaultValue": "#D9541E",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeSoft",
+      "label": "桃橙",
+      "defaultValue": "#FCE6DA",
+      "type": "color"
+    },
+    {
+      "key": "textDark",
+      "label": "正文",
+      "defaultValue": "#1A1C20",
+      "type": "color"
+    },
+    {
+      "key": "textMuted",
+      "label": "次要字",
+      "defaultValue": "#64605B",
+      "type": "color"
+    },
+    {
+      "key": "grid",
+      "label": "细网格",
+      "defaultValue": "#E9E5DD",
+      "type": "color"
+    },
+    {
+      "key": "shade",
+      "label": "阴影",
+      "defaultValue": "#795638",
+      "type": "color"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>动态预览 · XiaoYu-AI-Creater-Studio</title>
+<style>*{box-sizing:border-box}body{margin:2% auto;max-width:1120px;padding:0 16px;font:15px system-ui;color:#272722;background:#faf8f3}header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}section{background:#eee8df;overflow:hidden;border-radius:12px}#view{transform-origin:top left;position:relative;overflow:hidden}h2{margin:0 auto 0 0}button,select,input{font:inherit;border:1px solid #deded5;border-radius:8px;padding:7px;background:white;accent-color:#cc4e11}button{cursor:pointer}#play{background:#222;color:white}#range{flex:1;min-width:110px}#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:10px}label{font-size:13px}label input,select{display:block;margin-top:4px;width:100%;height:37px}input[type=checkbox]{width:20px}footer{margin:15px 0;color:#746e63}</style>
+<header><h2 id="title"></h2><button id="reset">恢复默认</button><button id="save">保存属性 JSON</button></header>
+<section><div id="view"></div></section>
+<nav><button id="play">播放</button><input aria-label="帧" type="range" id="range" min="0"><output id="out"></output></nav>
+<div id="fields"></div><footer>离线示意 · 暖灰底衬托透明层。改动仅用于试看，导出属性可用于源模板。正式排版与节拍以宿主为准。<br>XiaoYu-AI-Creater-Studio · 原创画面 CC BY 4.0 · 播放器 MIT</footer>
+<script src="../../player.js"></script><script>
+mount({
+  "name": "P-C06 三主两辅五项概览",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 184,
+  "seconds": 6.133333333333334,
+  "properties": []
+}
+,(__jsx,useCurrentFrame,useVideoConfig,AbsoluteFill,spring)=>{
+// 三主两辅五项概览 ｜ 两拍换标题，1.8秒出片名，3.46与5.12秒依次强调下方两项。改items、标题及底栏。
+
+const photos={
+  "下载页": "",
+  "安装": "",
+  "已登录": ""
+}
+const O='#F26017',T='#2F2822',S='#756252',P='#FFE8D7',B='#FFF9F1',W='#FFFFFF'
+const ac=(left,top,width,height,more={})=>({position:'absolute',left,top,width,height,...more})
+const font='Noto Sans SC'
+const c=x=>Math.max(0,Math.min(x,1)),e=x=>1-(1-c(x))**3,m=x=>c(x)**2*(3-2*c(x))
+const shade='0 18px 46px rgba(149,79,23,.13),0 3px 5px rgba(171,93,43,.08)'
+const paper={boxSizing:'border-box',border:'2px solid #F6DEC7',background:W,borderRadius:32,boxShadow:shade}
+const stage=ac(0,0,1920,1080,{fontFamily:font,color:T,overflow:'hidden',fontWeight:700,whiteSpace:'nowrap'})
+const ground={...stage,background:'radial-gradient(ellipse at 50% 32%,#FFFFFF 28%,#FFF8EF 82%,#FFEBD9 120%)'}
+// 媒体可选。填入本次工程导入后的图片 ID，留空显示自绘示意。
+const captions={下载页:'下载',文件:'安装包',注册:'验证',已登录:'完成',首页:'首页',博客:'文章',安装:'安装',查收:'查收',验证:'等待'}
+const img=(key,x,y,w,h,other={})=>photos[key]?__jsx(Img,{"src":photos[key],"style":ac(x,y,w,h,{objectFit:'contain',borderRadius:13,...other})}):
+ __jsx("div",{"style":ac(x,y,w,h,{background:'#fff4e6',overflow:'hidden',borderRadius:15})},(__jsx("svg",{"viewBox":"0 0 320 150","width":w,"height":h},(__jsx("rect",{"x":"84","y":"6","width":"152","height":"98","rx":"14","fill":"white","stroke":"#F3CBAB","strokeWidth":"3"})),(__jsx("path",{"d":"M85 26H235","stroke":"#F3CBAB","strokeWidth":"3"})),([0,1,2].map(i=>__jsx("circle",{"key":i,"cx":97+i*11,"cy":"16","r":"3","fill":O}))),(__jsx("path",{"d":({下载页:"M160 39v38m-16-16 16 16 16-16M130 73v14h60V73",文件:"M137 43h17l8 8h22v34h-47Z",注册:"M135 63l18 16 32-34",已登录:"M135 63l18 16 32-34",安装:"M126 55h68v20h-68ZM128 65h43",查收:"M130 43h60v42h-60ZM130 43l30 23 30-23",验证:"M160 44v22l14 9M160 40a25 25 0 1 1-.1 0",首页:"M133 63l27-22 27 22M140 59v27h40V59",博客:"M133 47h54M133 64h54M133 81h32"})[key],"stroke":O,"strokeWidth":"6","fill":"none","strokeLinecap":"round","strokeLinejoin":"round"})),(__jsx("text",{"x":"160","y":"137","fontFamily":font,"fontSize":"23","fill":T,"textAnchor":"middle"},(captions[key]),(" \u00b7 \u793a\u610f"))))))
+
+const tick=(p,r=60)=> __jsx("svg",{"width":r,"height":r,"viewBox":"0 0 64 64"},(__jsx("circle",{"cx":"32","cy":"32","r":"30","fill":O})),(__jsx("path",{"d":"M16 32L27 43L48 20","fill":"none","stroke":"white","strokeWidth":"7","strokeLinecap":"round","strokeLinejoin":"round","pathLength":"1","strokeDasharray":"1","strokeDashoffset":1-c(p)})))
+
+function Template(){
+ const f=useCurrentFrame(),{fps,durationInFrames}=useVideoConfig(),t=f/fps
+ const land=e(t/.15),q=m((t-.81)/.26),title=m((t-1.8)/.36),on=m((t-3.46)/.35),tail=1-m((t-5.82)/.27)
+ const items=['下载','安装','登录']
+ return __jsx("div",{"style":{...ground,opacity:land*tail}},(__jsx("div",{"style":ac(0,30,1920,212,{overflow:'hidden',textAlign:'center',fontSize:146,color:O,letterSpacing:4,transform:'scale('+(.86+.14*land)+')'})},(__jsx("div",{"style":{...ac(0,-242*q,1920,208),opacity:1-title}},("\u5148\u9884\u89c8"))),(__jsx("div",{"style":{...ac(0,242*(1-q)-128*title,1920,208),opacity:1-title}},("\u770b\u6b65\u9aa4"))),(__jsx("div",{"style":ac(0,24+(1-title)*95,1920,176,{opacity:title,color:T,fontSize:98,letterSpacing:1})},(__jsx("span",{"style":{color:O}},("\u684c\u9762\u5e94\u7528"))),(" \u5b89\u88c5\u793a\u610f"))))),(__jsx("svg",{"width":"1920","height":"1080","style":{position:'absolute'}},(__jsx("path",{"d":"M390 591H1530","stroke":"#F1894B","strokeWidth":"6","pathLength":"1","strokeDasharray":"1","strokeDashoffset":1-e((t-.94)/.68)})))),(items.map((label,i)=>{
+ let s=i-1,b=e((t-.026-i*.067)/.34),v=e((t-1-.2*i)/.27)
+ return __jsx("div",{"key":i,"style":ac(960+s*(523+47*q)*b-255,239+75*(1-b)+19*Math.abs(s)*(1-q),510,276,{...paper,transform:'rotate('+(s*6*(1-q))+'deg) scale('+(.84+.16*b)+')',opacity:b})},(img(['下载页','安装','已登录'][i],18,13,471,246)),(__jsx("div",{"style":ac(88,300,334,102,{...paper,background:W,borderRadius:55,fontSize:56,display:'flex',alignItems:'center',justifyContent:'center',gap:14})},(__jsx("div",{"style":{display:'flex',width:62*q,opacity:q}},(tick(v,62)))),(label))))})),([0,1].map(i=>{
+ const b=e((t-.07-i*.075)/.29),strong=i?m((t-5.12)/.31):on*(1-m((t-5)/.29))
+ return __jsx("div",{"key":i,"style":ac(317+i*670,706+(1-b)*55,614,142,{...paper,display:'flex',gap:19,alignItems:'center',justifyContent:'center',opacity:b,border:'4px solid '+(strong>.1?O:'#F9DABC'),transform:'scale('+(1+.052*strong)+')'})},(__jsx("div",{"style":{height:82,width:82,background:P,borderRadius:23}},(__jsx("svg",{"width":"82","height":"82","viewBox":"0 0 82 82","fill":"none","stroke":O,"strokeWidth":"5","strokeLinecap":"round","strokeLinejoin":"round"},(i?__jsx("",{},(__jsx("rect",{"x":"10","y":"18","width":"62","height":"46","rx":"9"})),(__jsx("path",{"d":"M11 32H71M22 50H34"}))):__jsx("",{},(__jsx("circle",{"cx":"41","cy":"41","r":"30"})),(__jsx("ellipse",{"cx":"41","cy":"41","rx":"14","ry":"30"})),(__jsx("path",{"d":"M13 32H69M13 50H69"})))))))),(__jsx("div",{"style":{fontSize:61,color:T}},(i?'扩展项':'网络准备'))),(i===1&&__jsx("div",{"style":{color:'#B6480C',fontSize:38,borderRadius:16,background:P,padding:'8px 16px'}},("\u6309\u9700\u5f00\u542f"))))})))
+}
+return Template
+})
+</script></html>

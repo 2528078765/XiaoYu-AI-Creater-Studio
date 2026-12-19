@@ -1,0 +1,321 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>动态预览 · XiaoYu-AI-Creater-Studio</title>
+<style>*{box-sizing:border-box}body{margin:2% auto;max-width:1120px;padding:0 16px;font:15px system-ui;color:#272722;background:#faf8f3}header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}section{background:#eee8df;overflow:hidden;border-radius:12px}#view{transform-origin:top left;position:relative;overflow:hidden}h2{margin:0 auto 0 0}button,select,input{font:inherit;border:1px solid #deded5;border-radius:8px;padding:7px;background:white;accent-color:#cc4e11}button{cursor:pointer}#play{background:#222;color:white}#range{flex:1;min-width:110px}#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:10px}label{font-size:13px}label input,select{display:block;margin-top:4px;width:100%;height:37px}input[type=checkbox]{width:20px}footer{margin:15px 0;color:#746e63}</style>
+<header><h2 id="title"></h2><button id="reset">恢复默认</button><button id="save">保存属性 JSON</button></header>
+<section><div id="view"></div></section>
+<nav><button id="play">播放</button><input aria-label="帧" type="range" id="range" min="0"><output id="out"></output></nav>
+<div id="fields"></div><footer>离线示意 · 暖灰底衬托透明层。改动仅用于试看，导出属性可用于源模板。正式排版与节拍以宿主为准。<br>XiaoYu-AI-Creater-Studio · 原创画面 CC BY 4.0 · 播放器 MIT</footer>
+<script src="../../player.js"></script><script>
+mount({
+  "name": "T06 截图配置总表",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 240,
+  "seconds": 8.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "标题",
+      "defaultValue": "报名页分工清单",
+      "type": "text"
+    },
+    {
+      "key": "tag",
+      "label": "说明",
+      "defaultValue": "配置示意",
+      "type": "text"
+    },
+    {
+      "key": "keep",
+      "label": "提示",
+      "defaultValue": "截图保存",
+      "type": "text"
+    },
+    {
+      "key": "a",
+      "label": "工具一",
+      "defaultValue": "策划组",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "工具二",
+      "defaultValue": "开发组",
+      "type": "text"
+    },
+    {
+      "key": "c",
+      "label": "工具三",
+      "defaultValue": "设计组",
+      "type": "text"
+    },
+    {
+      "key": "roleA",
+      "label": "分工一",
+      "defaultValue": "统筹任务",
+      "type": "text"
+    },
+    {
+      "key": "roleB",
+      "label": "分工二",
+      "defaultValue": "编写表单",
+      "type": "text"
+    },
+    {
+      "key": "roleC",
+      "label": "分工三",
+      "defaultValue": "设计页面",
+      "type": "text"
+    },
+    {
+      "key": "lineA",
+      "label": "任务一",
+      "defaultValue": "列出报名字段",
+      "type": "text"
+    },
+    {
+      "key": "lineB",
+      "label": "任务二",
+      "defaultValue": "检查必填项",
+      "type": "text"
+    },
+    {
+      "key": "lineC",
+      "label": "任务三",
+      "defaultValue": "手机优先排版",
+      "type": "text"
+    },
+    {
+      "key": "lineD",
+      "label": "交付一",
+      "defaultValue": "约定交付格式",
+      "type": "text"
+    },
+    {
+      "key": "lineE",
+      "label": "交付二",
+      "defaultValue": "提交后显示结果",
+      "type": "text"
+    },
+    {
+      "key": "lineF",
+      "label": "交付三",
+      "defaultValue": "首屏放报名按钮",
+      "type": "text"
+    },
+    {
+      "key": "warnA",
+      "label": "提醒一",
+      "defaultValue": "别漏验收条件",
+      "type": "text"
+    },
+    {
+      "key": "warnB",
+      "label": "提醒二",
+      "defaultValue": "防止重复提交",
+      "type": "text"
+    },
+    {
+      "key": "warnC",
+      "label": "提醒三",
+      "defaultValue": "留出键盘空间",
+      "type": "text"
+    },
+    {
+      "key": "one",
+      "label": "第一列",
+      "defaultValue": 0.24,
+      "type": "number"
+    },
+    {
+      "key": "two",
+      "label": "第二列",
+      "defaultValue": 1.12,
+      "type": "number"
+    },
+    {
+      "key": "three",
+      "label": "第三列",
+      "defaultValue": 2.02,
+      "type": "number"
+    },
+    {
+      "key": "save",
+      "label": "截图提示",
+      "defaultValue": 3.28,
+      "type": "number"
+    },
+    {
+      "key": "seconds",
+      "label": "总时长（秒）",
+      "type": "number",
+      "defaultValue": 8
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "bgLight",
+      "label": "暖白底",
+      "defaultValue": "#F5F2EB",
+      "type": "color"
+    },
+    {
+      "key": "surfaceWhite",
+      "label": "白卡",
+      "defaultValue": "#FFFFFF",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream",
+      "label": "米白",
+      "defaultValue": "#F7F6F2",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream3D",
+      "label": "厚卡",
+      "defaultValue": "#EFECE6",
+      "type": "color"
+    },
+    {
+      "key": "edge",
+      "label": "纸边",
+      "defaultValue": "#C9C4BA",
+      "type": "color"
+    },
+    {
+      "key": "accentOrange",
+      "label": "强调橙",
+      "defaultValue": "#EE6B2F",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeDeep",
+      "label": "深橙",
+      "defaultValue": "#D9541E",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeSoft",
+      "label": "桃橙",
+      "defaultValue": "#FCE6DA",
+      "type": "color"
+    },
+    {
+      "key": "textDark",
+      "label": "正文",
+      "defaultValue": "#1A1C20",
+      "type": "color"
+    },
+    {
+      "key": "textMuted",
+      "label": "次要字",
+      "defaultValue": "#64605B",
+      "type": "color"
+    },
+    {
+      "key": "grid",
+      "label": "细网格",
+      "defaultValue": "#E9E5DD",
+      "type": "color"
+    },
+    {
+      "key": "shade",
+      "label": "阴影",
+      "defaultValue": "#795638",
+      "type": "color"
+    }
+  ]
+}
+,(__jsx,useCurrentFrame,useVideoConfig,AbsoluteFill,spring)=>{
+
+const DEFAULTS = {
+  "title": "报名页分工清单",
+  "tag": "配置示意",
+  "keep": "截图保存",
+  "a": "策划组",
+  "b": "开发组",
+  "c": "设计组",
+  "roleA": "统筹任务",
+  "roleB": "编写表单",
+  "roleC": "设计页面",
+  "lineA": "列出报名字段",
+  "lineB": "检查必填项",
+  "lineC": "手机优先排版",
+  "lineD": "约定交付格式",
+  "lineE": "提交后显示结果",
+  "lineF": "首屏放报名按钮",
+  "warnA": "别漏验收条件",
+  "warnB": "防止重复提交",
+  "warnC": "留出键盘空间",
+  "one": 0.24,
+  "two": 1.12,
+  "three": 2.02,
+  "save": 3.28,
+  "seconds": 8,
+  "font": "Noto Sans SC",
+  "transparentBackground": false,
+  "bgLight": "#F5F2EB",
+  "surfaceWhite": "#FFFFFF",
+  "surfaceCream": "#F7F6F2",
+  "surfaceCream3D": "#EFECE6",
+  "edge": "#C9C4BA",
+  "accentOrange": "#EE6B2F",
+  "accentOrangeDeep": "#D9541E",
+  "accentOrangeSoft": "#FCE6DA",
+  "textDark": "#1A1C20",
+  "textMuted": "#64605B",
+  "grid": "#E9E5DD",
+  "shade": "#795638"
+};
+const clamp=x=>Math.min(1,Math.max(0,x));
+const rect=(left,top,width,height)=>({position:"absolute",left,top,width,height});
+const flex=(gap=0,justifyContent="center",flexDirection="row")=>({display:"flex",alignItems:"center",gap,justifyContent,flexDirection});
+const stack=(gap=0,alignItems="center")=>({...flex(gap,"center","column"),alignItems});
+function Template({item}){
+  const frame=useCurrentFrame();
+  const {fps}=useVideoConfig();
+  const props={...DEFAULTS,...item.props};
+  const time=frame / fps;
+  const t=Math.min(time,props.seconds);
+  const q=(at,d=.42)=>clamp((t-at)/d);
+  const ease=(at,d)=>1-(1-q(at,d))**3;
+  const pop=(at,d=.42,tilt=0)=>{
+    const v=q(at,d),r=1-v,s=1+0.16*r*r*(3*v-1);
+    return {opacity:clamp(v*5),transform:"translateY("+(54*r*r*r)+"px) rotate("+tilt+"deg) scale("+s+")"};
+  };
+  const {surfaceWhite:W,accentOrange:O,accentOrangeDeep:D,accentOrangeSoft:P,textDark:K,textMuted:M,surfaceCream:C,edge:E}=props;
+  const paper={backgroundColor:W,borderRadius:36,boxShadow:"0 6px 0 "+props.surfaceCream3D+", 0 22px 38px "+props.shade+"1C"};
+  const type=(s,w=800,color=K)=>({fontSize:s,fontWeight:w,color,lineHeight:1.32,whiteSpace:"nowrap"});
+  const label=(str,size,width,w=800,color=K)=> {
+    const units=Array.from(String(str)).reduce((a,c)=>a+(/[ilI .]/.test(c)?.38:/[a-z0-9]/.test(c)?.67:/[A-Z]/.test(c)?.86:1.04),0);
+    return __jsx("div",{"style":type(Math.min(size,Math.floor(width/Math.max(1,units))),w,color)},(str));
+  };
+  const pill=(str,width,size=34,bg=O,fg=W)=> __jsx("div",{"style":{...flex(),width,height:size*1.85,borderRadius:99,backgroundColor:bg}},(label(str,size,width-34,800,fg)));
+  const logo=(id,size)=>__jsx("div",{"style":{width:size,height:size,borderRadius:size*.28,background:props.accentOrange,color:"white",display:"grid",placeItems:"center",fontSize:size*.6,fontWeight:800}},(id));
+  const head=(str,sub)=> __jsx("div",{"style":{...rect(142,84,1636,128),...flex(24,"space-between")}},(__jsx("div",{"style":flex(26)},(__jsx("div",{"style":{width:15,height:78,backgroundColor:O,borderRadius:8}})),(label(str,84,1170,900)))),(pill(sub,330,32,W,D)));
+  const ground=props.transparentBackground?null:__jsx(AbsoluteFill,{"style":{backgroundColor:props.bgLight}},(__jsx("svg",{"width":1920,"height":1080},(__jsx("path",{"d":Array.from({length:30},(_,i)=>"M"+(i*72+24)+" 0v1080 M0 "+(i*72)+"h1920").join(" "),"fill":"none","stroke":props.grid,"strokeWidth":"1.4"})))));
+  const cards=[
+    [1,props.a,props.roleA,props.lineA,props.lineD,props.warnA,props.one],
+    [2,props.b,props.roleB,props.lineB,props.lineE,props.warnB,props.two],
+    [3,props.c,props.roleC,props.lineC,props.lineF,props.warnC,props.three]
+  ];
+  const scene=__jsx("",{},(__jsx("div",{"style":{...rect(142,72,1636,137),...flex(28,"flex-start")}},(__jsx("div",{"style":{width:14,height:85,borderRadius:8,backgroundColor:O}})),(label(props.title,89,960,900)),(pill(props.tag,206,32,W,M)),(__jsx("div",{"style":{...rect(1302,20,325,88),...flex(20),...pop(props.save,.44),border:"4px solid "+O,borderRadius:60,backgroundColor:W}},(__jsx("svg",{"width":36,"height":50,"viewBox":"0 0 36 50"},(__jsx("path",{"d":"M2 48V3H34V48L18 36Z","fill":O})))),(label(props.keep,42,212,900,D)))))),(cards.map(([icon,name,role,task,output,warn,at],i)=>
+      __jsx("div",{"key":i,"style":{...rect(142+i*558,264,520,642),...paper,...stack(35),...pop(at,.48),backgroundColor:C}},(__jsx("div",{"style":{...flex(19),height:120}},(logo(icon,100)),(label(name,57,327,900)))),(__jsx("div",{"style":{...flex(),width:516,height:91,backgroundColor:O}},(label(role,51,455,900,W)))),(__jsx("div",{"style":stack(17,"flex-start")},([task,output].map((line,j)=>__jsx("div",{"key":j,"style":{...flex(22,"flex-start"),width:408}},(__jsx("div",{"style":{width:14,height:14,borderRadius:9,backgroundColor:E}})),(label(line,44,372,700))))))),(__jsx("div",{"style":{...flex(19),backgroundColor:P,width:437,height:96,borderRadius:23}},(__jsx("svg",{"width":39,"height":39},(__jsx("path",{"d":"M19 4V22 M19 33V34","fill":"none","stroke":D,"strokeWidth":6,"strokeLinecap":"round"})))),(label(warn,39,339,700,D))))))));
+  return __jsx(AbsoluteFill,{"style":{fontFamily:props.font,color:K}},(ground),(scene));
+}
+
+return Template
+})
+</script></html>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "XiaoYu-Publish"
+  short_description: "逐期核准平台与版本，区分本地交接、待本人提交和点后回查"
+  default_prompt: "用 $xiaoyu-publish 核对本期发布包，只做各端本地预检并列出待确认项。"

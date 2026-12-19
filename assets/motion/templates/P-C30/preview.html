@@ -1,0 +1,49 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>动态预览 · XiaoYu-AI-Creater-Studio</title>
+<style>*{box-sizing:border-box}body{margin:2% auto;max-width:1120px;padding:0 16px;font:15px system-ui;color:#272722;background:#faf8f3}header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}section{background:#eee8df;overflow:hidden;border-radius:12px}#view{transform-origin:top left;position:relative;overflow:hidden}h2{margin:0 auto 0 0}button,select,input{font:inherit;border:1px solid #deded5;border-radius:8px;padding:7px;background:white;accent-color:#cc4e11}button{cursor:pointer}#play{background:#222;color:white}#range{flex:1;min-width:110px}#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:10px}label{font-size:13px}label input,select{display:block;margin-top:4px;width:100%;height:37px}input[type=checkbox]{width:20px}footer{margin:15px 0;color:#746e63}</style>
+<header><h2 id="title"></h2><button id="reset">恢复默认</button><button id="save">保存属性 JSON</button></header>
+<section><div id="view"></div></section>
+<nav><button id="play">播放</button><input aria-label="帧" type="range" id="range" min="0"><output id="out"></output></nav>
+<div id="fields"></div><footer>离线示意 · 暖灰底衬托透明层。改动仅用于试看，导出属性可用于源模板。正式排版与节拍以宿主为准。<br>XiaoYu-AI-Creater-Studio · 原创画面 CC BY 4.0 · 播放器 MIT</footer>
+<script src="../../player.js"></script><script>
+mount({
+  "name": "P-C30 肩侧步骤与翻面提醒",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 390,
+  "seconds": 13.0,
+  "properties": []
+}
+,(__jsx,useCurrentFrame,useVideoConfig,AbsoluteFill,spring)=>{
+// 肩侧步骤与翻面提醒 ｜ 编号、等待、提醒和完成四态。改rows的起止秒、位置、符号和两行文案，提醒满5秒换second。
+
+const O='#F26017',T='#2F2822',S='#756252',P='#FFE8D7',B='#FFF9F1',W='#FFFFFF'
+const ac=(left,top,width,height,more={})=>({position:'absolute',left,top,width,height,...more})
+const font='Noto Sans SC'
+const c=x=>Math.max(0,Math.min(x,1)),e=x=>1-(1-c(x))**3,m=x=>c(x)**2*(3-2*c(x))
+const shade='0 18px 46px rgba(149,79,23,.13),0 3px 5px rgba(171,93,43,.08)'
+const paper={boxSizing:'border-box',border:'2px solid #F6DEC7',background:W,borderRadius:32,boxShadow:shade}
+const stage=ac(0,0,1920,1080,{fontFamily:font,color:T,overflow:'hidden',fontWeight:700,whiteSpace:'nowrap'})
+const ground={...stage,background:'radial-gradient(ellipse at 50% 32%,#FFFFFF 28%,#FFF8EF 82%,#FFEBD9 120%)'}
+const tick=(p,r=60)=> __jsx("svg",{"width":r,"height":r,"viewBox":"0 0 64 64"},(__jsx("circle",{"cx":"32","cy":"32","r":"30","fill":O})),(__jsx("path",{"d":"M16 32L27 43L48 20","fill":"none","stroke":"white","strokeWidth":"7","strokeLinecap":"round","strokeLinejoin":"round","pathLength":"1","strokeDasharray":"1","strokeDashoffset":1-c(p)})))
+
+function Template(){
+ const f=useCurrentFrame(),{fps,durationInFrames}=useVideoConfig(),t=f/fps,L=durationInFrames/fps,p=e(t/.36),z=m((L-t)/.22)
+ const label=(str,x,y,s=40,col=T,w=620)=> __jsx("div",{"style":ac(x,y,w,'auto',{fontSize:s,color:col,lineHeight:1.36})},(str))
+ const enter=(x,y,w,h,o={})=>ac(x,y+35*(1-p),w,h,{opacity:p*z,...o})
+
+ const rows=[[0,2,110,130,'01','检查文件','确认格式'],[2,4,110,130,'…','正在处理','请稍候'],[4,11,110,130,'!','分享前检查','只保留必要内容'],[11,13,110,130,'✓','检查完成','']]
+ const row=rows.find(([a,b])=>a<=t&&t<b)
+ if(!row)return null
+ const [a,b,x,y,n,title,note]=row,d=t-a,w=Math.max(394,154+title.replace(/[a-zA-Z0-9]{2}/g,'x').length*42,n==='!'?475:78+note.length*32),q=e(d/.32),u=e((d-.28)/.49),out=m((b-t)/.2)
+ const advice=n==='!',flip=advice&&d>5
+ const second='隐藏个人信息'
+ const damp=advice?1-Math.exp(-Math.pow((d-5)/.17,2)):1
+ return __jsx("div",{"style":stage},(__jsx("div",{"style":ac(x,y+24*(1-q),w,note?192:116,{...paper,opacity:q*out,transform:'rotate('+(-1.4*(1-q))+'deg)'})},(__jsx("div",{"style":ac(23,22,68,68,{background:P,borderRadius:22,color:O,fontFamily:'Noto Sans SC',fontSize:38,textAlign:'center',lineHeight:'68px'})},(n==='✓'?tick(u,65):n==='…'?__jsx("svg",{"width":"68","height":"68"},(__jsx("circle",{"cx":"34","cy":"34","r":"21","fill":"none","stroke":O,"strokeWidth":"6","strokeLinecap":"round","pathLength":"1","strokeDasharray":".72 .28","strokeDashoffset":-d*.72}))):n))),(label(title,111,27,42)),(note&&__jsx("div",{"style":ac(32,106,(w-64)*u,2,{background:'#F9D5B7'})})),(note&&__jsx("div",{"style":{opacity:u*damp}},(label(flip?second:note,32,125,31,flip?O:S)))))))
+}
+
+
+return Template
+})
+</script></html>

@@ -1,0 +1,119 @@
+{
+  "name": "M03 试用到期时间轴",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 210,
+  "seconds": 7.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "标题",
+      "type": "text",
+      "defaultValue": "试用到哪天？哪天扣费？"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "type": "text",
+      "defaultValue": "日期示意"
+    },
+    {
+      "key": "date1",
+      "label": "起始日期",
+      "type": "text",
+      "defaultValue": "06.18"
+    },
+    {
+      "key": "date2",
+      "label": "最后一天",
+      "type": "text",
+      "defaultValue": "06.25"
+    },
+    {
+      "key": "date3",
+      "label": "续费日期",
+      "type": "text",
+      "defaultValue": "06.26"
+    },
+    {
+      "key": "l1",
+      "label": "事件一",
+      "type": "text",
+      "defaultValue": "开始试用"
+    },
+    {
+      "key": "l2",
+      "label": "事件二",
+      "type": "text",
+      "defaultValue": "试用截止"
+    },
+    {
+      "key": "l3",
+      "label": "事件三",
+      "type": "text",
+      "defaultValue": "续费日"
+    },
+    {
+      "key": "remind",
+      "label": "提醒",
+      "type": "text",
+      "defaultValue": "到期前，先看自动续费设置"
+    },
+    {
+      "key": "start",
+      "label": "起点 / 秒",
+      "type": "number",
+      "defaultValue": 0.35
+    },
+    {
+      "key": "end",
+      "label": "截止 / 秒",
+      "type": "number",
+      "defaultValue": 2.1
+    },
+    {
+      "key": "bell",
+      "label": "提醒 / 秒",
+      "type": "number",
+      "defaultValue": 3.23
+    },
+    {
+      "key": "renew",
+      "label": "续费 / 秒",
+      "type": "number",
+      "defaultValue": 4.85
+    },
+    {
+      "key": "accent",
+      "label": "重点色",
+      "type": "color",
+      "defaultValue": "#F26924"
+    },
+    {
+      "key": "ink",
+      "label": "文字",
+      "type": "color",
+      "defaultValue": "#242528"
+    },
+    {
+      "key": "bg",
+      "label": "底色",
+      "type": "color",
+      "defaultValue": "#F5F1EB"
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "type": "font",
+      "defaultValue": "Noto Sans SC"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "type": "boolean",
+      "defaultValue": false
+    }
+  ]
+}

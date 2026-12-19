@@ -1,0 +1,4 @@
+interface:
+  display_name: "XiaoYu-Review"
+  short_description: "核实同平台同周期数据及修改前后差异，判断哪些经验能复用"
+  default_prompt: "用 $xiaoyu-review 比较两轮结果，找一项可验证的改进并说明何时不适用。"

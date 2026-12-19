@@ -1,0 +1,4 @@
+interface:
+  display_name: "XiaoYu-Compliance"
+  short_description: "核对每个平台的内容差异、隐私遮挡、版本来源和待决事项"
+  default_prompt: "用 $xiaoyu-compliance 预审这段演示并给出各平台共用或单独处理的依据。"

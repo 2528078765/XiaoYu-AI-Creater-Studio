@@ -1,0 +1,119 @@
+{
+  "name": "M01 五项权益揭晓",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 210,
+  "seconds": 7.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "标题",
+      "type": "text",
+      "defaultValue": "一张通行证，能做什么？"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "type": "text",
+      "defaultValue": "会员权益示意"
+    },
+    {
+      "key": "pass",
+      "label": "票面",
+      "type": "text",
+      "defaultValue": "会员通行证"
+    },
+    {
+      "key": "one",
+      "label": "权益一",
+      "type": "text",
+      "defaultValue": "视频"
+    },
+    {
+      "key": "two",
+      "label": "权益二",
+      "type": "text",
+      "defaultValue": "配乐"
+    },
+    {
+      "key": "three",
+      "label": "权益三",
+      "type": "text",
+      "defaultValue": "算力"
+    },
+    {
+      "key": "four",
+      "label": "权益四",
+      "type": "text",
+      "defaultValue": "API"
+    },
+    {
+      "key": "five",
+      "label": "权益五",
+      "type": "text",
+      "defaultValue": "存储"
+    },
+    {
+      "key": "select",
+      "label": "聚焦序号",
+      "type": "number",
+      "defaultValue": 3
+    },
+    {
+      "key": "openAt",
+      "label": "展开 / 秒",
+      "type": "number",
+      "defaultValue": 0.42
+    },
+    {
+      "key": "firstAt",
+      "label": "首项 / 秒",
+      "type": "number",
+      "defaultValue": 1.1
+    },
+    {
+      "key": "gap",
+      "label": "间隔 / 秒",
+      "type": "number",
+      "defaultValue": 0.56
+    },
+    {
+      "key": "focusAt",
+      "label": "聚焦 / 秒",
+      "type": "number",
+      "defaultValue": 4.46
+    },
+    {
+      "key": "accent",
+      "label": "重点色",
+      "type": "color",
+      "defaultValue": "#F26924"
+    },
+    {
+      "key": "ink",
+      "label": "文字",
+      "type": "color",
+      "defaultValue": "#242528"
+    },
+    {
+      "key": "bg",
+      "label": "底色",
+      "type": "color",
+      "defaultValue": "#F5F1EB"
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "type": "font",
+      "defaultValue": "Noto Sans SC"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "type": "boolean",
+      "defaultValue": false
+    }
+  ]
+}

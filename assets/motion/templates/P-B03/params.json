@@ -1,0 +1,83 @@
+{
+  "name": "P-B03 四选一再分双支",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 614,
+  "seconds": 10.233333333333333,
+  "properties": [
+    {
+      "key": "font",
+      "label": "font",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "accent",
+      "label": "accent",
+      "defaultValue": "#ed6327",
+      "type": "color"
+    },
+    {
+      "key": "ink",
+      "label": "ink",
+      "defaultValue": "#161d28",
+      "type": "color"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "transparentBackground",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "first",
+      "label": "first",
+      "defaultValue": "常用工具示意",
+      "type": "text"
+    },
+    {
+      "key": "second",
+      "label": "second",
+      "defaultValue": "一个工具分两组",
+      "type": "text"
+    },
+    {
+      "key": "a",
+      "label": "a",
+      "defaultValue": "工具甲",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "b",
+      "defaultValue": "工具乙",
+      "type": "text"
+    },
+    {
+      "key": "c",
+      "label": "c",
+      "defaultValue": "工具丙",
+      "type": "text"
+    },
+    {
+      "key": "d",
+      "label": "d",
+      "defaultValue": "工具丁",
+      "type": "text"
+    },
+    {
+      "key": "plus",
+      "label": "plus",
+      "defaultValue": "个人组",
+      "type": "text"
+    },
+    {
+      "key": "pro",
+      "label": "pro",
+      "defaultValue": "协作组",
+      "type": "text"
+    }
+  ]
+}

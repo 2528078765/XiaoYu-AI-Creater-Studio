@@ -1,0 +1,119 @@
+{
+  "name": "M05 预算分流计量",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 210,
+  "seconds": 7.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "标题",
+      "type": "text",
+      "defaultValue": "两种调用，共用一笔预算"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "type": "text",
+      "defaultValue": "额度示意"
+    },
+    {
+      "key": "budget",
+      "label": "预算",
+      "type": "number",
+      "defaultValue": 180
+    },
+    {
+      "key": "useA",
+      "label": "第一路用量",
+      "type": "number",
+      "defaultValue": 64
+    },
+    {
+      "key": "useB",
+      "label": "第二路用量",
+      "type": "number",
+      "defaultValue": 78
+    },
+    {
+      "key": "nameA",
+      "label": "第一路",
+      "type": "text",
+      "defaultValue": "图像生成"
+    },
+    {
+      "key": "nameB",
+      "label": "第二路",
+      "type": "text",
+      "defaultValue": "视频生成"
+    },
+    {
+      "key": "balance",
+      "label": "表头",
+      "type": "text",
+      "defaultValue": "剩余"
+    },
+    {
+      "key": "unit",
+      "label": "单位",
+      "type": "text",
+      "defaultValue": "点"
+    },
+    {
+      "key": "fork",
+      "label": "分叉 / 秒",
+      "type": "number",
+      "defaultValue": 0.55
+    },
+    {
+      "key": "first",
+      "label": "扣除一 / 秒",
+      "type": "number",
+      "defaultValue": 1.56
+    },
+    {
+      "key": "second",
+      "label": "扣除二 / 秒",
+      "type": "number",
+      "defaultValue": 3.36
+    },
+    {
+      "key": "settle",
+      "label": "对账 / 秒",
+      "type": "number",
+      "defaultValue": 5.21
+    },
+    {
+      "key": "accent",
+      "label": "重点色",
+      "type": "color",
+      "defaultValue": "#F26924"
+    },
+    {
+      "key": "ink",
+      "label": "文字",
+      "type": "color",
+      "defaultValue": "#242528"
+    },
+    {
+      "key": "bg",
+      "label": "底色",
+      "type": "color",
+      "defaultValue": "#F5F1EB"
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "type": "font",
+      "defaultValue": "Noto Sans SC"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "type": "boolean",
+      "defaultValue": false
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "mode": "single",
+  "audience": "第一次尝试视频制作的创作者",
+  "platforms": [
+    "抖音",
+    "B站",
+    "小红书",
+    "视频号"
+  ],
+  "timezone": "Asia/Shanghai",
+  "episode_root": "episodes",
+  "language": "zh-CN",
+  "cover_ratios": [
+    "3:4",
+    "4:3"
+  ],
+  "preferred_editor": "manual",
+  "transfer_after_lock": "ask",
+  "platforms_authorized": [],
+  "permanent_preferences": [],
+  "roles": {
+    "director": {
+      "name": "总导演",
+      "engine": "codex",
+      "tool": null
+    },
+    "research": {
+      "name": "选题",
+      "engine": "codex",
+      "tool": null
+    },
+    "script": {
+      "name": "脚本",
+      "engine": "codex",
+      "tool": null
+    },
+    "cut": {
+      "name": "粗剪",
+      "engine": "codex",
+      "tool": null
+    },
+    "edit": {
+      "name": "后期",
+      "engine": "codex",
+      "tool": null
+    },
+    "cover": {
+      "name": "封面",
+      "engine": "codex",
+      "tool": null
+    },
+    "publish": {
+      "name": "麦田发布",
+      "engine": "codex",
+      "tool": null
+    },
+    "review": {
+      "name": "数据官",
+      "engine": "codex",
+      "tool": null
+    }
+  },
+  "models": {
+    "codex": {
+      "L1": [
+        "gpt-6.2-sol",
+        "low"
+      ],
+      "L2": [
+        "gpt-6.2-sol",
+        "medium"
+      ],
+      "L3": [
+        "gpt-6.2-sol",
+        "high"
+      ],
+      "L4": [
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "L5": [
+        "gpt-6.3-astra",
+        "xhigh"
+      ],
+      "astra_fallback": "gpt-6.2-astra"
+    },
+    "research": [
+      "grok",
+      "grok-4.7",
+      "high"
+    ],
+    "visual": [
+      "antigravity",
+      "gemini-4-neon",
+      "high"
+    ],
+    "extraction": [
+      "codebuddy",
+      "glm-5.3-flash",
+      "low"
+    ],
+    "writing": [
+      "codebuddy",
+      "minimax-m4",
+      "medium"
+    ]
+  }
+}

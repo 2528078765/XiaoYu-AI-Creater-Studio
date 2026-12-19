@@ -1,0 +1,221 @@
+{
+  "name": "T05 Agent分工与交付",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 240,
+  "seconds": 8.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "标题",
+      "defaultValue": "一个报名页，三个 Agent 怎么分工？",
+      "type": "text"
+    },
+    {
+      "key": "tag",
+      "label": "角标",
+      "defaultValue": "流程示意",
+      "type": "text"
+    },
+    {
+      "key": "a",
+      "label": "调度",
+      "defaultValue": "策划组",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "分支一",
+      "defaultValue": "开发组",
+      "type": "text"
+    },
+    {
+      "key": "c",
+      "label": "分支二",
+      "defaultValue": "设计组",
+      "type": "text"
+    },
+    {
+      "key": "jobA",
+      "label": "任务",
+      "defaultValue": "拆解需求",
+      "type": "text"
+    },
+    {
+      "key": "jobB",
+      "label": "上路工作",
+      "defaultValue": "写表单",
+      "type": "text"
+    },
+    {
+      "key": "jobC",
+      "label": "下路工作",
+      "defaultValue": "排版面",
+      "type": "text"
+    },
+    {
+      "key": "out",
+      "label": "汇合结果",
+      "defaultValue": "合成页面",
+      "type": "text"
+    },
+    {
+      "key": "folder",
+      "label": "文件夹",
+      "defaultValue": "交付清单",
+      "type": "text"
+    },
+    {
+      "key": "fileA",
+      "label": "产物一",
+      "defaultValue": "报名表单",
+      "type": "text"
+    },
+    {
+      "key": "fileB",
+      "label": "产物二",
+      "defaultValue": "页面样式",
+      "type": "text"
+    },
+    {
+      "key": "fileC",
+      "label": "交付物",
+      "defaultValue": "报名页",
+      "type": "text"
+    },
+    {
+      "key": "enter",
+      "label": "任务出现",
+      "type": "number",
+      "defaultValue": 0.14
+    },
+    {
+      "key": "send",
+      "label": "上路分发",
+      "type": "number",
+      "defaultValue": 0.98
+    },
+    {
+      "key": "sendB",
+      "label": "下路分发",
+      "type": "number",
+      "defaultValue": 1.97
+    },
+    {
+      "key": "ready",
+      "label": "上路完成",
+      "type": "number",
+      "defaultValue": 3.12
+    },
+    {
+      "key": "readyB",
+      "label": "下路完成",
+      "type": "number",
+      "defaultValue": 4.18
+    },
+    {
+      "key": "merge",
+      "label": "汇合",
+      "type": "number",
+      "defaultValue": 5.13
+    },
+    {
+      "key": "finish",
+      "label": "交付",
+      "type": "number",
+      "defaultValue": 6.55
+    },
+    {
+      "key": "seconds",
+      "label": "总时长（秒）",
+      "type": "number",
+      "defaultValue": 8
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "bgLight",
+      "label": "暖白底",
+      "defaultValue": "#F5F2EB",
+      "type": "color"
+    },
+    {
+      "key": "surfaceWhite",
+      "label": "白卡",
+      "defaultValue": "#FFFFFF",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream",
+      "label": "米白",
+      "defaultValue": "#F7F6F2",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream3D",
+      "label": "厚卡",
+      "defaultValue": "#EFECE6",
+      "type": "color"
+    },
+    {
+      "key": "edge",
+      "label": "纸边",
+      "defaultValue": "#C9C4BA",
+      "type": "color"
+    },
+    {
+      "key": "accentOrange",
+      "label": "强调橙",
+      "defaultValue": "#EE6B2F",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeDeep",
+      "label": "深橙",
+      "defaultValue": "#D9541E",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeSoft",
+      "label": "桃橙",
+      "defaultValue": "#FCE6DA",
+      "type": "color"
+    },
+    {
+      "key": "textDark",
+      "label": "正文",
+      "defaultValue": "#1A1C20",
+      "type": "color"
+    },
+    {
+      "key": "textMuted",
+      "label": "次要字",
+      "defaultValue": "#64605B",
+      "type": "color"
+    },
+    {
+      "key": "grid",
+      "label": "细网格",
+      "defaultValue": "#E9E5DD",
+      "type": "color"
+    },
+    {
+      "key": "shade",
+      "label": "阴影",
+      "defaultValue": "#795638",
+      "type": "color"
+    }
+  ]
+}

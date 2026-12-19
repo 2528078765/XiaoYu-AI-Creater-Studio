@@ -1,0 +1,134 @@
+{
+  "name": "M10 能力轮转移焦",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 210,
+  "seconds": 7.0,
+  "properties": [
+    {
+      "key": "product",
+      "label": "项目",
+      "type": "text",
+      "defaultValue": "橙点随身音箱"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "type": "text",
+      "defaultValue": "虚构项目 · 示意"
+    },
+    {
+      "key": "text1",
+      "label": "策划",
+      "type": "text",
+      "defaultValue": "策划"
+    },
+    {
+      "key": "text2",
+      "label": "视觉",
+      "type": "text",
+      "defaultValue": "视觉"
+    },
+    {
+      "key": "text3",
+      "label": "开发",
+      "type": "text",
+      "defaultValue": "开发"
+    },
+    {
+      "key": "text4",
+      "label": "拆出卖点",
+      "type": "text",
+      "defaultValue": "拆出卖点"
+    },
+    {
+      "key": "text5",
+      "label": "画产品图",
+      "type": "text",
+      "defaultValue": "画产品图"
+    },
+    {
+      "key": "text6",
+      "label": "搭展示页",
+      "type": "text",
+      "defaultValue": "搭展示页"
+    },
+    {
+      "key": "beat1",
+      "label": "动作 1（秒）",
+      "type": "number",
+      "defaultValue": 0.35,
+      "min": 0,
+      "max": 7,
+      "step": 0.01
+    },
+    {
+      "key": "beat2",
+      "label": "动作 2（秒）",
+      "type": "number",
+      "defaultValue": 2.15,
+      "min": 0,
+      "max": 7,
+      "step": 0.01
+    },
+    {
+      "key": "beat3",
+      "label": "动作 3（秒）",
+      "type": "number",
+      "defaultValue": 4.08,
+      "min": 0,
+      "max": 7,
+      "step": 0.01
+    },
+    {
+      "key": "beat4",
+      "label": "动作 4（秒）",
+      "type": "number",
+      "defaultValue": 5.95,
+      "min": 0,
+      "max": 7,
+      "step": 0.01
+    },
+    {
+      "key": "zoom",
+      "label": "主体缩放",
+      "type": "number",
+      "defaultValue": 1,
+      "min": 0.6,
+      "max": 1.05,
+      "step": 0.01
+    },
+    {
+      "key": "accent",
+      "label": "强调色",
+      "type": "color",
+      "defaultValue": "#ed6424"
+    },
+    {
+      "key": "ink",
+      "label": "字色",
+      "type": "color",
+      "defaultValue": "#24272b"
+    },
+    {
+      "key": "paper",
+      "label": "纸色",
+      "type": "color",
+      "defaultValue": "#f7f3ea"
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "type": "font",
+      "defaultValue": "Noto Sans SC"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "type": "boolean",
+      "defaultValue": false
+    }
+  ]
+}

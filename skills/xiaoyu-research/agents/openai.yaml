@@ -1,0 +1,4 @@
+interface:
+  display_name: "XiaoYu-Research"
+  short_description: "按观众问题挑选可验证的题目，核对样本、拍法和证据缺口"
+  default_prompt: "用 $xiaoyu-research 从这批材料里挑一个可实拍的主题并指出还缺哪一镜。"

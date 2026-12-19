@@ -1,0 +1,29 @@
+{
+  "name": "P-A03 聚焦窗与折线标注",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 459,
+  "seconds": 15.3,
+  "properties": [
+    {
+      "key": "scene",
+      "label": "画面",
+      "defaultValue": "usage",
+      "options": [
+        {
+          "label": "用量面板",
+          "value": "usage",
+          "frames": 459
+        },
+        {
+          "label": "单点双行",
+          "value": "settings",
+          "frames": 102
+        }
+      ],
+      "type": "select"
+    }
+  ]
+}

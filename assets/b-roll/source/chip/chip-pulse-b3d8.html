@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>芯片上电 · 纯代码 B-roll</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#252321);background:var(--background,#fff);font:14px var(--font-sans,system-ui,sans-serif)}
+canvas{width:100%;aspect-ratio:16/9;display:block;background:#f5f1eb;border-radius:var(--radius,9px)}
+nav{display:flex;gap:13px;align-items:center;padding:10px 0 1px}
+button{border:none;cursor:pointer;background:var(--muted,#f3f2ef);color:inherit;border-radius:var(--radius,8px);padding:6px 10px;font:inherit;white-space:nowrap}
+button:hover{background:var(--accent,#fce6da);color:var(--accent-foreground,#392610)}
+input{width:10px;min-width:20px;flex:1;accent-color:#e86424;cursor:pointer}
+output{font:12px var(--font-mono,monospace);white-space:nowrap}
+</style>
+<canvas id="shot" width="960" height="540" aria-label="白色陶瓷电路板上，一枚橙色 AI 芯片归位，信号向四周传输"></canvas>
+<nav><button id="toggle">暂停</button><input id="track" aria-label="播放位置" type="range" min="0" max="6" step="0.001" value="0"><output id="time">0.00 / 6 s</output><button id="replay">重播</button></nav>
+<div id="msg" role="status"></div>
+<script id="scene" type="x-shader/x-fragment">#version 300 es
+precision highp float;
+uniform float T;
+uniform vec2 res;
+out vec4 frag;
+// The chip is built from solid distance primitives. World Y is up.
+float lift, fire, firingTime, lens, range;
+const vec3 white = vec3(1.,.991,.954);
+const vec3 orange = vec3(.985,.348,.043);
+const vec3 gold = vec3(1.,.745,.412);
+const vec3 steel = vec3(.82,.834,.86);
+const vec3 dark = vec3(.181,.19,.207);
+float sat(float x){return clamp(x,0.,1.);}
+float s(float a,float b,float t){return smoothstep(a,b,t);}
+float sq(float x){return x*x;}
+float hash(vec2 p){
+  vec3 v=fract(p.xyx*vec3(.1031,.103,.0973));
+  v+=dot(v,v.yzx+33.33);
+  return fract((v.x+v.y)*v.z);
+}
+float box(vec3 p,vec3 b,float r){
+  vec3 d=abs(p)-b+r;
+  return length(max(d,0.))+min(0.,max(d.x,max(d.y,d.z)))-r;
+}
+float rect(vec2 p,vec2 b,float r){
+  vec2 d=abs(p)-b+r;
+  return length(max(d,0.))+min(0.,max(d.x,d.y))-r;
+}
+float extrude(float d,float h,float r){
+  vec2 v=vec2(d, h)+r;
+  return min(max(v.x,v.y),0.)+length(max(v,0.))-r;
+}
+float seg(vec2 p,vec2 a,vec2 b){
+  vec2 u=b-a;
+  return length(p-a-u*clamp(dot(p-a,u)/dot(u,u),0.,1.));
+}
+vec2 win(vec2 a,float b,float id){return a.x<b?a:vec2(b,id);}
+vec2 fold(vec2 p){p=abs(p);return vec2(max(p.x,p.y),min(p.x,p.y));}
+float repeatEnd(float v,float pitch,float n){return v-pitch*clamp(floor(v/pitch+.5),0.,n);}
+// Raised lettering with eased corners and a machined bevel
+float mono(vec2 p){
+  vec2 v=vec2(abs(p.x+.196),p.y);
+  float a=abs(v.x-.195-.346*v.y)*.945-.097;
+  a=max(a,abs(v.y)-.41);
+  a=min(a,rect(v-vec2(0.,.135),vec2(.23,.079),.014));
+  return min(a,rect(p-vec2(.446,0.),vec2(.096,.41),.012));
+}
+float plate(vec3 p,float y,float w,float r,float h,float b){
+  return extrude(rect(p.xz,vec2(w),r),abs(p.y-y)-h,b);
+}
+// An exposed socket, sixteen bent contacts on each side, and the lid assembly
+vec2 chip(vec3 p){
+  vec2 q=fold(p.xz);
+  vec2 h=vec2(plate(p,.055,1.442,.185,.054,.021),1.);
+  h=win(h,plate(p,.135,1.365,.15,.06,.02),2.);
+  float z=repeatEnd(q.y-.078,.156,7.);
+  float d=seg(vec2(q.x,p.y),vec2(1.31,.167),vec2(1.492,.167));
+  d=min(d,seg(vec2(q.x,p.y),vec2(1.492,.167),vec2(1.563,.042)));
+  d=min(d,seg(vec2(q.x,p.y),vec2(1.563,.042),vec2(1.717,.042)));
+  h=win(h,extrude(d-.026,abs(z)-.046,.008),3.);
+  h=win(h,box(vec3(q.x-1.64,p.y-.013,z),vec3(.157,.012,.057),.006),2.);
+  p.y-=lift;
+  h=win(h,plate(p,.211,1.353,.152,.022,.008),4.);
+  h=win(h,plate(p,.291,1.389,.152,.063,.022),1.);
+  h=win(h,plate(p,.39,1.329,.157,.069,.028),2.);
+  h=win(h,plate(p,.458,1.209,.135,.024,.009),1.);
+  h=win(h,plate(p,.485,1.176,.135,.025,.012),3.);
+  h=win(h,plate(p,.542,1.143,.121,.071,.05),5.);
+  if(q.x<1.14){
+    h=win(h,extrude(mono(p.xz),abs(p.y-.624)-.029,.011),6.);
+  }
+  return h;
+}
+// Banks of capacitors and ribbed heatsinks kept between the signal lanes
+vec2 boardParts(vec3 p){
+  vec2 q=fold(p.xz);
+  vec2 h=vec2(10.,7.);
+  vec2 side=abs(p.xz);
+  vec3 b=vec3(side.x-1.985,p.y-.098,repeatEnd(side.y-1.736,.166,3.));
+  h=win(h,box(b,vec3(.267,.095,.059),.018),7.);
+  vec3 c=vec3(q.x-2.772,p.y-.085,repeatEnd(q.y-2.026,.179,2.));
+  h=win(h,box(c,vec3(.202,.083,.058),.014),8.);
+  vec3 r=vec3(side.x-3.217,p.y-.07,side.y-3.217);
+  h=win(h,box(r,vec3(.72,.07,.72),.055),1.);
+  r.x=repeatEnd(r.x+.624,.156,8.);
+  r.y-=.159;
+  h=win(h,box(r,vec3(.053,.122,.657),.019),9.);
+  vec3 e=vec3(repeatEnd(q.x-4.51,.211,8.),p.y-.104,q.y-2.596);
+  h=win(h,box(e,vec3(.071,.101,.296),.021),10.);
+  vec3 k=vec3(repeatEnd(q.x-5.762,.219,7.),p.y-.105,repeatEnd(q.y-.47,.784,2.));
+  h=win(h,box(k,vec3(.076,.103,.226),.015),11.);
+  return h;
+}
+vec2 scene(vec3 p){
+  vec2 q=fold(p.xz);
+  if(q.x<1.642) return win(chip(p),1.702-q.x,0.);
+  if(q.x<1.81) return win(chip(p),boardParts(p).x,boardParts(p).y);
+  vec2 parts=boardParts(p);
+  return win(parts,q.x-1.80,0.);
+}
+vec3 normalAt(vec3 p){
+  vec2 e=vec2(.00072,0.);
+  return normalize(vec3(scene(p+e.xyy).x-scene(p-e.xyy).x,
+                        scene(p+e.yxy).x-scene(p-e.yxy).x,
+                        scene(p+e.yyx).x-scene(p-e.yyx).x));
+}
+// Studio lighting and reflection of a moving strip light
+float env(vec3 v){
+  float b=.28+.52*sat(v.y*.55+.46);
+  float x=v.x+.35*v.z+.13*sin(T*.93);
+  b+=.53*s(-.8,-.52,x)*(1.-s(-.4,-.17,x));
+  b+=.5*s(.45,.51,x)*(1.-s(.72,.78,x));
+  b+=.45*pow(sat(dot(v,normalize(vec3(-.63,.28,.72)))),24.);
+  b-=.26*(1.-s(.08,.25,abs(v.z+.24)));
+  return b;
+}
+
+// White solder mask, cut channels with metallic copper, pads and through-holes.
+float ink(float d,float w,float aa){return 1.-s(w-aa,w+aa,abs(d));}
+vec3 circuit(vec2 p,float aa){
+  vec2 q=fold(p);
+  vec3 paint=vec3(.952,.94,.917);
+  float seed=hash(floor(p*148.));
+  paint+=.009*(seed-.5);
+  vec2 grid=abs(fract(p/.3125+.5)-.5);
+  paint-=.049*ink(length(grid),.022,aa*3.);
+  float outer=rect(p,vec2(1.515),.208);
+  paint=mix(paint,vec3(.78,.741,.68),.74*ink(outer,.009,aa));
+  // Each copper path has a different 45-degree bend and arrives at an annular pad.
+  float trace=100.,toVia=100.,on=0.,spark=0.,softGlow=0.;
+  float angleSeed=(abs(p.x)>abs(p.y)?7.:16.)+(p.x<0.?38.:0.)+(p.y<0.?2.:0.);
+  for(int i=0;i<8;i++){
+    float k=float(i);
+    float h=hash(vec2(k,angleSeed));
+    float y=.078+k*.156;
+    float bend=1.876+(7.-k)*.208;
+    float outY=y+.16+.066*k;
+    vec2 a=vec2(1.56,y),b=vec2(bend,y),c=b+vec2(outY-y);
+    vec2 v=vec2(3.76+h*.8+mod(k,2.)*.53+.045*k,outY);
+    float di=min(min(seg(q,a,b),seg(q,b,c)),seg(q,c,v));
+    float nd=length(q-v);
+    float path=q.x-1.56+.414*clamp(q.y-y,0.,outY-y);
+    float travel=(T-firingTime-h*.201)*2.45;
+    float tail=travel-path;
+    float gate=s(-.07,.04,tail);
+    float wave=fract((tail+.08)/2.65)*2.65;
+    float pkt=(1.-s(0.,.79,wave))*s(0.,.085,wave)*gate;
+    float charge=gate*(.29+.16*cos(tail*2.371)+.082*sin(k+T*3.)+.42*pkt);
+    if(di<trace){trace=di;on=charge;spark=pkt;}
+    softGlow+=pkt*exp(-14.*di);
+    toVia=min(toVia,nd);
+  }
+  float line=trace;
+  // Finer etched routes heading out of the macro field.
+  vec2 e=vec2(q.x,q.y-.149);
+  float yy=repeatEnd(e.y,.223,8.);
+  float farLines=max(abs(yy),4.944+.1*cos(round(e.y/.223)*3.)-e.x);
+  line=min(line,farLines+.013);
+  vec3 copper=mix(vec3(.749,.661,.52),vec3(.85,.801,.711),.5+.5*sin(p.x*2.+p.y*4.));
+  paint-=.085*ink(line,.045,aa);
+  vec3 stripe=mix(copper,vec3(1.,.412,.044),on*1.42);
+  paint=mix(paint,stripe,ink(line,.028,aa));
+  paint+=.055*ink(line,.012,aa);
+  paint+=vec3(.23,.43,.205)*spark*ink(trace,.026,aa);
+  paint=mix(paint,vec3(1.,.966,.763),spark*ink(trace,.012,aa));
+  paint=mix(paint,vec3(.617,.57,.5),ink(toVia,.088,aa));
+  paint=mix(paint,mix(vec3(.954,.78,.537),vec3(1.,.409,.03),on),ink(toVia,.072,aa));
+  paint=mix(paint,mix(vec3(.415,.354,.291),vec3(1.,.855,.434),max(on*.73,spark)),ink(toVia,.042,aa));
+  vec2 dp=vec2(abs(p.x)-1.985,repeatEnd(abs(p.y)-1.736,.166,3.));
+  float cap=rect(dp,vec2(.325,.067),.023);
+  float corner=rect(vec2(q.x-2.772,repeatEnd(q.y-2.026,.179,2.)),vec2(.247,.071),.019);
+  paint=mix(paint,vec3(.735,.631,.455),ink(min(cap,corner),.015,aa));
+  // Additional gold tooling holes and silk-screen ticks
+  float z=length(q-vec2(1.47));
+  paint=mix(paint,vec3(.64,.569,.465),ink(z-.054,.017,aa));
+  float dotRow=length(vec2(repeatEnd(q.x-3.49,.145,4.),q.y-2.185));
+  paint=mix(paint,vec3(.813,.651,.426),ink(dotRow,.042,aa));
+  paint+=vec3(.309,.026,-.122)*softGlow;
+  paint=mix(paint,vec3(1.,.964,.795),spark*ink(trace,.028,aa));
+  paint+=vec3(.055,.225,.318)*spark*ink(toVia,.056,aa);
+  return paint;
+}
+vec3 material(vec3 p,vec3 n,vec3 rd,float id,float aa){
+  vec2 q=fold(p.xz);
+  vec3 r=reflect(rd,n);
+  vec3 l=normalize(vec3(-.45,.84,-.33));
+  float light=sat(dot(n,l));
+  float fres=pow(1.-sat(dot(n,-rd)),3.);
+  float shine=env(r);
+  float micro=hash(floor(p.xz*322.))-.5;
+  float shadow=1.;
+  // Analytic contact shadows plus a broad, displaced softbox shadow
+  vec2 uv=p.xz;
+  float d=rect(uv,vec2(1.41),.137);
+  float ds=rect(uv-vec2(.13,.109),vec2(1.407),.156);
+  if(id<.5){
+    vec3 col=circuit(uv,aa);
+    float edge=max(0.,d);
+    shadow*=1.-.31*exp(-edge*7.5)-.145*exp(-edge*1.92);
+    shadow*=.74+.26*s(-.12,.32+lift*.38,ds);
+    float pins=rect(vec2(q.x-1.595,repeatEnd(q.y-.078,.156,7.)),vec2(.162,.052),.022);
+    shadow*=1.-.34*exp(-21.*max(pins,0.));
+    float occ=boardParts(vec3(p.x,.055,p.z)).x;
+    float farOcc=boardParts(vec3(p.x-.078,.114,p.z-.074)).x;
+    shadow*=1.-.35*exp(-max(occ,0.)*17.)-.187*exp(-max(farOcc,0.)*7.);
+    return col*shadow+vec3(.29,.099,.012)*exp(-edge*3.75)*fire;
+  }
+  vec3 base=steel;
+  float metal=.92;
+  float heat=0.;
+  if(id==1.){base=dark;metal=.28;}
+  if(id==2.){base=steel;}
+  if(id==3.){base=gold;heat=.136*fire;}
+  if(id==4.){base=orange;heat=1.05*fire;metal=.18;}
+  if(id==5.){
+    base=mix(vec3(.808,.25,.045),orange,fire);
+    base+=vec3(.063,.059,.025)*(.63-uv.x*.42-uv.y*.32);
+    metal=.09;
+    float face=mono(uv-vec2(.015,.018));
+    shadow*=1.-.261*exp(-max(face,0.)*27.);
+    float key=rect(uv,vec2(1.008),.087);
+    float deco=ink(key,.005,aa);
+    float mark=length(uv-vec2(-.858,-.863));
+    deco=max(deco,ink(mark,.038,aa));
+    // Alignment bars etched at the lower right of the enamel lid
+    vec2 bars=vec2(repeatEnd(uv.x-.585,.057,5.),uv.y-.851);
+    deco=max(deco,ink(rect(bars,vec2(.009,.043),.005),.007,aa));
+    base=mix(base,vec3(1.,.926,.775),deco*.81*s(.82,.99,n.y));
+  }
+  if(id==6.){base=white;metal=.1;heat=.105*fire;}
+  if(id==7.||id==8.||id==10.||id==11.){
+    bool cap=id==7.?abs(abs(p.x)-1.985)>.166:
+         id==8.?abs(q.x-2.772)>.126:id==10.?abs(q.y-2.596)>.202:abs(repeatEnd(q.y-.47,.784,2.))>.15;
+    base=cap?(id==8.?gold:steel):(id==7.?vec3(.964,.935,.865):id==8.?dark:white);
+    metal=cap?.97:.12;
+    if(id==10. && abs(q.y-2.495)<.021) base=orange;
+  }
+  if(id==9.){base=vec3(.908,.919,.932);metal=.7;}
+  float diffuse=.689+.325*light+.083*n.y-.05*n.x;
+  float spec=.74*shine+.247*diffuse;
+  vec3 col=base*mix(diffuse,spec,metal);
+  col+=vec3(1.,.982,.954)*(.22*metal+.045)*pow(sat(dot(r,l)),14.);
+  col+=vec3(.95,.944,.916)*pow(sat(1.-abs(r.x+.431*r.z+.083-.15*sin(T))),15.)*(.052+.16*metal);
+  col+=fres*mix(.059,.251,metal);
+  col+=vec3(1.,.405,.071)*heat;
+  if(id<4. && p.y<.232)col+=fire*vec3(.37,.11,.01)*exp(-abs(.21-p.y)*10.);
+  if(id==5.) {
+    float sweep=uv.x+.46*uv.y-(T-1.38)*2.45;
+    col+=vec3(1.,.878,.69)*.181*exp(-sq(sweep/.265));
+  }
+  if(id==2. && p.y<.204 && n.y>.95){
+    vec2 grooves=abs(fract(uv*8.)-.5);
+    float solder=ink(length(grooves),.217,aa*8.);
+    float inside=1.-s(1.217,1.229,q.x);
+    col=mix(col,vec3(.274,.276,.282)+gold*solder*.37,inside);
+    col*=1.-(.438-.21*s(.9,1.31,q.x));
+  }
+  float ao=0.;
+  for(int i=1;i<4;i++){
+    float stepLen=float(i)*.055;
+    ao+=max(0.,stepLen-scene(p+stepLen*n).x)*(.279/stepLen);
+  }
+  col*=max(.58,1.-.59*ao);
+  return col*shadow*(1.+micro*.013);
+}
+
+void main(){
+  firingTime=1.585;
+  float u=s(.18,1.045,T);
+  float t=max(0.,T-1.045);
+  lift=.34*(1.-u)+.023*abs(sin(t*26.))*exp(-10.*t);
+  fire=s(1.04,1.34,T)*(.945+.055*sin(T*5.));
+  float pull=s(.32,4.55,T);
+  float spin=s(-.76,6.81,T);
+  float az=.8-.57*spin;
+  float el=.429+.477*pull+.039*spin;
+  range=5.05+5.48*pull+.38*spin;
+  vec3 target=mix(vec3(.385,.45,.74),vec3(0.,.24,0.),s(.06,3.8,T));
+  vec3 axis=vec3(sin(az)*cos(el),sin(el),cos(az)*cos(el));
+  vec3 ro=target+axis*range;
+  vec3 rt=vec3(cos(az),0.,-sin(az));
+  vec3 up=cross(axis,rt);
+  vec2 screen=(gl_FragCoord.xy-.5*res)/res.y;
+  lens=1.996;
+  vec3 rd=normalize(rt*screen.x+up*screen.y-axis*lens);
+  float plane=ro.y/(-rd.y);
+  float dist=max(.01,(ro.y-(.69+lift))/(-rd.y));
+  vec2 hit=vec2(0.);
+  bool found=false;
+  for(int i=0;i<86;i++){
+    if(dist>=plane)break;
+    vec3 p=ro+rd*dist;
+    hit=scene(p);
+    if(hit.x<.00059+dist*.000036){found=true;break;}
+    dist+=hit.x*.908;
+  }
+  if(!found){dist=plane;hit.y=0.;}
+  vec3 pos=ro+dist*rd;
+  vec3 n=hit.y==0.?vec3(0.,1.,0.):normalAt(pos);
+  vec3 col=material(pos,n,rd,hit.y,dist/(res.y*lens)*.83);
+  float z=dot(pos-target,axis);
+  float focus=mix(.31,.245,pull);
+  // Circle of confusion in units of reference pixels, encoded for the lens pass
+  float blur=clamp((abs(z-focus)-.31-.54*pull)*(6.2-2.92*pull),0.,14.);
+  frag=vec4(clamp(col,0.,1.),blur/14.);
+}
+</script>
+<script id="lens" type="x-shader/x-fragment">#version 300 es
+precision highp float;
+uniform vec2 res;
+uniform sampler2D screen;
+out vec4 frag;
+void main(){
+  vec2 uv=gl_FragCoord.xy/res;
+  vec4 mid=texture(screen,uv);
+  vec3 col=mid.rgb;
+  float radius=mid.a*14.;
+  if(radius>.35){
+    vec2 v=vec2(.171,.985);
+    vec3 a=col*col;
+    float total=1.;
+    for(int i=0;i<32;i++){
+      v=mat2(-.737369,.67549,-.67549,-.737369)*v;
+      vec2 pt=uv+v*sqrt((float(i)+.5)/32.)*radius*vec2(.5625,1.)/1080.;
+      vec4 f=texture(screen,pt);
+      float weight=.2+.8*smoothstep(.0,.7,f.a*14.);
+      a+=f.rgb*f.rgb*weight;
+      total+=weight;
+    }
+    col=sqrt(a/total);
+  }
+  col*=1.-.094*dot(uv-.5,uv-.5);
+  frag=vec4(col,1.);
+}
+</script>
+<script>
+'use strict';
+// Press play or scrub the six-second shot. No external assets or libraries.
+const $=s=>document.getElementById(s), canvas=$('shot'), DURATION=6;
+let anim=true, last=performance.now(), clock=0, raf=0;
+const gl=canvas.getContext('webgl2',{alpha:false,antialias:false,preserveDrawingBuffer:true});
+function setup(){
+ if(!gl)throw Error('此设备未启用 WebGL 2，请查看随附 MP4。');
+ const vert=`#version 300 es
+ void main(){
+ vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);
+ gl_Position=vec4(p*2.-1.,0.,1.);
+ }`;
+ function program(id){
+   let p=gl.createProgram();
+   for(const [k,src] of [[gl.VERTEX_SHADER,vert],[gl.FRAGMENT_SHADER,$(id).textContent]]){
+     const sh=gl.createShader(k);gl.shaderSource(sh,src);gl.compileShader(sh);
+     if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));
+     gl.attachShader(p,sh);
+   }
+   gl.linkProgram(p);
+   if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));
+   return p;
+ }
+ const base=program('scene'), lens=program('lens'), fb=gl.createFramebuffer(), tex=gl.createTexture();
+ gl.bindTexture(gl.TEXTURE_2D,tex);
+ for(const v of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,v,gl.LINEAR);
+ for(const v of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,v,gl.CLAMP_TO_EDGE);
+ gl.bindFramebuffer(gl.FRAMEBUFFER,fb);
+ gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,tex,0);
+ let w=0,h=0;
+ function draw(p,buffer){
+   gl.bindFramebuffer(gl.FRAMEBUFFER,buffer);gl.useProgram(p);
+   gl.bindTexture(gl.TEXTURE_2D,buffer?null:tex);
+   gl.uniform2f(gl.getUniformLocation(p,'res'),w,h);
+   if(buffer)gl.uniform1f(gl.getUniformLocation(p,'T'),clock);
+   gl.drawArrays(gl.TRIANGLES,0,3);
+ }
+ function render(t,W=1280,H=720){
+   clock=t;
+   if(w!==W||h!==H){
+    w=canvas.width=W;h=canvas.height=H;gl.viewport(0,0,w,h);
+    gl.bindTexture(gl.TEXTURE_2D,tex);
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);
+   }
+   draw(base,fb);draw(lens,null);
+   $('time').textContent=clock.toFixed(2)+' / 6 s'; $('track').value=clock;
+ }
+ function tick(now){
+   if(!anim)return;
+   clock=(clock+Math.min(.12,Math.max(0,now-last)/1000))%DURATION;
+   last=now; render(clock);raf=requestAnimationFrame(tick);
+ }
+ function run(play){
+   cancelAnimationFrame(raf);anim=play;last=performance.now();
+   $('toggle').textContent=play?'暂停':'播放';
+   if(play)raf=requestAnimationFrame(tick);
+ }
+ $('toggle').onclick=()=>run(!anim);
+ $('track').oninput=()=>{run(false); render(+$('track').value)};
+ $('replay').onclick=()=>{render(0);run(true)};
+ window.drawFrame=(t,w,h)=>{if(anim)run(false);render(t,w,h);return canvas;};
+ render(0);run(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+ if(!anim)render(3.4);
+}
+try{setup()}catch(e){$('msg').textContent=e.message; console.error(e)}
+</script></html>

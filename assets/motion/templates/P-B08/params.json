@@ -1,0 +1,77 @@
+{
+  "name": "P-B08 单项目双路分工",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 312,
+  "seconds": 5.2,
+  "properties": [
+    {
+      "key": "font",
+      "label": "font",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "accent",
+      "label": "accent",
+      "defaultValue": "#ed6327",
+      "type": "color"
+    },
+    {
+      "key": "ink",
+      "label": "ink",
+      "defaultValue": "#161d28",
+      "type": "color"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "transparentBackground",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "a",
+      "label": "a",
+      "defaultValue": "一个项目，分开做",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "b",
+      "defaultValue": "分工示例",
+      "type": "text"
+    },
+    {
+      "key": "c",
+      "label": "c",
+      "defaultValue": "项目任务",
+      "type": "text"
+    },
+    {
+      "key": "d",
+      "label": "d",
+      "defaultValue": "AI  A",
+      "type": "text"
+    },
+    {
+      "key": "e",
+      "label": "e",
+      "defaultValue": "AI  B",
+      "type": "text"
+    },
+    {
+      "key": "f",
+      "label": "f",
+      "defaultValue": "写代码",
+      "type": "text"
+    },
+    {
+      "key": "g",
+      "label": "g",
+      "defaultValue": "做检查",
+      "type": "text"
+    }
+  ]
+}

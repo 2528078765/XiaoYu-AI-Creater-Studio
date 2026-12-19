@@ -1,0 +1,71 @@
+{
+  "name": "P-B04 两端映射与箭头",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 414,
+  "seconds": 6.9,
+  "properties": [
+    {
+      "key": "font",
+      "label": "font",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "accent",
+      "label": "accent",
+      "defaultValue": "#ed6327",
+      "type": "color"
+    },
+    {
+      "key": "ink",
+      "label": "ink",
+      "defaultValue": "#161d28",
+      "type": "color"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "transparentBackground",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "a",
+      "label": "a",
+      "defaultValue": "项目面板",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "b",
+      "defaultValue": "选择任务",
+      "type": "text"
+    },
+    {
+      "key": "c",
+      "label": "c",
+      "defaultValue": "从入口到操作",
+      "type": "text"
+    },
+    {
+      "key": "d",
+      "label": "d",
+      "defaultValue": "任务详情",
+      "type": "text"
+    },
+    {
+      "key": "e",
+      "label": "e",
+      "defaultValue": "进度视图",
+      "type": "text"
+    },
+    {
+      "key": "f",
+      "label": "f",
+      "defaultValue": "在哪看进度",
+      "type": "text"
+    }
+  ]
+}

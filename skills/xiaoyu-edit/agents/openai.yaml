@@ -1,0 +1,4 @@
+interface:
+  display_name: "XiaoYu-Edit"
+  short_description: "接手锁定线或手剪版本，规划实操聚焦并交付可审的精剪预览"
+  default_prompt: "用 $xiaoyu-edit 从手剪版接入，检查语义、音画和隐私后给后期预览方案。"

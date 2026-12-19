@@ -1,0 +1,108 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>动态预览 · XiaoYu-AI-Creater-Studio</title>
+<style>*{box-sizing:border-box}body{margin:2% auto;max-width:1120px;padding:0 16px;font:15px system-ui;color:#272722;background:#faf8f3}header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}section{background:#eee8df;overflow:hidden;border-radius:12px}#view{transform-origin:top left;position:relative;overflow:hidden}h2{margin:0 auto 0 0}button,select,input{font:inherit;border:1px solid #deded5;border-radius:8px;padding:7px;background:white;accent-color:#cc4e11}button{cursor:pointer}#play{background:#222;color:white}#range{flex:1;min-width:110px}#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:10px}label{font-size:13px}label input,select{display:block;margin-top:4px;width:100%;height:37px}input[type=checkbox]{width:20px}footer{margin:15px 0;color:#746e63}</style>
+<header><h2 id="title"></h2><button id="reset">恢复默认</button><button id="save">保存属性 JSON</button></header>
+<section><div id="view"></div></section>
+<nav><button id="play">播放</button><input aria-label="帧" type="range" id="range" min="0"><output id="out"></output></nav>
+<div id="fields"></div><footer>离线示意 · 暖灰底衬托透明层。改动仅用于试看，导出属性可用于源模板。正式排版与节拍以宿主为准。<br>XiaoYu-AI-Creater-Studio · 原创画面 CC BY 4.0 · 播放器 MIT</footer>
+<script src="../../player.js"></script><script>
+mount({
+  "name": "P-B04 两端映射与箭头",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 414,
+  "seconds": 6.9,
+  "properties": [
+    {
+      "key": "font",
+      "label": "font",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "accent",
+      "label": "accent",
+      "defaultValue": "#ed6327",
+      "type": "color"
+    },
+    {
+      "key": "ink",
+      "label": "ink",
+      "defaultValue": "#161d28",
+      "type": "color"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "transparentBackground",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "a",
+      "label": "a",
+      "defaultValue": "项目面板",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "b",
+      "defaultValue": "选择任务",
+      "type": "text"
+    },
+    {
+      "key": "c",
+      "label": "c",
+      "defaultValue": "从入口到操作",
+      "type": "text"
+    },
+    {
+      "key": "d",
+      "label": "d",
+      "defaultValue": "任务详情",
+      "type": "text"
+    },
+    {
+      "key": "e",
+      "label": "e",
+      "defaultValue": "进度视图",
+      "type": "text"
+    },
+    {
+      "key": "f",
+      "label": "f",
+      "defaultValue": "在哪看进度",
+      "type": "text"
+    }
+  ]
+}
+,(__jsx,useCurrentFrame,useVideoConfig,AbsoluteFill,spring)=>{
+// 两端映射与箭头 ｜ 从概念到入口，2.56秒画线，4.81秒落答案。改a至f。
+const defaults={
+  "font": "Noto Sans SC",
+  "accent": "#ed6327",
+  "ink": "#161d28",
+  "transparentBackground": false,
+  "a": "项目面板",
+  "b": "选择任务",
+  "c": "从入口到操作",
+  "d": "任务详情",
+  "e": "进度视图",
+  "f": "在哪看进度"
+};
+function Template({item}){
+ const frame=useCurrentFrame(),{fps,durationInFrames}=useVideoConfig();
+ const time=frame/fps, p={...defaults,...item?.props}, O=p.accent, D=p.ink, W="#fffdf7";
+ const ease=(start,d=.42)=>1-Math.pow(1-Math.min(1,Math.max(0,(time-start)/d)),4);
+ const pop=(start)=>({opacity:ease(start),transform:"translateY("+((1-ease(start))*48)+"px) scale("+(0.92+ease(start)*.08)+")"});
+ const box=(left,top,width,height)=>({position:"absolute",left,top,width,height});
+ const row={display:"flex",alignItems:"center",justifyContent:"center",gap:22};
+ const card={...row,background:W,borderRadius:30,boxShadow:"0 7px 0 #ded7cb,0 18px 34px #0d14201f"};
+ const root={position:"absolute",inset:0,fontFamily:p.font,fontWeight:800,color:D,fontSize:52,lineHeight:1.28};
+ const paper={...root,background:p.transparentBackground?"transparent":"radial-gradient(#d9d3c9 1.8px,transparent 2px) 0 0 / 36px 36px, #f6f3ec"};
+ const move=ease(2.25,.78);
+return __jsx("div",{"style":paper},(__jsx("div",{"style":{...box(0,92,1920,150),...row,fontSize:82,...pop(0)}},(move>.48?p.c:p.f))),(__jsx("div",{"style":{...box(200+move*12,354,630,338),...card,flexDirection:"column",fontSize:80,...pop(.25)}},(p.a),(__jsx("div",{"style":{...pop(1.47),borderRadius:60,background:O,color:W,fontSize:47,padding:"14px 45px"}},(p.b))))),(__jsx("svg",{"width":1920,"height":1080,"style":{...box(0,0,1920,1080)}},(__jsx("path",{"d":"M842 523 L1065 523","stroke":O,"strokeWidth":"10","strokeDasharray":"230","strokeDashoffset":230*(1-ease(2.56,.78))})),(__jsx("path",{"d":"M1038 493 L1070 523 L1038 553","stroke":O,"strokeWidth":"10","fill":"none","opacity":ease(2.93)})))),(__jsx("div",{"style":{...box(1085,354,630,338),...card,background:O,color:W,flexDirection:"column",...pop(3.18)}},(__jsx("div",{"style":{fontSize:46,color:"#fff6e5"}},(p.d))),(__jsx("div",{"style":{fontSize:83,...pop(4.81)}},(p.e))))))
+}
+return Template
+})
+</script></html>

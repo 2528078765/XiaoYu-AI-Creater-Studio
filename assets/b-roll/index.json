@@ -1,0 +1,1923 @@
+{
+  "schema_version": 1,
+  "project": "XiaoYu-AI-Creater-Studio",
+  "source": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+  "count": 22,
+  "items": [
+    {
+      "id": "B01",
+      "title": "会员抽屉开合",
+      "tags": [
+        "权益与试用",
+        "会员抽屉开合",
+        "权益",
+        "会员",
+        "服务"
+      ],
+      "usage": "适合表现权益、会员、服务。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "B01",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《会员抽屉开合》 B01 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B01.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B01.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.0,
+      "frames": 120,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B01.mp4 -ss 0.5 -t 3 -an -c:v libx264 B01-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/objects/render.py take 1",
+      "editable_source": "source/objects/studio.py",
+      "parameters": "studio.py 中修改 B01 的镜头和动作。",
+      "files": [
+        {
+          "path": "source/objects/render.py",
+          "bytes": 1783,
+          "sha256": "471a33f6d7039e978ce3fc1ec1f7fc8875f35fcbde600d3be5066a010b8402a6"
+        },
+        {
+          "path": "source/objects/studio.py",
+          "bytes": 26110,
+          "sha256": "6c05877e2b62d1921ef0ccb6cb98138344a4a50dee7011499b2f5fa678aa1d6b"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B01.mp4",
+          "bytes": 2980817,
+          "sha256": "019fb67af8d03d740595b9ca61887e7496b5a19d59943786a59ccf1e38871cc9"
+        },
+        {
+          "path": "preview/B01.jpg",
+          "bytes": 27408,
+          "sha256": "1806ae6a2092055141f5b10de676387b220e788dffd3c57f4c760cc891b9bc36"
+        }
+      ],
+      "sha256": "019fb67af8d03d740595b9ca61887e7496b5a19d59943786a59ccf1e38871cc9",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B02",
+      "title": "试用日历翻页",
+      "tags": [
+        "权益与试用",
+        "试用日历翻页",
+        "日期",
+        "试用",
+        "到期"
+      ],
+      "usage": "适合表现日期、试用、到期。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "B02",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《试用日历翻页》 B02 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B02.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B02.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.0,
+      "frames": 120,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B02.mp4 -ss 0.5 -t 3 -an -c:v libx264 B02-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/objects/render.py take 2",
+      "editable_source": "source/objects/studio.py",
+      "parameters": "studio.py 中修改 B02 的镜头和动作。",
+      "files": [
+        {
+          "path": "source/objects/render.py",
+          "bytes": 1783,
+          "sha256": "471a33f6d7039e978ce3fc1ec1f7fc8875f35fcbde600d3be5066a010b8402a6"
+        },
+        {
+          "path": "source/objects/studio.py",
+          "bytes": 26110,
+          "sha256": "6c05877e2b62d1921ef0ccb6cb98138344a4a50dee7011499b2f5fa678aa1d6b"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B02.mp4",
+          "bytes": 3130738,
+          "sha256": "ec6d17be63de180c02b952fc129c5e4ab39528aa51ea932cfdc4a82a3dcbc6ad"
+        },
+        {
+          "path": "preview/B02.jpg",
+          "bytes": 28192,
+          "sha256": "30f6be08288817b77821b2c1b1a7644ffd6e7b352bcd6ca537ffd0193a8aeed1"
+        }
+      ],
+      "sha256": "ec6d17be63de180c02b952fc129c5e4ab39528aa51ea932cfdc4a82a3dcbc6ad",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B03",
+      "title": "胶片穿过光台",
+      "tags": [
+        "视频与音乐",
+        "胶片穿过光台",
+        "胶片",
+        "视频",
+        "生成"
+      ],
+      "usage": "适合表现胶片、视频、生成。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "B03",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《胶片穿过光台》 B03 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B03.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B03.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.0,
+      "frames": 120,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B03.mp4 -ss 0.5 -t 3 -an -c:v libx264 B03-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/objects/render.py take 3",
+      "editable_source": "source/objects/studio.py",
+      "parameters": "studio.py 中修改 B03 的镜头和动作。",
+      "files": [
+        {
+          "path": "source/objects/render.py",
+          "bytes": 1783,
+          "sha256": "471a33f6d7039e978ce3fc1ec1f7fc8875f35fcbde600d3be5066a010b8402a6"
+        },
+        {
+          "path": "source/objects/studio.py",
+          "bytes": 26110,
+          "sha256": "6c05877e2b62d1921ef0ccb6cb98138344a4a50dee7011499b2f5fa678aa1d6b"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B03.mp4",
+          "bytes": 4467237,
+          "sha256": "147a8a9481b6ccd2d95f244780a3f0e475bcd17abcbee54d92675a5da9a6a16d"
+        },
+        {
+          "path": "preview/B03.jpg",
+          "bytes": 44935,
+          "sha256": "e1b4e1ba3e19fdabc51627d6e663942000b918e2c9edc15e6f0daedff0eb558a"
+        }
+      ],
+      "sha256": "147a8a9481b6ccd2d95f244780a3f0e475bcd17abcbee54d92675a5da9a6a16d",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B04",
+      "title": "唱针落入唱片",
+      "tags": [
+        "视频与音乐",
+        "唱针落入唱片",
+        "配乐",
+        "音频",
+        "音乐"
+      ],
+      "usage": "适合表现配乐、音频、音乐。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "B04",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《唱针落入唱片》 B04 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B04.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B04.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.0,
+      "frames": 120,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B04.mp4 -ss 0.5 -t 3 -an -c:v libx264 B04-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/objects/render.py take 4",
+      "editable_source": "source/objects/studio.py",
+      "parameters": "studio.py 中修改 B04 的镜头和动作。",
+      "files": [
+        {
+          "path": "source/objects/render.py",
+          "bytes": 1783,
+          "sha256": "471a33f6d7039e978ce3fc1ec1f7fc8875f35fcbde600d3be5066a010b8402a6"
+        },
+        {
+          "path": "source/objects/studio.py",
+          "bytes": 26110,
+          "sha256": "6c05877e2b62d1921ef0ccb6cb98138344a4a50dee7011499b2f5fa678aa1d6b"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B04.mp4",
+          "bytes": 4543155,
+          "sha256": "3c24622027991e50f8411b3a60e348b0a3d0d20d2674229054d8c0b157b45e1f"
+        },
+        {
+          "path": "preview/B04.jpg",
+          "bytes": 41598,
+          "sha256": "f4a1da3e7e496f67f6aeab853c7bdbe862ea8edf45bfeba9033150eac7684549"
+        }
+      ],
+      "sha256": "3c24622027991e50f8411b3a60e348b0a3d0d20d2674229054d8c0b157b45e1f",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B05",
+      "title": "算力风扇启动",
+      "tags": [
+        "算力与存储",
+        "算力风扇启动",
+        "GPU",
+        "推理",
+        "等待"
+      ],
+      "usage": "适合表现GPU、推理、等待。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "B05",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《算力风扇启动》 B05 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B05.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B05.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.0,
+      "frames": 120,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B05.mp4 -ss 0.5 -t 3 -an -c:v libx264 B05-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/objects/render.py take 5",
+      "editable_source": "source/objects/studio.py",
+      "parameters": "studio.py 中修改 B05 的镜头和动作。",
+      "files": [
+        {
+          "path": "source/objects/render.py",
+          "bytes": 1783,
+          "sha256": "471a33f6d7039e978ce3fc1ec1f7fc8875f35fcbde600d3be5066a010b8402a6"
+        },
+        {
+          "path": "source/objects/studio.py",
+          "bytes": 26110,
+          "sha256": "6c05877e2b62d1921ef0ccb6cb98138344a4a50dee7011499b2f5fa678aa1d6b"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B05.mp4",
+          "bytes": 6648239,
+          "sha256": "8e64b2e95ca1f3a2f51cf8f9b2f49109d5a3e43ddc4f759a084f6e42263b64ad"
+        },
+        {
+          "path": "preview/B05.jpg",
+          "bytes": 57686,
+          "sha256": "0756bffef4d823d4d642b18a984e42ec8bb4646f128e56a9b48222b0389c8227"
+        }
+      ],
+      "sha256": "8e64b2e95ca1f3a2f51cf8f9b2f49109d5a3e43ddc4f759a084f6e42263b64ad",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B06",
+      "title": "文件汇入云盘",
+      "tags": [
+        "算力与存储",
+        "文件汇入云盘",
+        "同步",
+        "云存储",
+        "备份"
+      ],
+      "usage": "适合表现同步、云存储、备份。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "B06",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《文件汇入云盘》 B06 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B06.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B06.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.0,
+      "frames": 120,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B06.mp4 -ss 0.5 -t 3 -an -c:v libx264 B06-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/objects/render.py take 6",
+      "editable_source": "source/objects/studio.py",
+      "parameters": "studio.py 中修改 B06 的镜头和动作。",
+      "files": [
+        {
+          "path": "source/objects/render.py",
+          "bytes": 1783,
+          "sha256": "471a33f6d7039e978ce3fc1ec1f7fc8875f35fcbde600d3be5066a010b8402a6"
+        },
+        {
+          "path": "source/objects/studio.py",
+          "bytes": 26110,
+          "sha256": "6c05877e2b62d1921ef0ccb6cb98138344a4a50dee7011499b2f5fa678aa1d6b"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B06.mp4",
+          "bytes": 1958793,
+          "sha256": "425da1e48b6f13dfd7cf2fe3009c51af5f812a1103407aa3f6f990739b8bd3b0"
+        },
+        {
+          "path": "preview/B06.jpg",
+          "bytes": 15023,
+          "sha256": "1a21e1e83b0a4ecf4a8a0c3778ec884f2ae1519e8176d8077fe3516cbecfa5ca"
+        }
+      ],
+      "sha256": "425da1e48b6f13dfd7cf2fe3009c51af5f812a1103407aa3f6f990739b8bd3b0",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B07",
+      "title": "接口数据传输",
+      "tags": [
+        "用量与结算",
+        "接口数据传输",
+        "API",
+        "传输",
+        "数据"
+      ],
+      "usage": "适合表现API、传输、数据。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "B07",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《接口数据传输》 B07 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B07.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B07.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.0,
+      "frames": 120,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B07.mp4 -ss 0.5 -t 3 -an -c:v libx264 B07-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/objects/render.py take 7",
+      "editable_source": "source/objects/studio.py",
+      "parameters": "studio.py 中修改 B07 的镜头和动作。",
+      "files": [
+        {
+          "path": "source/objects/render.py",
+          "bytes": 1783,
+          "sha256": "471a33f6d7039e978ce3fc1ec1f7fc8875f35fcbde600d3be5066a010b8402a6"
+        },
+        {
+          "path": "source/objects/studio.py",
+          "bytes": 26110,
+          "sha256": "6c05877e2b62d1921ef0ccb6cb98138344a4a50dee7011499b2f5fa678aa1d6b"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B07.mp4",
+          "bytes": 2008839,
+          "sha256": "a50500e246fabebb9263bd1555423f14b5e29f1071163c024c6f878e86841af4"
+        },
+        {
+          "path": "preview/B07.jpg",
+          "bytes": 16175,
+          "sha256": "822fa9cb945e5c6b5a494e972d385fd4f140a4cc7e7d6da132b6cc03d7105dee"
+        }
+      ],
+      "sha256": "a50500e246fabebb9263bd1555423f14b5e29f1071163c024c6f878e86841af4",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B08",
+      "title": "小票打印结算",
+      "tags": [
+        "用量与结算",
+        "小票打印结算",
+        "费用",
+        "账单",
+        "价格"
+      ],
+      "usage": "适合表现费用、账单、价格。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "B08",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《小票打印结算》 B08 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B08.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B08.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.0,
+      "frames": 120,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B08.mp4 -ss 0.5 -t 3 -an -c:v libx264 B08-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/objects/render.py take 8",
+      "editable_source": "source/objects/studio.py",
+      "parameters": "studio.py 中修改 B08 的镜头和动作。",
+      "files": [
+        {
+          "path": "source/objects/render.py",
+          "bytes": 1783,
+          "sha256": "471a33f6d7039e978ce3fc1ec1f7fc8875f35fcbde600d3be5066a010b8402a6"
+        },
+        {
+          "path": "source/objects/studio.py",
+          "bytes": 26110,
+          "sha256": "6c05877e2b62d1921ef0ccb6cb98138344a4a50dee7011499b2f5fa678aa1d6b"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B08.mp4",
+          "bytes": 2539950,
+          "sha256": "3b8bb53eae9be94a38170b14475817608dc40064c8fdfd78ccf614e4e33f54f0"
+        },
+        {
+          "path": "preview/B08.jpg",
+          "bytes": 20731,
+          "sha256": "df946af62e3ca67ecf8d793a5e0ff7f5df10a9ede9303e0506581059767df1a8"
+        }
+      ],
+      "sha256": "3b8bb53eae9be94a38170b14475817608dc40064c8fdfd78ccf614e4e33f54f0",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B09",
+      "title": "单张产品图入场",
+      "tags": [
+        "产品与素材",
+        "单张产品图入场",
+        "产品",
+        "静物",
+        "音箱"
+      ],
+      "usage": "适合表现产品、静物、音箱。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "B09",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《单张产品图入场》 B09 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B09.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B09.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.0,
+      "frames": 120,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B09.mp4 -ss 0.5 -t 3 -an -c:v libx264 B09-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/product/encode.py take 9",
+      "editable_source": "source/product/layouts.py",
+      "parameters": "design.py 改文案，speaker.frag 改材质，layouts.py 改时序，studio.py 改机位。",
+      "files": [
+        {
+          "path": "source/product/design.py",
+          "bytes": 6854,
+          "sha256": "640f16982bdc1bcf2bd2168bad0268818823043c9f29b1b240f15e3c29b417d1"
+        },
+        {
+          "path": "source/product/encode.py",
+          "bytes": 1653,
+          "sha256": "40cfb64d69dd68546f9317fe9ea6fc8702665ed94badfb0d39a679696eddd4f2"
+        },
+        {
+          "path": "source/product/layouts.py",
+          "bytes": 5049,
+          "sha256": "b214039be08c098d9653c270abe9e31d9e7d5816562e3661369c52e5b61b29db"
+        },
+        {
+          "path": "source/product/speaker.frag",
+          "bytes": 6277,
+          "sha256": "dd9cda95b24f75b1161b3ac2fa11cb13e4285190bdeab1f9c48bd54e02c7e84e"
+        },
+        {
+          "path": "source/product/stage.py",
+          "bytes": 2134,
+          "sha256": "c96210c8fa059bb192e152ca4d71c2b4e06f60e8afe54186038559cd68887d9b"
+        },
+        {
+          "path": "source/product/studio.py",
+          "bytes": 3199,
+          "sha256": "f87a040097fd5b7101d04c0b12adb0a589cb9ab2ea99c3c64498c79a64a901ad"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B09.mp4",
+          "bytes": 2255845,
+          "sha256": "1a15d472ad75c27ce7ff3761b14c3dcc76aec5bffdff3fee6035b78257ee9dac"
+        },
+        {
+          "path": "preview/B09.jpg",
+          "bytes": 32589,
+          "sha256": "cd12c646a99330b5fad2310bfbfbab1bade591ba0ac454885ff70bb7ec9a361d"
+        }
+      ],
+      "sha256": "1a15d472ad75c27ce7ff3761b14c3dcc76aec5bffdff3fee6035b78257ee9dac",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B10",
+      "title": "需求文档展开",
+      "tags": [
+        "需求与交付",
+        "需求文档展开",
+        "文档",
+        "需求",
+        "规划"
+      ],
+      "usage": "适合表现文档、需求、规划。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "B10",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《需求文档展开》 B10 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B10.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B10.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 5.5,
+      "frames": 165,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B10.mp4 -ss 0.5 -t 3 -an -c:v libx264 B10-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/product/encode.py take 10",
+      "editable_source": "source/product/layouts.py",
+      "parameters": "design.py 改文案，speaker.frag 改材质，layouts.py 改时序，studio.py 改机位。",
+      "files": [
+        {
+          "path": "source/product/design.py",
+          "bytes": 6854,
+          "sha256": "640f16982bdc1bcf2bd2168bad0268818823043c9f29b1b240f15e3c29b417d1"
+        },
+        {
+          "path": "source/product/encode.py",
+          "bytes": 1653,
+          "sha256": "40cfb64d69dd68546f9317fe9ea6fc8702665ed94badfb0d39a679696eddd4f2"
+        },
+        {
+          "path": "source/product/layouts.py",
+          "bytes": 5049,
+          "sha256": "b214039be08c098d9653c270abe9e31d9e7d5816562e3661369c52e5b61b29db"
+        },
+        {
+          "path": "source/product/speaker.frag",
+          "bytes": 6277,
+          "sha256": "dd9cda95b24f75b1161b3ac2fa11cb13e4285190bdeab1f9c48bd54e02c7e84e"
+        },
+        {
+          "path": "source/product/stage.py",
+          "bytes": 2134,
+          "sha256": "c96210c8fa059bb192e152ca4d71c2b4e06f60e8afe54186038559cd68887d9b"
+        },
+        {
+          "path": "source/product/studio.py",
+          "bytes": 3199,
+          "sha256": "f87a040097fd5b7101d04c0b12adb0a589cb9ab2ea99c3c64498c79a64a901ad"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B10.mp4",
+          "bytes": 2157202,
+          "sha256": "4e214454bf0cc1ca51e1b229a41dc12de86e1de1003af3e7c560c1f13c008da8"
+        },
+        {
+          "path": "preview/B10.jpg",
+          "bytes": 32047,
+          "sha256": "9cd92083711ba4993363b9e452ced2ee450d0b0700f030af251fcfdeca606d64"
+        }
+      ],
+      "sha256": "4e214454bf0cc1ca51e1b229a41dc12de86e1de1003af3e7c560c1f13c008da8",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B11",
+      "title": "竖版长图滑览",
+      "tags": [
+        "产品与素材",
+        "竖版长图滑览",
+        "商品",
+        "详情",
+        "卖点"
+      ],
+      "usage": "适合表现商品、详情、卖点。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "B11",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《竖版长图滑览》 B11 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B11.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B11.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 6.0,
+      "frames": 180,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B11.mp4 -ss 0.5 -t 3 -an -c:v libx264 B11-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/product/encode.py take 11",
+      "editable_source": "source/product/layouts.py",
+      "parameters": "design.py 改文案，speaker.frag 改材质，layouts.py 改时序，studio.py 改机位。",
+      "files": [
+        {
+          "path": "source/product/design.py",
+          "bytes": 6854,
+          "sha256": "640f16982bdc1bcf2bd2168bad0268818823043c9f29b1b240f15e3c29b417d1"
+        },
+        {
+          "path": "source/product/encode.py",
+          "bytes": 1653,
+          "sha256": "40cfb64d69dd68546f9317fe9ea6fc8702665ed94badfb0d39a679696eddd4f2"
+        },
+        {
+          "path": "source/product/layouts.py",
+          "bytes": 5049,
+          "sha256": "b214039be08c098d9653c270abe9e31d9e7d5816562e3661369c52e5b61b29db"
+        },
+        {
+          "path": "source/product/speaker.frag",
+          "bytes": 6277,
+          "sha256": "dd9cda95b24f75b1161b3ac2fa11cb13e4285190bdeab1f9c48bd54e02c7e84e"
+        },
+        {
+          "path": "source/product/stage.py",
+          "bytes": 2134,
+          "sha256": "c96210c8fa059bb192e152ca4d71c2b4e06f60e8afe54186038559cd68887d9b"
+        },
+        {
+          "path": "source/product/studio.py",
+          "bytes": 3199,
+          "sha256": "f87a040097fd5b7101d04c0b12adb0a589cb9ab2ea99c3c64498c79a64a901ad"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B11.mp4",
+          "bytes": 1654610,
+          "sha256": "909c2870638971414fc355489ef301b589a4c79457d22b4fb8fb91e53cc078dd"
+        },
+        {
+          "path": "preview/B11.jpg",
+          "bytes": 28786,
+          "sha256": "df12b2b6524f1d4be8252a232cd99c954a28bf63a058e505bf1b8f60c6a58ea7"
+        }
+      ],
+      "sha256": "909c2870638971414fc355489ef301b589a4c79457d22b4fb8fb91e53cc078dd",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B12",
+      "title": "九宫格镜头板",
+      "tags": [
+        "产品与素材",
+        "九宫格镜头板",
+        "分镜",
+        "多角度",
+        "排版"
+      ],
+      "usage": "适合表现分镜、多角度、排版。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "B12",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《九宫格镜头板》 B12 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B12.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B12.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 5.0,
+      "frames": 150,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B12.mp4 -ss 0.5 -t 3 -an -c:v libx264 B12-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/product/encode.py take 12",
+      "editable_source": "source/product/layouts.py",
+      "parameters": "design.py 改文案，speaker.frag 改材质，layouts.py 改时序，studio.py 改机位。",
+      "files": [
+        {
+          "path": "source/product/design.py",
+          "bytes": 6854,
+          "sha256": "640f16982bdc1bcf2bd2168bad0268818823043c9f29b1b240f15e3c29b417d1"
+        },
+        {
+          "path": "source/product/encode.py",
+          "bytes": 1653,
+          "sha256": "40cfb64d69dd68546f9317fe9ea6fc8702665ed94badfb0d39a679696eddd4f2"
+        },
+        {
+          "path": "source/product/layouts.py",
+          "bytes": 5049,
+          "sha256": "b214039be08c098d9653c270abe9e31d9e7d5816562e3661369c52e5b61b29db"
+        },
+        {
+          "path": "source/product/speaker.frag",
+          "bytes": 6277,
+          "sha256": "dd9cda95b24f75b1161b3ac2fa11cb13e4285190bdeab1f9c48bd54e02c7e84e"
+        },
+        {
+          "path": "source/product/stage.py",
+          "bytes": 2134,
+          "sha256": "c96210c8fa059bb192e152ca4d71c2b4e06f60e8afe54186038559cd68887d9b"
+        },
+        {
+          "path": "source/product/studio.py",
+          "bytes": 3199,
+          "sha256": "f87a040097fd5b7101d04c0b12adb0a589cb9ab2ea99c3c64498c79a64a901ad"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B12.mp4",
+          "bytes": 3709989,
+          "sha256": "846d460997ed76fe05be7379d9f52deafd55c0be1caf18485e77572e7ba31a65"
+        },
+        {
+          "path": "preview/B12.jpg",
+          "bytes": 49181,
+          "sha256": "aab68241cf3af3c2c9cf30713076bc53fa97e763679564d7c4fb90cfb27c9d1c"
+        }
+      ],
+      "sha256": "846d460997ed76fe05be7379d9f52deafd55c0be1caf18485e77572e7ba31a65",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B13",
+      "title": "产品短片特写",
+      "tags": [
+        "产品与素材",
+        "产品短片特写",
+        "短片",
+        "材质",
+        "特写"
+      ],
+      "usage": "适合表现短片、材质、特写。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "B13",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《产品短片特写》 B13 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B13.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B13.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 6.0,
+      "frames": 180,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B13.mp4 -ss 0.5 -t 3 -an -c:v libx264 B13-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/product/encode.py take 13",
+      "editable_source": "source/product/studio.py",
+      "parameters": "design.py 改文案，speaker.frag 改材质，layouts.py 改时序，studio.py 改机位。",
+      "files": [
+        {
+          "path": "source/product/design.py",
+          "bytes": 6854,
+          "sha256": "640f16982bdc1bcf2bd2168bad0268818823043c9f29b1b240f15e3c29b417d1"
+        },
+        {
+          "path": "source/product/encode.py",
+          "bytes": 1653,
+          "sha256": "40cfb64d69dd68546f9317fe9ea6fc8702665ed94badfb0d39a679696eddd4f2"
+        },
+        {
+          "path": "source/product/layouts.py",
+          "bytes": 5049,
+          "sha256": "b214039be08c098d9653c270abe9e31d9e7d5816562e3661369c52e5b61b29db"
+        },
+        {
+          "path": "source/product/speaker.frag",
+          "bytes": 6277,
+          "sha256": "dd9cda95b24f75b1161b3ac2fa11cb13e4285190bdeab1f9c48bd54e02c7e84e"
+        },
+        {
+          "path": "source/product/stage.py",
+          "bytes": 2134,
+          "sha256": "c96210c8fa059bb192e152ca4d71c2b4e06f60e8afe54186038559cd68887d9b"
+        },
+        {
+          "path": "source/product/studio.py",
+          "bytes": 3199,
+          "sha256": "f87a040097fd5b7101d04c0b12adb0a589cb9ab2ea99c3c64498c79a64a901ad"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B13.mp4",
+          "bytes": 5523842,
+          "sha256": "5df19f75d263570865b380ff7db5f323a0b9626824de25db230579100ccf4a47"
+        },
+        {
+          "path": "preview/B13.jpg",
+          "bytes": 15034,
+          "sha256": "5b0281f12fdd0c8ecbde04dce393a6720c0e180f2eed04b0d42b01ded1137e51"
+        }
+      ],
+      "sha256": "5df19f75d263570865b380ff7db5f323a0b9626824de25db230579100ccf4a47",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B14",
+      "title": "产品网页漫游",
+      "tags": [
+        "网页与验收",
+        "产品网页漫游",
+        "网页",
+        "漫游",
+        "展示"
+      ],
+      "usage": "适合表现网页、漫游、展示。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "B14",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《产品网页漫游》 B14 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B14.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B14.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 5.5,
+      "frames": 165,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B14.mp4 -ss 0.5 -t 3 -an -c:v libx264 B14-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/product/encode.py take 14",
+      "editable_source": "source/product/layouts.py",
+      "parameters": "design.py 改文案，speaker.frag 改材质，layouts.py 改时序，studio.py 改机位。",
+      "files": [
+        {
+          "path": "source/product/design.py",
+          "bytes": 6854,
+          "sha256": "640f16982bdc1bcf2bd2168bad0268818823043c9f29b1b240f15e3c29b417d1"
+        },
+        {
+          "path": "source/product/encode.py",
+          "bytes": 1653,
+          "sha256": "40cfb64d69dd68546f9317fe9ea6fc8702665ed94badfb0d39a679696eddd4f2"
+        },
+        {
+          "path": "source/product/layouts.py",
+          "bytes": 5049,
+          "sha256": "b214039be08c098d9653c270abe9e31d9e7d5816562e3661369c52e5b61b29db"
+        },
+        {
+          "path": "source/product/speaker.frag",
+          "bytes": 6277,
+          "sha256": "dd9cda95b24f75b1161b3ac2fa11cb13e4285190bdeab1f9c48bd54e02c7e84e"
+        },
+        {
+          "path": "source/product/stage.py",
+          "bytes": 2134,
+          "sha256": "c96210c8fa059bb192e152ca4d71c2b4e06f60e8afe54186038559cd68887d9b"
+        },
+        {
+          "path": "source/product/studio.py",
+          "bytes": 3199,
+          "sha256": "f87a040097fd5b7101d04c0b12adb0a589cb9ab2ea99c3c64498c79a64a901ad"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B14.mp4",
+          "bytes": 2522407,
+          "sha256": "6e4a1606c2424f47120b7489a77dfd69787b6a46f2cdc1a16e147ea33e97f37d"
+        },
+        {
+          "path": "preview/B14.jpg",
+          "bytes": 30099,
+          "sha256": "119363474be8ab34b95b6980bd01e57c0be3e304d9af6930b5cf06772e701e74"
+        }
+      ],
+      "sha256": "6e4a1606c2424f47120b7489a77dfd69787b6a46f2cdc1a16e147ea33e97f37d",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B15",
+      "title": "桌面移动端并看",
+      "tags": [
+        "网页与验收",
+        "桌面移动端并看",
+        "适配",
+        "桌面",
+        "手机"
+      ],
+      "usage": "适合表现适配、桌面、手机。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "B15",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《桌面移动端并看》 B15 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B15.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B15.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 5.0,
+      "frames": 150,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B15.mp4 -ss 0.5 -t 3 -an -c:v libx264 B15-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/product/encode.py take 15",
+      "editable_source": "source/product/layouts.py",
+      "parameters": "design.py 改文案，speaker.frag 改材质，layouts.py 改时序，studio.py 改机位。",
+      "files": [
+        {
+          "path": "source/product/design.py",
+          "bytes": 6854,
+          "sha256": "640f16982bdc1bcf2bd2168bad0268818823043c9f29b1b240f15e3c29b417d1"
+        },
+        {
+          "path": "source/product/encode.py",
+          "bytes": 1653,
+          "sha256": "40cfb64d69dd68546f9317fe9ea6fc8702665ed94badfb0d39a679696eddd4f2"
+        },
+        {
+          "path": "source/product/layouts.py",
+          "bytes": 5049,
+          "sha256": "b214039be08c098d9653c270abe9e31d9e7d5816562e3661369c52e5b61b29db"
+        },
+        {
+          "path": "source/product/speaker.frag",
+          "bytes": 6277,
+          "sha256": "dd9cda95b24f75b1161b3ac2fa11cb13e4285190bdeab1f9c48bd54e02c7e84e"
+        },
+        {
+          "path": "source/product/stage.py",
+          "bytes": 2134,
+          "sha256": "c96210c8fa059bb192e152ca4d71c2b4e06f60e8afe54186038559cd68887d9b"
+        },
+        {
+          "path": "source/product/studio.py",
+          "bytes": 3199,
+          "sha256": "f87a040097fd5b7101d04c0b12adb0a589cb9ab2ea99c3c64498c79a64a901ad"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B15.mp4",
+          "bytes": 2205210,
+          "sha256": "595cce33fdd837d73018a1a04bd9640e2970d940b6a40161516f912d62f66536"
+        },
+        {
+          "path": "preview/B15.jpg",
+          "bytes": 35291,
+          "sha256": "8aa316882929bd9cb1e1baa9db43084ef4cd540c92645ec848c8b63b02114aa9"
+        }
+      ],
+      "sha256": "595cce33fdd837d73018a1a04bd9640e2970d940b6a40161516f912d62f66536",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B16",
+      "title": "成果集合交付",
+      "tags": [
+        "需求与交付",
+        "成果集合交付",
+        "验收",
+        "交付",
+        "成果"
+      ],
+      "usage": "适合表现验收、交付、成果。原创动画示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "B16",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《成果集合交付》 B16 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B16.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B16.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 5.5,
+      "frames": 165,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。渲染脚本改用外部依赖和本机字体名。",
+      "example": "ffmpeg -n -i clips/B16.mp4 -ss 0.5 -t 3 -an -c:v libx264 B16-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "NumPy",
+        "Pillow",
+        "ModernGL",
+        "glcontext",
+        "OpenGL 4.3",
+        "本机字体"
+      ],
+      "edit": "python source/product/encode.py take 16",
+      "editable_source": "source/product/layouts.py",
+      "parameters": "design.py 改文案，speaker.frag 改材质，layouts.py 改时序，studio.py 改机位。",
+      "files": [
+        {
+          "path": "source/product/design.py",
+          "bytes": 6854,
+          "sha256": "640f16982bdc1bcf2bd2168bad0268818823043c9f29b1b240f15e3c29b417d1"
+        },
+        {
+          "path": "source/product/encode.py",
+          "bytes": 1653,
+          "sha256": "40cfb64d69dd68546f9317fe9ea6fc8702665ed94badfb0d39a679696eddd4f2"
+        },
+        {
+          "path": "source/product/layouts.py",
+          "bytes": 5049,
+          "sha256": "b214039be08c098d9653c270abe9e31d9e7d5816562e3661369c52e5b61b29db"
+        },
+        {
+          "path": "source/product/speaker.frag",
+          "bytes": 6277,
+          "sha256": "dd9cda95b24f75b1161b3ac2fa11cb13e4285190bdeab1f9c48bd54e02c7e84e"
+        },
+        {
+          "path": "source/product/stage.py",
+          "bytes": 2134,
+          "sha256": "c96210c8fa059bb192e152ca4d71c2b4e06f60e8afe54186038559cd68887d9b"
+        },
+        {
+          "path": "source/product/studio.py",
+          "bytes": 3199,
+          "sha256": "f87a040097fd5b7101d04c0b12adb0a589cb9ab2ea99c3c64498c79a64a901ad"
+        },
+        {
+          "path": "source/requirements.txt",
+          "bytes": 62,
+          "sha256": "0d51d7bd92834fbd65ad7b9f6c6166c170ad3450fef5daa7bfcdc79ca17fbe19"
+        },
+        {
+          "path": "clips/B16.mp4",
+          "bytes": 3504407,
+          "sha256": "1545835742f68c36cfe72b086d9e433eb221ffbc4cd615b3b183ed36100113bd"
+        },
+        {
+          "path": "preview/B16.jpg",
+          "bytes": 51808,
+          "sha256": "1d39a1a2758fd182816a914d9e04c152400ff13d18a137813c506816e263f709"
+        }
+      ],
+      "sha256": "1545835742f68c36cfe72b086d9e433eb221ffbc4cd615b3b183ed36100113bd",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B17",
+      "title": "芯片上电与数据传输",
+      "tags": [
+        "算力与存储",
+        "芯片上电与数据传输",
+        "CPU",
+        "硬件",
+        "推理"
+      ],
+      "usage": "适合表现CPU、硬件、推理。芯片落座，脉冲沿电路扩散。适合计算、模型推理与硬件主题。 00:01.05 芯片落座，00:01.58 起信号向外扩散。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "原创动画",
+        "original_id": "B17",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《芯片上电与数据传输》 B17 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B17.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B17.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 6.0,
+      "frames": 180,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。预览图移除完整色彩配置段，未重新编码。",
+      "example": "ffmpeg -n -i clips/B17.mp4 -ss 0.5 -t 3 -an -c:v libx264 B17-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "Playwright",
+        "Chromium"
+      ],
+      "editable_source": "source/chip/chip-pulse-b3d8.html",
+      "edit": "python source/chip/render-pulse-b3d8.py take.mp4",
+      "parameters": "HTML 中修改绘制与时间函数，配套脚本用于离线渲染。",
+      "files": [
+        {
+          "path": "source/chip/chip-pulse-b3d8.html",
+          "bytes": 17167,
+          "sha256": "eb5fa250aef8f39940d89f3e6e47bb90a969834f346ab5d2a94e40f3db66b7a3"
+        },
+        {
+          "path": "source/chip/render-pulse-b3d8.py",
+          "bytes": 2560,
+          "sha256": "5253e46cbe2b810c2d9bc6acdf2deae34abfe48f0cc4c6bde66174eaf3de7737"
+        },
+        {
+          "path": "clips/B17.mp4",
+          "bytes": 9799949,
+          "sha256": "5a1147a175d22f944297cdb84dcd03f1a0a6ba97f27df0a3d97ce9331cbbe714"
+        },
+        {
+          "path": "preview/B17.jpg",
+          "bytes": 86065,
+          "sha256": "d5590aad237b4f924b415aed303aa4f20e42a2a60c0a241afb12f88eabe7bba2"
+        }
+      ],
+      "sha256": "5a1147a175d22f944297cdb84dcd03f1a0a6ba97f27df0a3d97ce9331cbbe714",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B18",
+      "title": "纸上起飞",
+      "tags": [
+        "灵感与创作",
+        "纸上起飞",
+        "输入",
+        "灵感",
+        "发送"
+      ],
+      "usage": "适合表现输入、灵感、发送。打字机敲出一句话，折纸飞机从纸面飞出。适合灵感、输入和发送。 00:02.25 纸飞机起飞。画面含 Hello, AI!。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "原创动画",
+        "original_id": "B18",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《纸上起飞》 B18 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B18.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B18.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 5.0,
+      "frames": 150,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。预览图移除完整色彩配置段，未重新编码。",
+      "example": "ffmpeg -n -i clips/B18.mp4 -ss 0.5 -t 3 -an -c:v libx264 B18-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "Playwright",
+        "Chromium"
+      ],
+      "editable_source": "source/flight/paperflight-25d.html",
+      "edit": "python source/flight/paperflight-render.py --out take",
+      "parameters": "共享 15 秒动画，第 1 镜，对应 0–5 秒。",
+      "files": [
+        {
+          "path": "source/flight/paperflight-25d.html",
+          "bytes": 23920,
+          "sha256": "d2c6106be75194f497d5f36e2b9fce4de580f8bc3fab61fba401c981dfc16d38"
+        },
+        {
+          "path": "source/flight/paperflight-render.py",
+          "bytes": 2644,
+          "sha256": "886d606ad6bcfa31f9cef2fe0175fc92e5f5b4ab3b89837d6785171df5e24d95"
+        },
+        {
+          "path": "clips/B18.mp4",
+          "bytes": 6348496,
+          "sha256": "8aa1411ee7b6d0a638768b0f8ea9f84286a0454f39596a045deae5dcb1454a3f"
+        },
+        {
+          "path": "preview/B18.jpg",
+          "bytes": 50639,
+          "sha256": "d2c146ddd8124953f68cb448c7d6fd1ce31b5772f9c3b8cbcb01007de61f7722"
+        }
+      ],
+      "sha256": "8aa1411ee7b6d0a638768b0f8ea9f84286a0454f39596a045deae5dcb1454a3f",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B19",
+      "title": "穿越山谷",
+      "tags": [
+        "灵感与创作",
+        "穿越山谷",
+        "传输",
+        "等待",
+        "转场"
+      ],
+      "usage": "适合表现传输、等待、转场。纸飞机穿越群山，与桥上的列车并行。适合传输、等待和转场。 00:02.53 山谷、纸飞机和列车同框。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "原创动画",
+        "original_id": "B19",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《穿越山谷》 B19 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B19.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B19.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 5.0,
+      "frames": 150,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。预览图移除完整色彩配置段，未重新编码。",
+      "example": "ffmpeg -n -i clips/B19.mp4 -ss 0.5 -t 3 -an -c:v libx264 B19-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "Playwright",
+        "Chromium"
+      ],
+      "editable_source": "source/flight/paperflight-25d.html",
+      "edit": "python source/flight/paperflight-render.py --out take",
+      "parameters": "共享 15 秒动画，第 2 镜，对应 5–10 秒。",
+      "files": [
+        {
+          "path": "source/flight/paperflight-25d.html",
+          "bytes": 23920,
+          "sha256": "d2c6106be75194f497d5f36e2b9fce4de580f8bc3fab61fba401c981dfc16d38"
+        },
+        {
+          "path": "source/flight/paperflight-render.py",
+          "bytes": 2644,
+          "sha256": "886d606ad6bcfa31f9cef2fe0175fc92e5f5b4ab3b89837d6785171df5e24d95"
+        },
+        {
+          "path": "clips/B19.mp4",
+          "bytes": 6780662,
+          "sha256": "5ad6304116aa44d809f0120f9e028e87fecf25727cfe1260cd2288e845313f03"
+        },
+        {
+          "path": "preview/B19.jpg",
+          "bytes": 46937,
+          "sha256": "1e81535d74001c5ffa7b058361852f8076a873d6f45baf62505a8cce8d2ecffa"
+        }
+      ],
+      "sha256": "5ad6304116aa44d809f0120f9e028e87fecf25727cfe1260cd2288e845313f03",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B20",
+      "title": "照片显影",
+      "tags": [
+        "灵感与创作",
+        "照片显影",
+        "生成",
+        "相机",
+        "成果"
+      ],
+      "usage": "适合表现生成、相机、成果。相机快门合拢，吐出一张逐渐显影的山谷照片。适合生成结果与成果揭晓。 00:00.73 有单次快门闪光，00:01.43 开始出片，00:04.00 照片清晰。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "原创动画",
+        "original_id": "B20",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《照片显影》 B20 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B20.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B20.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 5.0,
+      "frames": 150,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。预览图移除完整色彩配置段，未重新编码。",
+      "example": "ffmpeg -n -i clips/B20.mp4 -ss 0.5 -t 3 -an -c:v libx264 B20-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "Playwright",
+        "Chromium"
+      ],
+      "editable_source": "source/flight/paperflight-25d.html",
+      "edit": "python source/flight/paperflight-render.py --out take",
+      "parameters": "共享 15 秒动画，第 3 镜，对应 10–15 秒。",
+      "files": [
+        {
+          "path": "source/flight/paperflight-25d.html",
+          "bytes": 23920,
+          "sha256": "d2c6106be75194f497d5f36e2b9fce4de580f8bc3fab61fba401c981dfc16d38"
+        },
+        {
+          "path": "source/flight/paperflight-render.py",
+          "bytes": 2644,
+          "sha256": "886d606ad6bcfa31f9cef2fe0175fc92e5f5b4ab3b89837d6785171df5e24d95"
+        },
+        {
+          "path": "clips/B20.mp4",
+          "bytes": 6003426,
+          "sha256": "1bc07fbcb9113f0225c5018ed656542269402b2b51c0ce079d01e7a3704ebadf"
+        },
+        {
+          "path": "preview/B20.jpg",
+          "bytes": 29919,
+          "sha256": "3e8cef4efdc3a092b74431bdad5eed8c5ebd6a676eb4747876a7c0500770d9ad"
+        }
+      ],
+      "sha256": "1bc07fbcb9113f0225c5018ed656542269402b2b51c0ce079d01e7a3704ebadf",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "B21",
+      "title": "夜航",
+      "tags": [
+        "氛围与空镜",
+        "夜航",
+        "鲸鱼",
+        "电车",
+        "片尾"
+      ],
+      "usage": "适合表现鲸鱼、电车、片尾。发光的鲸与海边电车并行。深蓝夜景、海面倒影与城市灯光，适合留白、情绪转场与片尾。 00:06.50–00:08.50 鲸与电车并行。本版无声。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "原创动画",
+        "original_id": "B21",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《夜航》 B21 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/B21.jpg",
+      "audio": false,
+      "type": "video",
+      "path": "clips/B21.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 12.0,
+      "frames": 360,
+      "format": "H.264 / yuv420p",
+      "changes": "仅保留无声视频，清理容器标签和编码附加信息。预览图移除完整色彩配置段，未重新编码。",
+      "example": "ffmpeg -n -i clips/B21.mp4 -ss 0.5 -t 3 -an -c:v libx264 B21-cut.mp4",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "Playwright",
+        "Chromium"
+      ],
+      "editable_source": "source/night/nighttide-studio.html",
+      "edit": "python source/night/nighttide-render.py take",
+      "parameters": "HTML 中修改绘制与时间函数，配套脚本用于离线渲染。",
+      "files": [
+        {
+          "path": "source/night/nighttide-render.py",
+          "bytes": 1867,
+          "sha256": "1c2966536b5a99f3aca6d88fab6a3b41e3d7058094781b3abc854ec1a4a0f6b4"
+        },
+        {
+          "path": "source/night/nighttide-studio.html",
+          "bytes": 26619,
+          "sha256": "d02f647b1667810e014aa1299e8b54d922753b894171490d715e8b3598dc32e2"
+        },
+        {
+          "path": "clips/B21.mp4",
+          "bytes": 27648021,
+          "sha256": "87fabaacf5cf74515b9268db1436cfd8dc2a68787be2a1cf69a3def82ee8f1ed"
+        },
+        {
+          "path": "preview/B21.jpg",
+          "bytes": 67085,
+          "sha256": "8bf23c0fb6ff997db9f25c85999863d38bb7ee7fc3ed760b75f1dd36d09b2a05"
+        }
+      ],
+      "sha256": "87fabaacf5cf74515b9268db1436cfd8dc2a68787be2a1cf69a3def82ee8f1ed",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "D01",
+      "title": "选题分工的三种剪法",
+      "tags": [
+        "工作流演示",
+        "选题分工的三种剪法"
+      ],
+      "usage": "三种可切换的 12 秒演示。纸面推演、双路分发、界面移焦。播放后用 A / B / C 切换，空格暂停。只作分工示意。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "独立演示",
+        "original_id": "演示 01",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《选题分工的三种剪法》 D01 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/D01.jpg",
+      "audio": false,
+      "path": "source/demo/index.html",
+      "type": "interactive",
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": 12,
+      "fps": null,
+      "editable_source": "source/demo/index.html",
+      "example": "本地浏览器打开 source/demo/index.html",
+      "parameters": "改 jobs、finds、result，A/B/C 切换三组各 12 秒的示意，空格暂停。",
+      "dependencies": [
+        "现代浏览器",
+        "中文字体"
+      ],
+      "changes": "栏目文字通用化，保留 Canvas 动画。预览图移除完整色彩配置段，未重新编码。",
+      "files": [
+        {
+          "path": "source/demo/index.html",
+          "bytes": 10961,
+          "sha256": "4c6121c717e92bedd62f8dd36085cfae04e430ee9e7bd33c86d7473e4a1ffb04"
+        },
+        {
+          "path": "preview/D01.jpg",
+          "bytes": 41915,
+          "sha256": "baab6e89dd22d9efb6117f12f2cb9635ebdcd8c27e2a2f85adcecfe8d13a9b0b"
+        }
+      ],
+      "sha256": "4c6121c717e92bedd62f8dd36085cfae04e430ee9e7bd33c86d7473e4a1ffb04",
+      "variants": 3,
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    }
+  ]
+}

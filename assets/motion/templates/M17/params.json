@@ -1,0 +1,149 @@
+{
+  "name": "M17 交叉检查与退回",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 210,
+  "seconds": 7.0,
+  "properties": [
+    {
+      "key": "product",
+      "label": "项目",
+      "type": "text",
+      "defaultValue": "橙点随身音箱"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "type": "text",
+      "defaultValue": "虚构项目 · 示意"
+    },
+    {
+      "key": "text1",
+      "label": "质检",
+      "type": "text",
+      "defaultValue": "质检"
+    },
+    {
+      "key": "text2",
+      "label": "开发",
+      "type": "text",
+      "defaultValue": "开发"
+    },
+    {
+      "key": "text3",
+      "label": "按钮缺字",
+      "type": "text",
+      "defaultValue": "按钮缺字"
+    },
+    {
+      "key": "text4",
+      "label": "退回修改",
+      "type": "text",
+      "defaultValue": "退回修改"
+    },
+    {
+      "key": "text5",
+      "label": "查看详情",
+      "type": "text",
+      "defaultValue": "查看详情"
+    },
+    {
+      "key": "text6",
+      "label": "复验通过",
+      "type": "text",
+      "defaultValue": "复验通过"
+    },
+    {
+      "key": "text7",
+      "label": "流程改编",
+      "type": "text",
+      "defaultValue": "流程改编"
+    },
+    {
+      "key": "beat1",
+      "label": "动作 1（秒）",
+      "type": "number",
+      "defaultValue": 0.4,
+      "min": 0,
+      "max": 7,
+      "step": 0.01
+    },
+    {
+      "key": "beat2",
+      "label": "动作 2（秒）",
+      "type": "number",
+      "defaultValue": 1.96,
+      "min": 0,
+      "max": 7,
+      "step": 0.01
+    },
+    {
+      "key": "beat3",
+      "label": "动作 3（秒）",
+      "type": "number",
+      "defaultValue": 3.35,
+      "min": 0,
+      "max": 7,
+      "step": 0.01
+    },
+    {
+      "key": "beat4",
+      "label": "动作 4（秒）",
+      "type": "number",
+      "defaultValue": 4.7,
+      "min": 0,
+      "max": 7,
+      "step": 0.01
+    },
+    {
+      "key": "beat5",
+      "label": "动作 5（秒）",
+      "type": "number",
+      "defaultValue": 5.75,
+      "min": 0,
+      "max": 7,
+      "step": 0.01
+    },
+    {
+      "key": "zoom",
+      "label": "主体缩放",
+      "type": "number",
+      "defaultValue": 1,
+      "min": 0.6,
+      "max": 1.05,
+      "step": 0.01
+    },
+    {
+      "key": "accent",
+      "label": "强调色",
+      "type": "color",
+      "defaultValue": "#ed6424"
+    },
+    {
+      "key": "ink",
+      "label": "字色",
+      "type": "color",
+      "defaultValue": "#24272b"
+    },
+    {
+      "key": "paper",
+      "label": "纸色",
+      "type": "color",
+      "defaultValue": "#f7f3ea"
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "type": "font",
+      "defaultValue": "Noto Sans SC"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "type": "boolean",
+      "defaultValue": false
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "name": "M02 档位阶梯聚焦",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 210,
+  "seconds": 7.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "标题",
+      "type": "text",
+      "defaultValue": "哪一档够用？"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "type": "text",
+      "defaultValue": "档位示意"
+    },
+    {
+      "key": "a1",
+      "label": "低档",
+      "type": "text",
+      "defaultValue": "轻量"
+    },
+    {
+      "key": "a2",
+      "label": "中档",
+      "type": "text",
+      "defaultValue": "标准"
+    },
+    {
+      "key": "a3",
+      "label": "高档",
+      "type": "text",
+      "defaultValue": "进阶"
+    },
+    {
+      "key": "b1",
+      "label": "场景一",
+      "type": "text",
+      "defaultValue": "偶尔试试"
+    },
+    {
+      "key": "b2",
+      "label": "场景二",
+      "type": "text",
+      "defaultValue": "每周创作"
+    },
+    {
+      "key": "b3",
+      "label": "场景三",
+      "type": "text",
+      "defaultValue": "团队协作"
+    },
+    {
+      "key": "target",
+      "label": "选中档位",
+      "type": "number",
+      "defaultValue": 2
+    },
+    {
+      "key": "rise1",
+      "label": "一级 / 秒",
+      "type": "number",
+      "defaultValue": 0.22
+    },
+    {
+      "key": "rise2",
+      "label": "二级 / 秒",
+      "type": "number",
+      "defaultValue": 1.34
+    },
+    {
+      "key": "rise3",
+      "label": "三级 / 秒",
+      "type": "number",
+      "defaultValue": 2.46
+    },
+    {
+      "key": "spot",
+      "label": "聚光 / 秒",
+      "type": "number",
+      "defaultValue": 4.02
+    },
+    {
+      "key": "accent",
+      "label": "重点色",
+      "type": "color",
+      "defaultValue": "#F26924"
+    },
+    {
+      "key": "ink",
+      "label": "文字",
+      "type": "color",
+      "defaultValue": "#242528"
+    },
+    {
+      "key": "bg",
+      "label": "底色",
+      "type": "color",
+      "defaultValue": "#F5F1EB"
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "type": "font",
+      "defaultValue": "Noto Sans SC"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "type": "boolean",
+      "defaultValue": false
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>动态预览 · XiaoYu-AI-Creater-Studio</title>
+<style>*{box-sizing:border-box}body{margin:2% auto;max-width:1120px;padding:0 16px;font:15px system-ui;color:#272722;background:#faf8f3}header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}section{background:#eee8df;overflow:hidden;border-radius:12px}#view{transform-origin:top left;position:relative;overflow:hidden}h2{margin:0 auto 0 0}button,select,input{font:inherit;border:1px solid #deded5;border-radius:8px;padding:7px;background:white;accent-color:#cc4e11}button{cursor:pointer}#play{background:#222;color:white}#range{flex:1;min-width:110px}#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:10px}label{font-size:13px}label input,select{display:block;margin-top:4px;width:100%;height:37px}input[type=checkbox]{width:20px}footer{margin:15px 0;color:#746e63}</style>
+<header><h2 id="title"></h2><button id="reset">恢复默认</button><button id="save">保存属性 JSON</button></header>
+<section><div id="view"></div></section>
+<nav><button id="play">播放</button><input aria-label="帧" type="range" id="range" min="0"><output id="out"></output></nav>
+<div id="fields"></div><footer>离线示意 · 暖灰底衬托透明层。改动仅用于试看，导出属性可用于源模板。正式排版与节拍以宿主为准。<br>XiaoYu-AI-Creater-Studio · 原创画面 CC BY 4.0 · 播放器 MIT</footer>
+<script src="../../player.js"></script><script>
+mount({
+  "name": "T05 Agent分工与交付",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 240,
+  "seconds": 8.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "标题",
+      "defaultValue": "一个报名页，三个 Agent 怎么分工？",
+      "type": "text"
+    },
+    {
+      "key": "tag",
+      "label": "角标",
+      "defaultValue": "流程示意",
+      "type": "text"
+    },
+    {
+      "key": "a",
+      "label": "调度",
+      "defaultValue": "策划组",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "分支一",
+      "defaultValue": "开发组",
+      "type": "text"
+    },
+    {
+      "key": "c",
+      "label": "分支二",
+      "defaultValue": "设计组",
+      "type": "text"
+    },
+    {
+      "key": "jobA",
+      "label": "任务",
+      "defaultValue": "拆解需求",
+      "type": "text"
+    },
+    {
+      "key": "jobB",
+      "label": "上路工作",
+      "defaultValue": "写表单",
+      "type": "text"
+    },
+    {
+      "key": "jobC",
+      "label": "下路工作",
+      "defaultValue": "排版面",
+      "type": "text"
+    },
+    {
+      "key": "out",
+      "label": "汇合结果",
+      "defaultValue": "合成页面",
+      "type": "text"
+    },
+    {
+      "key": "folder",
+      "label": "文件夹",
+      "defaultValue": "交付清单",
+      "type": "text"
+    },
+    {
+      "key": "fileA",
+      "label": "产物一",
+      "defaultValue": "报名表单",
+      "type": "text"
+    },
+    {
+      "key": "fileB",
+      "label": "产物二",
+      "defaultValue": "页面样式",
+      "type": "text"
+    },
+    {
+      "key": "fileC",
+      "label": "交付物",
+      "defaultValue": "报名页",
+      "type": "text"
+    },
+    {
+      "key": "enter",
+      "label": "任务出现",
+      "type": "number",
+      "defaultValue": 0.14
+    },
+    {
+      "key": "send",
+      "label": "上路分发",
+      "type": "number",
+      "defaultValue": 0.98
+    },
+    {
+      "key": "sendB",
+      "label": "下路分发",
+      "type": "number",
+      "defaultValue": 1.97
+    },
+    {
+      "key": "ready",
+      "label": "上路完成",
+      "type": "number",
+      "defaultValue": 3.12
+    },
+    {
+      "key": "readyB",
+      "label": "下路完成",
+      "type": "number",
+      "defaultValue": 4.18
+    },
+    {
+      "key": "merge",
+      "label": "汇合",
+      "type": "number",
+      "defaultValue": 5.13
+    },
+    {
+      "key": "finish",
+      "label": "交付",
+      "type": "number",
+      "defaultValue": 6.55
+    },
+    {
+      "key": "seconds",
+      "label": "总时长（秒）",
+      "type": "number",
+      "defaultValue": 8
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "bgLight",
+      "label": "暖白底",
+      "defaultValue": "#F5F2EB",
+      "type": "color"
+    },
+    {
+      "key": "surfaceWhite",
+      "label": "白卡",
+      "defaultValue": "#FFFFFF",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream",
+      "label": "米白",
+      "defaultValue": "#F7F6F2",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream3D",
+      "label": "厚卡",
+      "defaultValue": "#EFECE6",
+      "type": "color"
+    },
+    {
+      "key": "edge",
+      "label": "纸边",
+      "defaultValue": "#C9C4BA",
+      "type": "color"
+    },
+    {
+      "key": "accentOrange",
+      "label": "强调橙",
+      "defaultValue": "#EE6B2F",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeDeep",
+      "label": "深橙",
+      "defaultValue": "#D9541E",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeSoft",
+      "label": "桃橙",
+      "defaultValue": "#FCE6DA",
+      "type": "color"
+    },
+    {
+      "key": "textDark",
+      "label": "正文",
+      "defaultValue": "#1A1C20",
+      "type": "color"
+    },
+    {
+      "key": "textMuted",
+      "label": "次要字",
+      "defaultValue": "#64605B",
+      "type": "color"
+    },
+    {
+      "key": "grid",
+      "label": "细网格",
+      "defaultValue": "#E9E5DD",
+      "type": "color"
+    },
+    {
+      "key": "shade",
+      "label": "阴影",
+      "defaultValue": "#795638",
+      "type": "color"
+    }
+  ]
+}
+,(__jsx,useCurrentFrame,useVideoConfig,AbsoluteFill,spring)=>{
+
+const DEFAULTS = {
+  "title": "一个报名页，三个 Agent 怎么分工？",
+  "tag": "流程示意",
+  "a": "策划组",
+  "b": "开发组",
+  "c": "设计组",
+  "jobA": "拆解需求",
+  "jobB": "写表单",
+  "jobC": "排版面",
+  "out": "合成页面",
+  "folder": "交付清单",
+  "fileA": "报名表单",
+  "fileB": "页面样式",
+  "fileC": "报名页",
+  "enter": 0.14,
+  "send": 0.98,
+  "sendB": 1.97,
+  "ready": 3.12,
+  "readyB": 4.18,
+  "merge": 5.13,
+  "finish": 6.55,
+  "seconds": 8,
+  "font": "Noto Sans SC",
+  "transparentBackground": false,
+  "bgLight": "#F5F2EB",
+  "surfaceWhite": "#FFFFFF",
+  "surfaceCream": "#F7F6F2",
+  "surfaceCream3D": "#EFECE6",
+  "edge": "#C9C4BA",
+  "accentOrange": "#EE6B2F",
+  "accentOrangeDeep": "#D9541E",
+  "accentOrangeSoft": "#FCE6DA",
+  "textDark": "#1A1C20",
+  "textMuted": "#64605B",
+  "grid": "#E9E5DD",
+  "shade": "#795638"
+};
+const clamp=x=>Math.min(1,Math.max(0,x));
+const rect=(left,top,width,height)=>({position:"absolute",left,top,width,height});
+const flex=(gap=0,justifyContent="center",flexDirection="row")=>({display:"flex",alignItems:"center",gap,justifyContent,flexDirection});
+const stack=(gap=0,alignItems="center")=>({...flex(gap,"center","column"),alignItems});
+function Template({item}){
+  const frame=useCurrentFrame();
+  const {fps}=useVideoConfig();
+  const props={...DEFAULTS,...item.props};
+  const time=frame / fps;
+  const t=Math.min(time,props.seconds);
+  const q=(at,d=.42)=>clamp((t-at)/d);
+  const ease=(at,d)=>1-(1-q(at,d))**3;
+  const pop=(at,d=.42,tilt=0)=>{
+    const v=q(at,d),r=1-v,s=1+0.16*r*r*(3*v-1);
+    return {opacity:clamp(v*5),transform:"translateY("+(54*r*r*r)+"px) rotate("+tilt+"deg) scale("+s+")"};
+  };
+  const {surfaceWhite:W,accentOrange:O,accentOrangeDeep:D,accentOrangeSoft:P,textDark:K,textMuted:M,surfaceCream:C,edge:E}=props;
+  const paper={backgroundColor:W,borderRadius:36,boxShadow:"0 6px 0 "+props.surfaceCream3D+", 0 22px 38px "+props.shade+"1C"};
+  const type=(s,w=800,color=K)=>({fontSize:s,fontWeight:w,color,lineHeight:1.32,whiteSpace:"nowrap"});
+  const label=(str,size,width,w=800,color=K)=> {
+    const units=Array.from(String(str)).reduce((a,c)=>a+(/[ilI .]/.test(c)?.38:/[a-z0-9]/.test(c)?.67:/[A-Z]/.test(c)?.86:1.04),0);
+    return __jsx("div",{"style":type(Math.min(size,Math.floor(width/Math.max(1,units))),w,color)},(str));
+  };
+  const pill=(str,width,size=34,bg=O,fg=W)=> __jsx("div",{"style":{...flex(),width,height:size*1.85,borderRadius:99,backgroundColor:bg}},(label(str,size,width-34,800,fg)));
+  const logo=(id,size)=>__jsx("div",{"style":{width:size,height:size,borderRadius:size*.28,background:props.accentOrange,color:"white",display:"grid",placeItems:"center",fontSize:size*.6,fontWeight:800}},(id));
+  const head=(str,sub)=> __jsx("div",{"style":{...rect(142,84,1636,128),...flex(24,"space-between")}},(__jsx("div",{"style":flex(26)},(__jsx("div",{"style":{width:15,height:78,backgroundColor:O,borderRadius:8}})),(label(str,84,1170,900)))),(pill(sub,330,32,W,D)));
+  const ground=props.transparentBackground?null:__jsx(AbsoluteFill,{"style":{backgroundColor:props.bgLight}},(__jsx("svg",{"width":1920,"height":1080},(__jsx("path",{"d":Array.from({length:30},(_,i)=>"M"+(i*72+24)+" 0v1080 M0 "+(i*72)+"h1920").join(" "),"fill":"none","stroke":props.grid,"strokeWidth":"1.4"})))));
+  const route=(x,y,X,Y,start)=>{
+    const u=q(start,.82),v=u*u*(3-2*u),r=1-v,m=(x+X)/2;
+    const cx=r*r*r*x+3*r*v*m+v*v*v*X,cy=(1-v*v*(3-2*v))*y+v*v*(3-2*v)*Y;
+    const d="M"+x+" "+y+" C"+m+" "+y+" "+m+" "+Y+" "+X+" "+Y;
+    const path=Array.from({length:49},(_,j)=>{
+      const z=v*j/48,h=1-z;
+      return (j?"L":"M")+(h*h*h*x+3*h*z*m+z*z*z*X)+" "+(y+(Y-y)*z*z*(3-2*z));
+    }).join(" ");
+    return __jsx("g",{"key":x+"_"+y+"_"+Y},(__jsx("path",{"d":d,"fill":"none","stroke":E,"strokeWidth":4,"strokeDasharray":"10 12"})),(__jsx("path",{"d":path,"fill":"none","stroke":O,"strokeWidth":5,"strokeLinecap":"round"})),(u>0&&u<1?__jsx("g",{},(__jsx("circle",{"cx":cx,"cy":cy,"r":29,"fill":O,"opacity":.19})),(__jsx("circle",{"cx":cx,"cy":cy,"r":14,"fill":O,"stroke":W,"strokeWidth":4}))):null));
+  };
+  const tick=(size)=>__jsx("svg",{"width":size,"height":size,"viewBox":"0 0 64 64"},(__jsx("circle",{"cx":32,"cy":32,"r":32,"fill":O})),(__jsx("path",{"d":"M16 32l11 11L49 20","fill":"none","stroke":W,"strokeWidth":7,"strokeLinecap":"round","strokeLinejoin":"round"})));
+  const node=(x,y,id,name,job,start,w)=> __jsx("div",{"style":{...rect(x,y-78,w,156),...paper,borderRadius:100,...flex(20),opacity:t<start?.55:1,border:"4px solid "+(t<start?W:O),boxSizing:"border-box"}},(id?logo(id,86):t>=props.finish?tick(60):null),(__jsx("div",{"style":stack(0,id?"flex-start":"center")},(label(name,47,w-174,900)),(job?label(job,32,w-179,700,D):null))));
+  const scene=__jsx("",{},(head(props.title,props.tag)),(__jsx("svg",{"style":rect(0,0,1920,1080),"width":1920,"height":1080},(route(530,452,726,323,props.send)),(route(530,452,726,581,props.sendB)),(route(1194,323,1410,452,props.merge)),(route(1194,581,1410,452,props.merge)))),(__jsx("div",{"style":{...rect(0,0,1920,700),opacity:ease(props.enter,.3)}},(node(140,452,1,props.a,props.jobA,props.enter,390)),(node(726,323,2,props.b,props.jobB,props.send+.8,468)),(node(726,581,3,props.c,props.jobC,props.sendB+.8,468)),(node(1410,452,null,props.out,null,props.merge+.8,370)))),(__jsx("div",{"style":{...rect(204,740,1512,198),...paper,...flex(28)}},(__jsx("div",{"style":{...rect(0,-43,284,81),backgroundColor:W,borderRadius:30}})),(__jsx("div",{"style":{...stack(10),width:265}},(label(props.folder,43,251,900)),(__jsx("div",{"style":{...flex(10)}},([props.ready,props.readyB,props.finish].map((at,i)=>__jsx("div",{"key":i,"style":{width:61,height:10,borderRadius:8,backgroundColor:t>=at?O:E}}))))))),([[props.fileA,props.send+.8,props.ready],[props.fileB,props.sendB+.8,props.readyB],[props.fileC,props.merge,props.finish]].map(([name,at,end],i)=>{
+        const done=t>=end,active=t>=at;
+        return __jsx("div",{"key":i,"style":{...flex(18),width:354,height:119,borderRadius:25,border:"3px "+(done?"solid ": "dashed ")+(active?O:E),backgroundColor:done?P:C}},(done?__jsx("div",{"style":pop(end,.32)},(tick(50))):null),(label(name,42,238,800,active?D:M)));
+      })))));
+  return __jsx(AbsoluteFill,{"style":{fontFamily:props.font,color:K}},(ground),(scene));
+}
+
+
+return Template
+})
+</script></html>

@@ -1,0 +1,173 @@
+{
+  "name": "M08 价值账单汇总",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 210,
+  "seconds": 7.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "标题",
+      "type": "text",
+      "defaultValue": "这份会员，你用上了多少？"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "type": "text",
+      "defaultValue": "金额示意"
+    },
+    {
+      "key": "label",
+      "label": "清单标题",
+      "type": "text",
+      "defaultValue": "本月使用记录"
+    },
+    {
+      "key": "sum",
+      "label": "合计标题",
+      "type": "text",
+      "defaultValue": "已用权益估值"
+    },
+    {
+      "key": "note2",
+      "label": "条件",
+      "type": "text",
+      "defaultValue": "只算用过的项目，估值不等于省下的钱"
+    },
+    {
+      "key": "skip",
+      "label": "忽略",
+      "type": "text",
+      "defaultValue": "未用"
+    },
+    {
+      "key": "unit",
+      "label": "金额单位",
+      "type": "text",
+      "defaultValue": "元"
+    },
+    {
+      "key": "n1",
+      "label": "项目一",
+      "type": "text",
+      "defaultValue": "生成短片"
+    },
+    {
+      "key": "n2",
+      "label": "项目二",
+      "type": "text",
+      "defaultValue": "配乐授权"
+    },
+    {
+      "key": "n3",
+      "label": "项目三",
+      "type": "text",
+      "defaultValue": "云端运算"
+    },
+    {
+      "key": "n4",
+      "label": "项目四",
+      "type": "text",
+      "defaultValue": "文件存储"
+    },
+    {
+      "key": "v1",
+      "label": "金额一",
+      "type": "number",
+      "defaultValue": 26
+    },
+    {
+      "key": "v2",
+      "label": "金额二",
+      "type": "number",
+      "defaultValue": 15
+    },
+    {
+      "key": "v3",
+      "label": "金额三",
+      "type": "number",
+      "defaultValue": 18
+    },
+    {
+      "key": "v4",
+      "label": "金额四",
+      "type": "number",
+      "defaultValue": 9
+    },
+    {
+      "key": "used1",
+      "label": "用过一",
+      "type": "boolean",
+      "defaultValue": true
+    },
+    {
+      "key": "used2",
+      "label": "用过二",
+      "type": "boolean",
+      "defaultValue": false
+    },
+    {
+      "key": "used3",
+      "label": "用过三",
+      "type": "boolean",
+      "defaultValue": true
+    },
+    {
+      "key": "used4",
+      "label": "用过四",
+      "type": "boolean",
+      "defaultValue": true
+    },
+    {
+      "key": "first",
+      "label": "首行 / 秒",
+      "type": "number",
+      "defaultValue": 0.67
+    },
+    {
+      "key": "gap",
+      "label": "间隔 / 秒",
+      "type": "number",
+      "defaultValue": 1.17
+    },
+    {
+      "key": "close",
+      "label": "结算 / 秒",
+      "type": "number",
+      "defaultValue": 5.32
+    },
+    {
+      "key": "accent",
+      "label": "重点色",
+      "type": "color",
+      "defaultValue": "#F26924"
+    },
+    {
+      "key": "ink",
+      "label": "文字",
+      "type": "color",
+      "defaultValue": "#242528"
+    },
+    {
+      "key": "bg",
+      "label": "底色",
+      "type": "color",
+      "defaultValue": "#F5F1EB"
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "type": "font",
+      "defaultValue": "Noto Sans SC"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "type": "boolean",
+      "defaultValue": false
+    }
+  ]
+}

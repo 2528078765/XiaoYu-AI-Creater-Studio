@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>动态预览 · XiaoYu-AI-Creater-Studio</title>
+<style>*{box-sizing:border-box}body{margin:2% auto;max-width:1120px;padding:0 16px;font:15px system-ui;color:#272722;background:#faf8f3}header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}section{background:#eee8df;overflow:hidden;border-radius:12px}#view{transform-origin:top left;position:relative;overflow:hidden}h2{margin:0 auto 0 0}button,select,input{font:inherit;border:1px solid #deded5;border-radius:8px;padding:7px;background:white;accent-color:#cc4e11}button{cursor:pointer}#play{background:#222;color:white}#range{flex:1;min-width:110px}#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:10px}label{font-size:13px}label input,select{display:block;margin-top:4px;width:100%;height:37px}input[type=checkbox]{width:20px}footer{margin:15px 0;color:#746e63}</style>
+<header><h2 id="title"></h2><button id="reset">恢复默认</button><button id="save">保存属性 JSON</button></header>
+<section><div id="view"></div></section>
+<nav><button id="play">播放</button><input aria-label="帧" type="range" id="range" min="0"><output id="out"></output></nav>
+<div id="fields"></div><footer>离线示意 · 暖灰底衬托透明层。改动仅用于试看，导出属性可用于源模板。正式排版与节拍以宿主为准。<br>XiaoYu-AI-Creater-Studio · 原创画面 CC BY 4.0 · 播放器 MIT</footer>
+<script src="../../player.js"></script><script>
+mount({
+  "name": "P-C02 肩侧圆环与等待三点",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 270,
+  "seconds": 9.0,
+  "properties": []
+}
+,(__jsx,useCurrentFrame,useVideoConfig,AbsoluteFill,spring)=>{
+// 肩侧圆环与等待三点 ｜ 早期圆环版，0.36秒升起，等待态三点循环。改rows的起止秒、位置、符号、标题与说明。
+const rows=[[0,2.5,160,200,'01','选择文件','检查格式'],[2.5,6,160,200,'…','等待处理','完成后再继续'],[6,9,160,200,'✓','已完成','查看结果']]
+function Template(){
+ const f=useCurrentFrame(),{fps}=useVideoConfig(),t=f/fps
+ const r=rows.find(a=>a[0]<=t&&t<a[1])
+ if(!r)return null
+ const [a,b,x,y,no,title,note]=r,d=t-a,cl=z=>Math.max(0,Math.min(1,z)),ease=z=>1-(1-cl(z))**3,p=ease(d/.36),q=ease((d-.14)/.41),u=cl((b-t)/.16)
+ const warn=no==="!",orange="#FF8139",wait=no==="…"
+ const width=Math.max(380,150+title.length*46,65+note.length*31)
+ return __jsx("div",{"style":{position:"absolute",left:x,top:y,width,fontFamily:"Noto Sans SC",opacity:p*u,transform:"translateY("+((1-p)*22)+"px)",borderRadius:26,background:"#FFFCF6",color:"#262320",boxShadow:"0 12px 32px rgba(10,16,31,.17)",padding:"25px 30px",boxSizing:"border-box"}},(__jsx("div",{"style":{display:"flex",alignItems:"center",gap:20}},(__jsx("svg",{"width":"65","height":"65","viewBox":"0 0 68 68"},(__jsx("circle",{"cx":"34","cy":"34","r":"29","fill":warn?orange:"#D65B22"})),(__jsx("circle",{"cx":"34","cy":"34","r":"30","fill":"none","stroke":orange,"strokeWidth":"4","pathLength":"1","strokeDasharray":wait?".32 .68":"1","strokeLinecap":"round","strokeDashoffset":wait?-d*.76:1-q,"transform":"rotate(-90 34 34)"})),(wait?[0,1,2].map(i=>__jsx("circle",{"key":i,"cx":22+i*12,"cy":34,"r":3.2,"fill":"white","opacity":.65+.33*Math.sin(d*6-i)})):no==="✓"?__jsx("path",{"d":"M19 33 L30 44 L49 22","stroke":"white","strokeWidth":"5","fill":"none","strokeLinecap":"round","strokeLinejoin":"round","pathLength":"1","strokeDasharray":"1","strokeDashoffset":1-q}):__jsx("text",{"x":"34","y":"45","fontFamily":"Noto Sans SC","fontWeight":"bold","fontSize":"31","fill":"white","textAnchor":"middle"},(no))))),(__jsx("div",{"style":{fontWeight:700,fontSize:43,lineHeight:1.38,whiteSpace:"nowrap"}},(title))))),(note&&__jsx("div",{"style":{opacity:q,color:"#574E47",marginTop:19,paddingTop:17,borderTop:"1px solid #F0CCAE",fontSize:30,whiteSpace:"nowrap",lineHeight:1.5}},(note))))
+}
+
+return Template
+})
+</script></html>

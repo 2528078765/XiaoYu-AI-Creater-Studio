@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>动态预览 · XiaoYu-AI-Creater-Studio</title>
+<style>*{box-sizing:border-box}body{margin:2% auto;max-width:1120px;padding:0 16px;font:15px system-ui;color:#272722;background:#faf8f3}header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}section{background:#eee8df;overflow:hidden;border-radius:12px}#view{transform-origin:top left;position:relative;overflow:hidden}h2{margin:0 auto 0 0}button,select,input{font:inherit;border:1px solid #deded5;border-radius:8px;padding:7px;background:white;accent-color:#cc4e11}button{cursor:pointer}#play{background:#222;color:white}#range{flex:1;min-width:110px}#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:10px}label{font-size:13px}label input,select{display:block;margin-top:4px;width:100%;height:37px}input[type=checkbox]{width:20px}footer{margin:15px 0;color:#746e63}</style>
+<header><h2 id="title"></h2><button id="reset">恢复默认</button><button id="save">保存属性 JSON</button></header>
+<section><div id="view"></div></section>
+<nav><button id="play">播放</button><input aria-label="帧" type="range" id="range" min="0"><output id="out"></output></nav>
+<div id="fields"></div><footer>离线示意 · 暖灰底衬托透明层。改动仅用于试看，导出属性可用于源模板。正式排版与节拍以宿主为准。<br>XiaoYu-AI-Creater-Studio · 原创画面 CC BY 4.0 · 播放器 MIT</footer>
+<script src="../../player.js"></script><script>
+mount({
+  "name": "P-C29 点赞收藏双拍",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 54,
+  "seconds": 1.8,
+  "properties": []
+}
+,(__jsx,useCurrentFrame,useVideoConfig,AbsoluteFill,spring)=>{
+// 点赞收藏双拍 ｜ 赞和星分别在0.642与1.225秒点亮。用hit调点击时刻。
+
+const O='#F26017',T='#2F2822',S='#756252',P='#FFE8D7',B='#FFF9F1',W='#FFFFFF'
+const ac=(left,top,width,height,more={})=>({position:'absolute',left,top,width,height,...more})
+const font='Noto Sans SC'
+const c=x=>Math.max(0,Math.min(x,1)),e=x=>1-(1-c(x))**3,m=x=>c(x)**2*(3-2*c(x))
+const shade='0 18px 46px rgba(149,79,23,.13),0 3px 5px rgba(171,93,43,.08)'
+const paper={boxSizing:'border-box',border:'2px solid #F6DEC7',background:W,borderRadius:32,boxShadow:shade}
+const stage=ac(0,0,1920,1080,{fontFamily:font,color:T,overflow:'hidden',fontWeight:700,whiteSpace:'nowrap'})
+const ground={...stage,background:'radial-gradient(ellipse at 50% 32%,#FFFFFF 28%,#FFF8EF 82%,#FFEBD9 120%)'}
+const tick=(p,r=60)=> __jsx("svg",{"width":r,"height":r,"viewBox":"0 0 64 64"},(__jsx("circle",{"cx":"32","cy":"32","r":"30","fill":O})),(__jsx("path",{"d":"M16 32L27 43L48 20","fill":"none","stroke":"white","strokeWidth":"7","strokeLinecap":"round","strokeLinejoin":"round","pathLength":"1","strokeDasharray":"1","strokeDashoffset":1-c(p)})))
+
+function Template(){
+ const frame=useCurrentFrame(),{fps,durationInFrames}=useVideoConfig(),t=frame/fps,exit=m((durationInFrames-frame)/(fps*.145))
+ const bump=a=>1+.137*Math.sin(Math.PI*c(a/.26))
+ const star="M110 25 Q115 25 120 35 L142 78 L191 85 Q210 88 196 102 L161 136 L169 183 Q172 201 156 194 L110 170 L64 194 Q48 201 51 183 L59 136 L24 102 Q10 88 29 85 L78 78 L100 35 Q105 25 110 25 Z"
+ const thumb="M66 89 C79 78 86 70 93 57 L105 29 C110 13 132 23 136 37 Q139 50 132 66 L124 85 H176 Q196 85 192 106 L174 172 Q169 188 151 188 H97 L66 180 Z M30 88 H50 Q55 88 55 95 V179 Q55 187 48 187 H30 Q22 187 22 178 V97 Q22 88 30 88Z"
+ return __jsx("div",{"style":stage},([0,1].map(i=>{
+  const age=t-(i?.39:.025),p=e(age/.26),hit=t-(i?1.225:.642),on=e(hit/.12),k=c(hit/.39),size=(.68+.32*p)*bump(hit)
+  const angle=(i?4:-6)+(1-p)*(i?18:-18)+(1-exit)*(i?6:-6)
+  const accent=i?'#F58215':'#F35A18'
+  return __jsx("div",{"key":i,"style":ac(112+315*i,187+25*i+(1-p)*103+27*(1-exit),268,332,{...paper,borderRadius:51,border:'4px solid '+(on>.2?'#FFBF8B':'#FFF3E7'),opacity:p*exit,transform:'rotate('+angle+'deg) scale('+size+')',boxShadow:'0 10px 0 #F4D3B0,0 26px 40px rgba(105,51,18,.22)'})},(__jsx("svg",{"viewBox":"0 0 220 220","width":"202","height":"202","style":{position:'absolute',left:29,top:19,overflow:'visible'}},(__jsx("defs",{},(__jsx("linearGradient",{"id":'paint'+i,"x1":"0","x2":".4","y1":"0","y2":"1"},(__jsx("stop",{"offset":"0","stopColor":i?'#FFCC51':'#FF9A48'})),(__jsx("stop",{"offset":"1","stopColor":accent})))))),(__jsx("circle",{"cx":"110","cy":"110","r":89+43*k,"fill":"none","stroke":"#FFAB5B","strokeWidth":8*(1-k),"opacity":k>0?1-k:0})),(__jsx("path",{"d":i?star:thumb,"transform":"translate(0 6)","fill":"#FFD3A8","stroke":"#FFD3A8","strokeWidth":"7"})),(__jsx("path",{"d":i?star:thumb,"fill":"#FFF2E5","stroke":accent,"strokeWidth":"7","strokeLinejoin":"round"})),(__jsx("path",{"d":i?star:thumb,"fill":'url(#paint'+i+')',"opacity":on})),(__jsx("path",{"d":i?"M69 101 L91 97 L104 72":"M115 109 H166","fill":"none","stroke":"white","opacity":.8*on,"strokeLinecap":"round","strokeLinejoin":"round","strokeWidth":"8"})),(Array.from({length:8},(_,j)=>__jsx("g",{"key":j,"transform":'translate(110 110) rotate('+j*45+')',"opacity":k>0?1-k:0},(__jsx("path",{"d":'M0 '+(-106-k*61)+'v-27',"stroke":"white","strokeWidth":"14","strokeLinecap":"round"})),(__jsx("path",{"d":'M0 '+(-106-k*61)+'v-27',"stroke":accent,"strokeWidth":"8","strokeLinecap":"round"}))))))),(__jsx("div",{"style":ac(0,217,260,90,{fontSize:65,lineHeight:1.35,color:on>.4?'#D84B0B':T,textAlign:'center',letterSpacing:4})},(i?'收藏':'点赞'))))
+ })))
+}
+
+return Template
+})
+</script></html>

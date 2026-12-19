@@ -1,0 +1,191 @@
+{
+  "name": "T04 额度槽与双柱",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 210,
+  "seconds": 7.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "主标题",
+      "defaultValue": "同一个任务，额度用在哪？",
+      "type": "text"
+    },
+    {
+      "key": "tag",
+      "label": "口径说明",
+      "defaultValue": "数据示意",
+      "type": "text"
+    },
+    {
+      "key": "slot",
+      "label": "槽标题",
+      "defaultValue": "单次消耗",
+      "type": "text"
+    },
+    {
+      "key": "before",
+      "label": "原值说明",
+      "defaultValue": "调整前",
+      "type": "text"
+    },
+    {
+      "key": "after",
+      "label": "新值说明",
+      "defaultValue": "调整后",
+      "type": "text"
+    },
+    {
+      "key": "saved",
+      "label": "结论口径",
+      "defaultValue": "相对原用量少用",
+      "type": "text"
+    },
+    {
+      "key": "unit",
+      "label": "单位",
+      "defaultValue": "%",
+      "type": "text"
+    },
+    {
+      "key": "initial",
+      "label": "原消耗 %",
+      "type": "number",
+      "defaultValue": 100
+    },
+    {
+      "key": "final",
+      "label": "新消耗 %",
+      "type": "number",
+      "defaultValue": 20
+    },
+    {
+      "key": "showBars",
+      "label": "展示双柱",
+      "defaultValue": true,
+      "type": "boolean"
+    },
+    {
+      "key": "baseAt",
+      "label": "原消耗",
+      "type": "number",
+      "defaultValue": 0.22
+    },
+    {
+      "key": "fall",
+      "label": "下降",
+      "type": "number",
+      "defaultValue": 1.48
+    },
+    {
+      "key": "answer",
+      "label": "揭晓比例",
+      "type": "number",
+      "defaultValue": 3.12
+    },
+    {
+      "key": "bars",
+      "label": "切换双柱",
+      "type": "number",
+      "defaultValue": 4.16
+    },
+    {
+      "key": "seconds",
+      "label": "总时长（秒）",
+      "type": "number",
+      "defaultValue": 7
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "bgLight",
+      "label": "暖白底",
+      "defaultValue": "#F5F2EB",
+      "type": "color"
+    },
+    {
+      "key": "surfaceWhite",
+      "label": "白卡",
+      "defaultValue": "#FFFFFF",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream3D",
+      "label": "厚卡",
+      "defaultValue": "#EFECE6",
+      "type": "color"
+    },
+    {
+      "key": "edge",
+      "label": "纸边",
+      "defaultValue": "#C9C4BA",
+      "type": "color"
+    },
+    {
+      "key": "accentOrange",
+      "label": "强调橙",
+      "defaultValue": "#EE6B2F",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeDeep",
+      "label": "深橙",
+      "defaultValue": "#D9541E",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeSoft",
+      "label": "桃橙",
+      "defaultValue": "#FCE6DA",
+      "type": "color"
+    },
+    {
+      "key": "textDark",
+      "label": "正文",
+      "defaultValue": "#1A1C20",
+      "type": "color"
+    },
+    {
+      "key": "textMuted",
+      "label": "次要字",
+      "defaultValue": "#64605B",
+      "type": "color"
+    },
+    {
+      "key": "grid",
+      "label": "细网格",
+      "defaultValue": "#E9E5DD",
+      "type": "color"
+    },
+    {
+      "key": "shade",
+      "label": "阴影",
+      "defaultValue": "#795638",
+      "type": "color"
+    },
+    {
+      "key": "light",
+      "label": "亮面",
+      "defaultValue": "#FFB58D",
+      "type": "color"
+    },
+    {
+      "key": "question",
+      "label": "待揭晓",
+      "defaultValue": "？",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,4603 @@
+{
+  "schema_version": 1,
+  "project": "XiaoYu-AI-Creater-Studio",
+  "source": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+  "count": 59,
+  "items": [
+    {
+      "id": "K01",
+      "title": "安装提示词卡片",
+      "tags": [
+        "步骤提示",
+        "安装提示词卡片"
+      ],
+      "usage": "改写 HTML 的系统名和工具名，再按原尺寸截图。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "图卡 01",
+        "basis": "项目自制重排版图卡，移除原有链接与专用指令。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《安装提示词卡片》 K01 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/K01.jpg",
+      "audio": false,
+      "path": "templates/K01/index.html",
+      "type": "still",
+      "width": 1920,
+      "height": 880,
+      "duration_seconds": null,
+      "fps": null,
+      "editable_source": "templates/K01/index.html",
+      "example": "本地浏览器打开 templates/K01/index.html",
+      "parameters": "修改 HTML 括号中的系统与工具名，再按画布截图。",
+      "dependencies": [
+        "现代浏览器",
+        "中文字体"
+      ],
+      "changes": "仅保留重排的自制图卡。预览图移除完整色彩配置段，未重新编码。",
+      "files": [
+        {
+          "path": "templates/K01/index.html",
+          "bytes": 937,
+          "sha256": "a312fc9cb757d1b52da5cd83f84789efeeab86c5452a829cec572863720c284b"
+        },
+        {
+          "path": "preview/K01.jpg",
+          "bytes": 128969,
+          "sha256": "9f397ec5722cb578f3f197c30c9a2087ad0305a053e35e3a5cb6d3e5a6bdef9b"
+        }
+      ],
+      "sha256": "a312fc9cb757d1b52da5cd83f84789efeeab86c5452a829cec572863720c284b",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M01",
+      "title": "五项权益揭晓",
+      "tags": [
+        "权益总览",
+        "五项权益揭晓"
+      ],
+      "usage": "用于讲解权益总览。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "M01",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《五项权益揭晓》 M01 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M01.jpg",
+      "audio": false,
+      "path": "templates/M01/Main.jsx",
+      "editable_source": "templates/M01/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M01/params.json",
+      "player": "templates/M01/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M01/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M01/Main.jsx",
+          "bytes": 6616,
+          "sha256": "bcff674ff91db4006fb1e4d4f218963b05710dbca263ea9725638dca0ad4f4f3"
+        },
+        {
+          "path": "templates/M01/params.json",
+          "bytes": 2310,
+          "sha256": "a7fd9b6ab4319e4a611c200890320ab85a63b89ecc2e81f4a19012867e787f90"
+        },
+        {
+          "path": "templates/M01/preview.html",
+          "bytes": 11065,
+          "sha256": "cd650ef8afae5a83b02210414b72819e0d69334292a11b12ef0db136e0c9504c"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M01.jpg",
+          "bytes": 49464,
+          "sha256": "e76a16386113848d1e52246941d3529c69c8c8fa0c0498d6ceaf7f133f60db7b"
+        }
+      ],
+      "sha256": "bcff674ff91db4006fb1e4d4f218963b05710dbca263ea9725638dca0ad4f4f3",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M02",
+      "title": "档位阶梯聚焦",
+      "tags": [
+        "选档与试用",
+        "档位阶梯聚焦"
+      ],
+      "usage": "用于讲解选档与试用。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "M02",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《档位阶梯聚焦》 M02 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M02.jpg",
+      "audio": false,
+      "path": "templates/M02/Main.jsx",
+      "editable_source": "templates/M02/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M02/params.json",
+      "player": "templates/M02/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M02/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M02/Main.jsx",
+          "bytes": 4722,
+          "sha256": "47260eed3b2d2fbf9583dd931bc2cbbd38055fc9d4679e9de35a3e9a2873f96d"
+        },
+        {
+          "path": "templates/M02/params.json",
+          "bytes": 2281,
+          "sha256": "d5c0925def989ae05ee4fb50a4a6f8723fe4433853c6ed6c994100019c3c2d3e"
+        },
+        {
+          "path": "templates/M02/preview.html",
+          "bytes": 8832,
+          "sha256": "09e0f45e615a589b1dca6a5c66fa2f756bdb4a1e0e96cf22a0f45f22f950afff"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M02.jpg",
+          "bytes": 31222,
+          "sha256": "0377ce0c9be561ecdaa7fe98b817da8f341cfd9cc4083e3c79414b603b9f17cb"
+        }
+      ],
+      "sha256": "47260eed3b2d2fbf9583dd931bc2cbbd38055fc9d4679e9de35a3e9a2873f96d",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M03",
+      "title": "试用到期时间轴",
+      "tags": [
+        "选档与试用",
+        "试用到期时间轴"
+      ],
+      "usage": "用于讲解选档与试用。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "M03",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《试用到期时间轴》 M03 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M03.jpg",
+      "audio": false,
+      "path": "templates/M03/Main.jsx",
+      "editable_source": "templates/M03/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M03/params.json",
+      "player": "templates/M03/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M03/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M03/Main.jsx",
+          "bytes": 4930,
+          "sha256": "821c7cc4d7e1f9bb944e9690e12d980e8d974cd1221c9f47d21f65917fbe6157"
+        },
+        {
+          "path": "templates/M03/params.json",
+          "bytes": 2346,
+          "sha256": "a7e76a40f2e9a2f1e0c0a31a77a812969cb78ef12dcf3e2d4ec6d987f14a7edb"
+        },
+        {
+          "path": "templates/M03/preview.html",
+          "bytes": 9017,
+          "sha256": "4016a965ca644537d408449e0cf62e357b11b48927e8ec2d511729412fd808d7"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M03.jpg",
+          "bytes": 47982,
+          "sha256": "3ba4aa801e1b39600d22789a797ce2e299ab707714ae3c398fc338bf7ab7d1cc"
+        }
+      ],
+      "sha256": "821c7cc4d7e1f9bb944e9690e12d980e8d974cd1221c9f47d21f65917fbe6157",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M04",
+      "title": "点数换算成片",
+      "tags": [
+        "额度换算",
+        "点数换算成片"
+      ],
+      "usage": "用于讲解额度换算。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "M04",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《点数换算成片》 M04 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M04.jpg",
+      "audio": false,
+      "path": "templates/M04/Main.jsx",
+      "editable_source": "templates/M04/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M04/params.json",
+      "player": "templates/M04/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M04/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M04/Main.jsx",
+          "bytes": 5153,
+          "sha256": "99a753f904522742cf9cc89be20b809ee991fa0cc39db3ff6c355621a1102210"
+        },
+        {
+          "path": "templates/M04/params.json",
+          "bytes": 1964,
+          "sha256": "c852832a019d0c8d7cc4856fe0013960bac4a44d64536962c725c88302a0e683"
+        },
+        {
+          "path": "templates/M04/preview.html",
+          "bytes": 8857,
+          "sha256": "c1bd7d0d13df7df4f463fda6972d19621adaa7aa4982125a1398920ae867b039"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M04.jpg",
+          "bytes": 49785,
+          "sha256": "70e17f724dae1265bdacd861aaaa1f8dd3a2c1c99ed73dafc153ecf4b462cc03"
+        }
+      ],
+      "sha256": "99a753f904522742cf9cc89be20b809ee991fa0cc39db3ff6c355621a1102210",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M05",
+      "title": "预算分流计量",
+      "tags": [
+        "额度换算",
+        "预算分流计量"
+      ],
+      "usage": "用于讲解额度换算。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "M05",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《预算分流计量》 M05 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M05.jpg",
+      "audio": false,
+      "path": "templates/M05/Main.jsx",
+      "editable_source": "templates/M05/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M05/params.json",
+      "player": "templates/M05/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M05/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M05/Main.jsx",
+          "bytes": 5104,
+          "sha256": "a78dcc9d6ca6b208ba08bbec8a3b7ba6b980e7b6ed0be98b0e2d1a613f019634"
+        },
+        {
+          "path": "templates/M05/params.json",
+          "bytes": 2315,
+          "sha256": "16e86ccca90a284db0ec16f167caf122784bd57cfacfa6be02e703baf8f22f5f"
+        },
+        {
+          "path": "templates/M05/preview.html",
+          "bytes": 9185,
+          "sha256": "2b3943e16609ad465c0b3ce088fbd20d329981f335408258c4f6fd180f18e769"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M05.jpg",
+          "bytes": 44645,
+          "sha256": "10218db4e91fd803ebf0f01c05e96ec1e7d23303b8129e6643a7b7551c35d981"
+        }
+      ],
+      "sha256": "a78dcc9d6ca6b208ba08bbec8a3b7ba6b980e7b6ed0be98b0e2d1a613f019634",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M06",
+      "title": "本地与云端协作",
+      "tags": [
+        "云端原理",
+        "本地与云端协作"
+      ],
+      "usage": "用于讲解云端原理。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "M06",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《本地与云端协作》 M06 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M06.jpg",
+      "audio": false,
+      "path": "templates/M06/Main.jsx",
+      "editable_source": "templates/M06/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M06/params.json",
+      "player": "templates/M06/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M06/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M06/Main.jsx",
+          "bytes": 6140,
+          "sha256": "007cdb4d9a9dc2db9c9fdc0a692b4288fe045b66d84767a21df27a3e3035871b"
+        },
+        {
+          "path": "templates/M06/params.json",
+          "bytes": 2216,
+          "sha256": "1f01723dad2a63dd949f7ea8770d20fa8af34ce02f7b315f0e9daa5fc86f6d91"
+        },
+        {
+          "path": "templates/M06/preview.html",
+          "bytes": 10240,
+          "sha256": "1054e39251e79a902e123a544dfaffb5efe25c42e5f198292fe540a563e3d49c"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M06.jpg",
+          "bytes": 41947,
+          "sha256": "3c97e818ca7cd3677baa9464f32f83ea2c0162358dd53c456546e349807b0336"
+        }
+      ],
+      "sha256": "007cdb4d9a9dc2db9c9fdc0a692b4288fe045b66d84767a21df27a3e3035871b",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M07",
+      "title": "共享容量分配",
+      "tags": [
+        "云端原理",
+        "共享容量分配"
+      ],
+      "usage": "用于讲解云端原理。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "M07",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《共享容量分配》 M07 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M07.jpg",
+      "audio": false,
+      "path": "templates/M07/Main.jsx",
+      "editable_source": "templates/M07/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M07/params.json",
+      "player": "templates/M07/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M07/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M07/Main.jsx",
+          "bytes": 5315,
+          "sha256": "4bf1a5d37f697b86f2ce27741c03b7e378c0894867c9069600d6448fc9a1b837"
+        },
+        {
+          "path": "templates/M07/params.json",
+          "bytes": 2767,
+          "sha256": "3bf903c9dc245815a5978c930a999d192d1a437e58cae6834dc125588d07d09b"
+        },
+        {
+          "path": "templates/M07/preview.html",
+          "bytes": 9810,
+          "sha256": "698a0377a5dc2377d0dab01e200dd6d58686015423f80e28c82944876e1a8ef2"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M07.jpg",
+          "bytes": 42293,
+          "sha256": "72646e8e0cc2964d5912e7eb814a1bf1686ab6fde08341c9d3bc9a846f83b3a1"
+        }
+      ],
+      "sha256": "4bf1a5d37f697b86f2ce27741c03b7e378c0894867c9069600d6448fc9a1b837",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M08",
+      "title": "价值账单汇总",
+      "tags": [
+        "价值复盘",
+        "价值账单汇总"
+      ],
+      "usage": "用于讲解价值复盘。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "五项权益",
+        "original_id": "M08",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《价值账单汇总》 M08 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M08.jpg",
+      "audio": false,
+      "path": "templates/M08/Main.jsx",
+      "editable_source": "templates/M08/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M08/params.json",
+      "player": "templates/M08/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M08/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M08/Main.jsx",
+          "bytes": 4913,
+          "sha256": "36c49ae7b2cd6375916840eee01d8366cfb27d194b276ce097fd1c5c7fa5a0e9"
+        },
+        {
+          "path": "templates/M08/params.json",
+          "bytes": 3396,
+          "sha256": "57415b4efe0ab522c6d331419ea5ab70f60afd3f3e8cd0a2d1e4934b107720c6"
+        },
+        {
+          "path": "templates/M08/preview.html",
+          "bytes": 10040,
+          "sha256": "8b34885f89bdbc866a178aaf6d116288289774a278335263c2cf9becdb87aef3"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M08.jpg",
+          "bytes": 48388,
+          "sha256": "cb98447eeb70e416783301c1249713dfcf6bf5f4ade8102a09f8d56e6b4e8970"
+        }
+      ],
+      "sha256": "36c49ae7b2cd6375916840eee01d8366cfb27d194b276ce097fd1c5c7fa5a0e9",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M09",
+      "title": "角色标志接棒",
+      "tags": [
+        "工具与角色",
+        "角色标志接棒"
+      ],
+      "usage": "虚构案例「橙点随身音箱」。用于讲解工具与角色。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "M09",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《角色标志接棒》 M09 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M09.jpg",
+      "audio": false,
+      "path": "templates/M09/Main.jsx",
+      "editable_source": "templates/M09/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.0,
+      "frames": 180,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M09/params.json",
+      "player": "templates/M09/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M09/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "text1": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M09/Main.jsx",
+          "bytes": 4351,
+          "sha256": "bd61682f8e6ffb5edbc124f726d006abf65c2bce50ab1b77573d7f663467563e"
+        },
+        {
+          "path": "templates/M09/params.json",
+          "bytes": 2406,
+          "sha256": "ed5fb5888304385a2a59548fc8ef184042152d4a8da97c94443c12a48c6b2ab4"
+        },
+        {
+          "path": "templates/M09/preview.html",
+          "bytes": 8724,
+          "sha256": "17d059abf4c187e900f3315ef7c9b483c3191d40cc6d2f6b101e56bc12112469"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M09.jpg",
+          "bytes": 29233,
+          "sha256": "cc6b426a745d8f8cc354eb904fc5049c652835af5ae07f440afc4ca41482325b"
+        }
+      ],
+      "sha256": "bd61682f8e6ffb5edbc124f726d006abf65c2bce50ab1b77573d7f663467563e",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M10",
+      "title": "能力轮转移焦",
+      "tags": [
+        "工具与角色",
+        "能力轮转移焦"
+      ],
+      "usage": "虚构案例「橙点随身音箱」。用于讲解工具与角色。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "M10",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《能力轮转移焦》 M10 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M10.jpg",
+      "audio": false,
+      "path": "templates/M10/Main.jsx",
+      "editable_source": "templates/M10/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M10/params.json",
+      "player": "templates/M10/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M10/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "text1": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M10/Main.jsx",
+          "bytes": 4008,
+          "sha256": "9c8f0bcacc0d837273421b20db0e4eff23af28b2827543f5e8c9aaeec44d7073"
+        },
+        {
+          "path": "templates/M10/params.json",
+          "bytes": 2607,
+          "sha256": "1be35c7f5497edf7b60fb6e5ab4d55dd4ec90cac108a86d8d2ad9b703e4cba9e"
+        },
+        {
+          "path": "templates/M10/preview.html",
+          "bytes": 8560,
+          "sha256": "5ac1f231fc11f90c360a132b19603967f5496196539fe41cca6d26cfbf496dbe"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M10.jpg",
+          "bytes": 25741,
+          "sha256": "2e5d2e3b0d34332b1915823e6ec94cc004d53da8841e8f144b8dd908f7d37155"
+        }
+      ],
+      "sha256": "9c8f0bcacc0d837273421b20db0e4eff23af28b2827543f5e8c9aaeec44d7073",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M11",
+      "title": "需求便笺拆单",
+      "tags": [
+        "分工与交接",
+        "需求便笺拆单"
+      ],
+      "usage": "虚构案例「橙点随身音箱」。用于讲解分工与交接。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "M11",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《需求便笺拆单》 M11 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M11.jpg",
+      "audio": false,
+      "path": "templates/M11/Main.jsx",
+      "editable_source": "templates/M11/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M11/params.json",
+      "player": "templates/M11/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M11/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "text1": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M11/Main.jsx",
+          "bytes": 5436,
+          "sha256": "ac7a513385a4912ee8022bfaec1ff9cd5e19586d56d77aad16c8dc91e0aa17fb"
+        },
+        {
+          "path": "templates/M11/params.json",
+          "bytes": 3084,
+          "sha256": "0eb92659706b376dfc904190588ecf82662dad49af7f3244fb98ccc8588ecf81"
+        },
+        {
+          "path": "templates/M11/preview.html",
+          "bytes": 10554,
+          "sha256": "386803aee2562f7d5ee12f80fb0ccda201d984cd9c521b3b08931e3e8c530a0a"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M11.jpg",
+          "bytes": 38705,
+          "sha256": "f6a87ca8e60c5c3499e6d8e6c3f264f349c44ed30b83121a62d3dab4601a298a"
+        }
+      ],
+      "sha256": "ac7a513385a4912ee8022bfaec1ff9cd5e19586d56d77aad16c8dc91e0aa17fb",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M12",
+      "title": "人工中转与直连",
+      "tags": [
+        "分工与交接",
+        "人工中转与直连"
+      ],
+      "usage": "虚构案例「橙点随身音箱」。用于讲解分工与交接。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "M12",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《人工中转与直连》 M12 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M12.jpg",
+      "audio": false,
+      "path": "templates/M12/Main.jsx",
+      "editable_source": "templates/M12/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.0,
+      "frames": 180,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M12/params.json",
+      "player": "templates/M12/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M12/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "text1": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M12/Main.jsx",
+          "bytes": 5436,
+          "sha256": "d92220fb0f2e11cbacab012f8458b4bac66aea4fa9273ff118e35245f8157dae"
+        },
+        {
+          "path": "templates/M12/params.json",
+          "bytes": 2651,
+          "sha256": "5926bd1cec47615c252220cc71b4e028bd5c85d7af6a817069570838b42e1717"
+        },
+        {
+          "path": "templates/M12/preview.html",
+          "bytes": 10095,
+          "sha256": "103873787b39fad72ab86aefd4c6101a396fbc57ef99c35eeb1f2f020f061f8b"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M12.jpg",
+          "bytes": 25277,
+          "sha256": "7593310970102d236d0cf9984901f64b8b32f565cdbb0b94fcc126998d85c9d7"
+        }
+      ],
+      "sha256": "d92220fb0f2e11cbacab012f8458b4bac66aea4fa9273ff118e35245f8157dae",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M13",
+      "title": "工作区边界与命名",
+      "tags": [
+        "实操章节",
+        "工作区边界与命名"
+      ],
+      "usage": "虚构案例「橙点随身音箱」。用于讲解实操章节。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "M13",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《工作区边界与命名》 M13 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M13.jpg",
+      "audio": false,
+      "path": "templates/M13/Main.jsx",
+      "editable_source": "templates/M13/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.0,
+      "frames": 180,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M13/params.json",
+      "player": "templates/M13/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M13/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "text1": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M13/Main.jsx",
+          "bytes": 5474,
+          "sha256": "ac3a315972a337f18e1938aad1ca9ebd4e0b0b6893d75b8de37c417c2888c718"
+        },
+        {
+          "path": "templates/M13/params.json",
+          "bytes": 2533,
+          "sha256": "3bb04c832b38b694cba8e6accb63056c02cead5fdb7b1ebd484e8501e3b5603a"
+        },
+        {
+          "path": "templates/M13/preview.html",
+          "bytes": 10057,
+          "sha256": "a8eb9b695dfd6dc8f286b13e605934933e5c4216d2405c050adb09661ad39c07"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M13.jpg",
+          "bytes": 30132,
+          "sha256": "2a13dd131ad90cc7f096131259cea2b5fa2542107b86b023ddf22bef9b6545f0"
+        }
+      ],
+      "sha256": "ac3a315972a337f18e1938aad1ca9ebd4e0b0b6893d75b8de37c417c2888c718",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M14",
+      "title": "角色贴标与任务下发",
+      "tags": [
+        "实操章节",
+        "角色贴标与任务下发"
+      ],
+      "usage": "虚构案例「橙点随身音箱」。用于讲解实操章节。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "M14",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《角色贴标与任务下发》 M14 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M14.jpg",
+      "audio": false,
+      "path": "templates/M14/Main.jsx",
+      "editable_source": "templates/M14/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.0,
+      "frames": 180,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M14/params.json",
+      "player": "templates/M14/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M14/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "text1": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M14/Main.jsx",
+          "bytes": 5385,
+          "sha256": "11888bdb2c085f97ca626030a930402ec726f549d531cdc68e3be7e536e3f2d3"
+        },
+        {
+          "path": "templates/M14/params.json",
+          "bytes": 2782,
+          "sha256": "2948af1463334ba298465d6325e6e3b48322fea40627f2761cef7fd0f79f845b"
+        },
+        {
+          "path": "templates/M14/preview.html",
+          "bytes": 10189,
+          "sha256": "922a83de08177ab19053ed6012e8c6bc2f5eecc050d58c4fd4c6e48ad3804a40"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M14.jpg",
+          "bytes": 30202,
+          "sha256": "dd84102ec60f49c42f7daffe5d1b76c09c41f36678183f0b92341afa779abe26"
+        }
+      ],
+      "sha256": "11888bdb2c085f97ca626030a930402ec726f549d531cdc68e3be7e536e3f2d3",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M15",
+      "title": "共享文件托盘",
+      "tags": [
+        "分工与交接",
+        "共享文件托盘"
+      ],
+      "usage": "虚构案例「橙点随身音箱」。用于讲解分工与交接。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "M15",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《共享文件托盘》 M15 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M15.jpg",
+      "audio": false,
+      "path": "templates/M15/Main.jsx",
+      "editable_source": "templates/M15/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M15/params.json",
+      "player": "templates/M15/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M15/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "text1": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M15/Main.jsx",
+          "bytes": 5902,
+          "sha256": "8e34f43db54b7e4fa2b5fdb97eb8128895276f1f8eae3b3964d5c8ad9abcf12a"
+        },
+        {
+          "path": "templates/M15/params.json",
+          "bytes": 2911,
+          "sha256": "2809d24d759fb49a771476ea97cc7fe8f597ded0ad495e52b06fb8599c317396"
+        },
+        {
+          "path": "templates/M15/preview.html",
+          "bytes": 10838,
+          "sha256": "2b2facb6d445ffb279f887ec6c4fefdc9b49606016ad8f4e9d7c5d8de7e73458"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M15.jpg",
+          "bytes": 38515,
+          "sha256": "dac203aa27125631ab8f4adb7c81636fed57892a8bed4ce3f7f8a8ed576a0193"
+        }
+      ],
+      "sha256": "8e34f43db54b7e4fa2b5fdb97eb8128895276f1f8eae3b3964d5c8ad9abcf12a",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M16",
+      "title": "四格产物进度",
+      "tags": [
+        "进度与验收",
+        "四格产物进度"
+      ],
+      "usage": "虚构案例「橙点随身音箱」。用于讲解进度与验收。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "M16",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《四格产物进度》 M16 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M16.jpg",
+      "audio": false,
+      "path": "templates/M16/Main.jsx",
+      "editable_source": "templates/M16/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.0,
+      "frames": 240,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M16/params.json",
+      "player": "templates/M16/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M16/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "text1": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M16/Main.jsx",
+          "bytes": 6064,
+          "sha256": "ce65fc17901a7a1dce42a1d6fa8aa3b688c8ab95bcfe1eba8c85b45b15823990"
+        },
+        {
+          "path": "templates/M16/params.json",
+          "bytes": 3077,
+          "sha256": "315a32ab467a1e2454dd9d5e420c8557476c60c72085937cd856e6ecce1ed885"
+        },
+        {
+          "path": "templates/M16/preview.html",
+          "bytes": 11232,
+          "sha256": "498a6471e2078d7ec0f72031de63cce5d039f3028bef09c9ec471cc5318b9653"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M16.jpg",
+          "bytes": 38158,
+          "sha256": "c7983e3b387ba0b1d7bde861c6c63cfa1715170f3aa77d30a238ec8f78bdbb3b"
+        }
+      ],
+      "sha256": "ce65fc17901a7a1dce42a1d6fa8aa3b688c8ab95bcfe1eba8c85b45b15823990",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M17",
+      "title": "交叉检查与退回",
+      "tags": [
+        "进度与验收",
+        "交叉检查与退回"
+      ],
+      "usage": "虚构案例「橙点随身音箱」。用于讲解进度与验收。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "M17",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《交叉检查与退回》 M17 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M17.jpg",
+      "audio": false,
+      "path": "templates/M17/Main.jsx",
+      "editable_source": "templates/M17/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M17/params.json",
+      "player": "templates/M17/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M17/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "text1": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M17/Main.jsx",
+          "bytes": 5646,
+          "sha256": "fe3b2e7377419cab5a45b882edb99fa0b3d9156b8d36d16fc1a4a9d12bbc6694"
+        },
+        {
+          "path": "templates/M17/params.json",
+          "bytes": 2919,
+          "sha256": "c4bea9e8894ce68425928a01b8af111fab814d1c7abf48cc35208f0020fa3e63"
+        },
+        {
+          "path": "templates/M17/preview.html",
+          "bytes": 10574,
+          "sha256": "7a91525b38aaa435bf563c9e3cf9796831e1e1d71b5ae4436ac82ec2a47fa3df"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M17.jpg",
+          "bytes": 39776,
+          "sha256": "fc56a01f09f37a33d32d66c744f7876a8d06790b82079874cad2f1c5bc9a6425"
+        }
+      ],
+      "sha256": "fe3b2e7377419cab5a45b882edb99fa0b3d9156b8d36d16fc1a4a9d12bbc6694",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "M18",
+      "title": "五件成果收束",
+      "tags": [
+        "进度与验收",
+        "五件成果收束"
+      ],
+      "usage": "虚构案例「橙点随身音箱」。用于讲解进度与验收。示例文案与数值须按当期事实核对。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "AI团队",
+        "original_id": "M18",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《五件成果收束》 M18 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/M18.jpg",
+      "audio": false,
+      "path": "templates/M18/Main.jsx",
+      "editable_source": "templates/M18/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.0,
+      "frames": 180,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/M18/params.json",
+      "player": "templates/M18/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/M18/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "text1": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/M18/Main.jsx",
+          "bytes": 5570,
+          "sha256": "2cd3b4cfca1fc395ad7595a9e79ef897b3e313afc9ff4e0fb65de551ff890379"
+        },
+        {
+          "path": "templates/M18/params.json",
+          "bytes": 2786,
+          "sha256": "780dff330801021323a88be6609126fade508ff6938f260db9577a36c171c8fd"
+        },
+        {
+          "path": "templates/M18/preview.html",
+          "bytes": 10403,
+          "sha256": "e0cefc395d24e152158b058f15680d66d46aa2f830547813d1f16b0b0154fe66"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/M18.jpg",
+          "bytes": 29230,
+          "sha256": "7af7476275f179ec30c158dfa4cb8a1cc46117770f6616b2f7b23e992be21bd8"
+        }
+      ],
+      "sha256": "2cd3b4cfca1fc395ad7595a9e79ef897b3e313afc9ff4e0fb65de551ff890379",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-A01",
+      "title": "工具名双拍主题签",
+      "tags": [
+        "工具亮相",
+        "工具名双拍主题签"
+      ],
+      "usage": "左下角介绍主角，3.34秒换副标题。换工具名和两句用途。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 A01",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《工具名双拍主题签》 P-A01 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-A01.jpg",
+      "audio": false,
+      "path": "templates/P-A01/Main.jsx",
+      "editable_source": "templates/P-A01/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.6,
+      "frames": 228,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-A01/params.json",
+      "player": "templates/P-A01/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-A01/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-A01/Main.jsx",
+          "bytes": 1706,
+          "sha256": "f74c9fd13c7f29dbca95468b478ad5f7c0acaa8038ba17b82bd38d854699ef62"
+        },
+        {
+          "path": "templates/P-A01/params.json",
+          "bytes": 178,
+          "sha256": "9cbf654c00968bbe987d17e2bc77fe3c12102441f0d7f9885b9191868e262a2c"
+        },
+        {
+          "path": "templates/P-A01/preview.html",
+          "bytes": 3643,
+          "sha256": "2d402bb1fc099bdb202f924cfcf2e27fb52ace9dab7626bb7c9e1ee0c073b647"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-A01.jpg",
+          "bytes": 8805,
+          "sha256": "ed3ac332966766c44bc486e6555de37aac8b7f30389abf0f6bf2dfeee7225126"
+        }
+      ],
+      "sha256": "f74c9fd13c7f29dbca95468b478ad5f7c0acaa8038ba17b82bd38d854699ef62",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-A02",
+      "title": "四工具倾斜浮卡",
+      "tags": [
+        "工具亮相",
+        "四工具倾斜浮卡"
+      ],
+      "usage": "右侧逐个点名，1、2.7、3.4、4.4秒入场，5.8秒加角标。改cards和角标，序号不代表品牌。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 A02",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《四工具倾斜浮卡》 P-A02 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-A02.jpg",
+      "audio": false,
+      "path": "templates/P-A02/Main.jsx",
+      "editable_source": "templates/P-A02/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.8,
+      "frames": 294,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-A02/params.json",
+      "player": "templates/P-A02/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-A02/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-A02/Main.jsx",
+          "bytes": 2217,
+          "sha256": "3a34414ec07a53a0a7903c84d336e3cba2a78a3a758bec328dddd187ee25db5e"
+        },
+        {
+          "path": "templates/P-A02/params.json",
+          "bytes": 175,
+          "sha256": "4b3689a27633cd53b3788032ddb72f3c4b9a981d6d9b27c70d9f8c500c3805cd"
+        },
+        {
+          "path": "templates/P-A02/preview.html",
+          "bytes": 4141,
+          "sha256": "d7579a02f05ab5c4baf9464ec420490cd59bcec6edcfc630c00a6e8b7de38725"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-A02.jpg",
+          "bytes": 13893,
+          "sha256": "889ead0246c89ba67084bad1624c954effdb532784c019f256d67d308664bcc3"
+        }
+      ],
+      "sha256": "3a34414ec07a53a0a7903c84d336e3cba2a78a3a758bec328dddd187ee25db5e",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-A03",
+      "title": "聚焦窗与折线标注",
+      "tags": [
+        "控件标注",
+        "聚焦窗与折线标注"
+      ],
+      "usage": "两处功能先后讲解。usage 为 30 fps、459 帧（15.3 秒）。单点双行 settings 为 30 fps、102 帧（3.4 秒）。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 A03",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《聚焦窗与折线标注》 P-A03 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-A03.jpg",
+      "audio": false,
+      "path": "templates/P-A03/Main.jsx",
+      "editable_source": "templates/P-A03/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 15.3,
+      "frames": 459,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-A03/params.json",
+      "player": "templates/P-A03/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览按所选场景切换有效时长。预览图移除完整色彩配置段，未重新编码。",
+      "example": "在 templates/P-A03/preview.html 选择 settings，保存属性 JSON。请另设宿主 30 fps、102 帧，导出属性不会改变宿主时长。",
+      "example_override": {
+        "scene": "settings"
+      },
+      "files": [
+        {
+          "path": "templates/P-A03/Main.jsx",
+          "bytes": 3204,
+          "sha256": "6e2aea77c95b5384fb741c9e1846ede96c67f13ba94ae626f606f18d5b406abf"
+        },
+        {
+          "path": "templates/P-A03/params.json",
+          "bytes": 541,
+          "sha256": "e1ddf3072b5232540b2aa1d84944f8c23f2f4650cadf81b73f23e40738cdb470"
+        },
+        {
+          "path": "templates/P-A03/preview.html",
+          "bytes": 5762,
+          "sha256": "57948a862434765b63e682217cbab18a5c0806caa16c6d894bee91ffccccf059"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-A03.jpg",
+          "bytes": 13110,
+          "sha256": "c5f1a0450b55f7238ea57cd652dd29c8b2d0229f24dd46711051c8ff964364b6"
+        }
+      ],
+      "sha256": "6e2aea77c95b5384fb741c9e1846ede96c67f13ba94ae626f606f18d5b406abf",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      },
+      "example_host": {
+        "fps": 30,
+        "durationInFrames": 102
+      }
+    },
+    {
+      "id": "P-A04",
+      "title": "适用人群对照",
+      "tags": [
+        "观点对比",
+        "适用人群对照"
+      ],
+      "usage": "右侧先排除再推荐，5秒第二卡出现。改Verdict里的两组人群及理由。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 A04",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《适用人群对照》 P-A04 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-A04.jpg",
+      "audio": false,
+      "path": "templates/P-A04/Main.jsx",
+      "editable_source": "templates/P-A04/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 13.0,
+      "frames": 390,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-A04/params.json",
+      "player": "templates/P-A04/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-A04/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-A04/Main.jsx",
+          "bytes": 2037,
+          "sha256": "561aaff09943638c0c5b3b0b215b95a487d48ff5577635ed7a94c3eb6fb92d6c"
+        },
+        {
+          "path": "templates/P-A04/params.json",
+          "bytes": 173,
+          "sha256": "232ac76597eeaf68024e3fe4b0e9c11a4f4ae24e455390d033f0f0ea04585d25"
+        },
+        {
+          "path": "templates/P-A04/preview.html",
+          "bytes": 3951,
+          "sha256": "970d4a46922f1a900ad1cd00bb7235569a18a54370abd9c319c78c8a6d0b3950"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-A04.jpg",
+          "bytes": 13218,
+          "sha256": "7eeb757ad78f7c29b9ec176eab8733816faa846aef23791edaa9c1d050dcd187"
+        }
+      ],
+      "sha256": "561aaff09943638c0c5b3b0b215b95a487d48ff5577635ed7a94c3eb6fb92d6c",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-A05",
+      "title": "点赞收藏关注三环",
+      "tags": [
+        "片尾互动",
+        "点赞收藏关注三环"
+      ],
+      "usage": "右侧三连，间隔0.42秒。换顺序时同步调icons与文字。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 A05",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《点赞收藏关注三环》 P-A05 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-A05.jpg",
+      "audio": false,
+      "path": "templates/P-A05/Main.jsx",
+      "editable_source": "templates/P-A05/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3.0,
+      "frames": 90,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-A05/params.json",
+      "player": "templates/P-A05/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-A05/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-A05/Main.jsx",
+          "bytes": 1870,
+          "sha256": "267af47702f909b7530733db634839d5092b475fb6df314b05e143c95d91d989"
+        },
+        {
+          "path": "templates/P-A05/params.json",
+          "bytes": 177,
+          "sha256": "41949494867f35cdc77a551b5a7e2321634a6ab2f2fc1b3dd5db1cfaba1ea13e"
+        },
+        {
+          "path": "templates/P-A05/preview.html",
+          "bytes": 3735,
+          "sha256": "2fd8ed6148865bf9dbe79d1399d94641a2fde3e6a3e13ca544ad74d46a327f91"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-A05.jpg",
+          "bytes": 9035,
+          "sha256": "a6143696c4d836f1158ba3bd954fc4ab733c7a93d6f772c452275da18f645b98"
+        }
+      ],
+      "sha256": "267af47702f909b7530733db634839d5092b475fb6df314b05e143c95d91d989",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-B03",
+      "title": "四选一再分双支",
+      "tags": [
+        "分工协作",
+        "四选一再分双支"
+      ],
+      "usage": "四项聚焦到一项，5.95秒分叉。改first、second、a至d与plus、pro。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 B03",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《四选一再分双支》 P-B03 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-B03.jpg",
+      "audio": false,
+      "path": "templates/P-B03/Main.jsx",
+      "editable_source": "templates/P-B03/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 10.233333333333333,
+      "frames": 614,
+      "fps": 60,
+      "layout": "全屏",
+      "parameters": "templates/P-B03/params.json",
+      "player": "templates/P-B03/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-B03/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "first": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/P-B03/Main.jsx",
+          "bytes": 2449,
+          "sha256": "f8e3c2beb42b17ad79c26fd3b3f0154fa2e25ee6f71f703e9e67fec74c1807b6"
+        },
+        {
+          "path": "templates/P-B03/params.json",
+          "bytes": 1583,
+          "sha256": "1810329e1ba610c03261e4fa91bb9d9c29e6b826b607ecb273276e52343e0208"
+        },
+        {
+          "path": "templates/P-B03/preview.html",
+          "bytes": 5695,
+          "sha256": "1cf4da4df9282af627fc728f5fb7171c678ce4f8aead2875b484d40b73248577"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-B03.jpg",
+          "bytes": 33621,
+          "sha256": "336ae3a2b1ef88495951ffb9b7b1e3ab860db51b3fd81348f1bf91bf2bd34fa1"
+        }
+      ],
+      "sha256": "f8e3c2beb42b17ad79c26fd3b3f0154fa2e25ee6f71f703e9e67fec74c1807b6",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-B04",
+      "title": "两端映射与箭头",
+      "tags": [
+        "分工协作",
+        "两端映射与箭头"
+      ],
+      "usage": "从概念到入口，2.56秒画线，4.81秒落答案。改a至f。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 B04",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《两端映射与箭头》 P-B04 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-B04.jpg",
+      "audio": false,
+      "path": "templates/P-B04/Main.jsx",
+      "editable_source": "templates/P-B04/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.9,
+      "frames": 414,
+      "fps": 60,
+      "layout": "全屏",
+      "parameters": "templates/P-B04/params.json",
+      "player": "templates/P-B04/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-B04/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "a": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/P-B04/Main.jsx",
+          "bytes": 2284,
+          "sha256": "971b3db569fc03d2940af6bd1d741e4e04c215a16bb70742e31851c9809425e5"
+        },
+        {
+          "path": "templates/P-B04/params.json",
+          "bytes": 1332,
+          "sha256": "0f9cbc25cd5a6ba633208c817e1ad7b52aff5f2816ffc03c6926350fdddfb0a8"
+        },
+        {
+          "path": "templates/P-B04/preview.html",
+          "bytes": 5296,
+          "sha256": "4136b87d92849bb138f91da97a87a97cb180cf944910a174d270a10817c9b65d"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-B04.jpg",
+          "bytes": 37977,
+          "sha256": "42331eb4866c1e7f9eae6c6bdc7393c9311a57d720f7faf04a01bfc71a44f072"
+        }
+      ],
+      "sha256": "971b3db569fc03d2940af6bd1d741e4e04c215a16bb70742e31851c9809425e5",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-B05",
+      "title": "两类需求翻卡",
+      "tags": [
+        "观点对比",
+        "两类需求翻卡"
+      ],
+      "usage": "肩侧给选型建议，3.28秒换卡，10.45秒落结论。改a至e。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 B05",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《两类需求翻卡》 P-B05 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-B05.jpg",
+      "audio": false,
+      "path": "templates/P-B05/Main.jsx",
+      "editable_source": "templates/P-B05/Main.jsx",
+      "type": "motion-graphic",
+      "width": 600,
+      "height": 525,
+      "duration_seconds": 13.416666666666666,
+      "frames": 805,
+      "fps": 60,
+      "layout": "透明叠加",
+      "parameters": "templates/P-B05/params.json",
+      "player": "templates/P-B05/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-B05/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "a": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/P-B05/Main.jsx",
+          "bytes": 1811,
+          "sha256": "0611252be0b7e16d27222b31608c05d21d50739eacfaf176a15f7e7739f1e07f"
+        },
+        {
+          "path": "templates/P-B05/params.json",
+          "bytes": 1079,
+          "sha256": "2b908865ecfad7cac5ce035d7c86d2fa631f90f542891334098cfef70e720e0a"
+        },
+        {
+          "path": "templates/P-B05/preview.html",
+          "bytes": 4517,
+          "sha256": "3a84bf4ad56566ffa02b8fbe20535b9689e5a6134382da9741e82d2c3d2ac525"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-B05.jpg",
+          "bytes": 17642,
+          "sha256": "a7e77ca9dc978b8bc9a35a2d51341023399ff3c847fe471dbae051b6a4cd81f0"
+        }
+      ],
+      "sha256": "0611252be0b7e16d27222b31608c05d21d50739eacfaf176a15f7e7739f1e07f",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-B06",
+      "title": "三个痛点收成工具",
+      "tags": [
+        "工具亮相",
+        "三个痛点收成工具"
+      ],
+      "usage": "三张痛点卡4.92秒收成工具，8.2秒出现用途。改a至c、title与sub。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 B06",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《三个痛点收成工具》 P-B06 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-B06.jpg",
+      "audio": false,
+      "path": "templates/P-B06/Main.jsx",
+      "editable_source": "templates/P-B06/Main.jsx",
+      "type": "motion-graphic",
+      "width": 650,
+      "height": 680,
+      "duration_seconds": 12.483333333333333,
+      "frames": 749,
+      "fps": 60,
+      "layout": "透明叠加",
+      "parameters": "templates/P-B06/params.json",
+      "player": "templates/P-B06/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-B06/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/P-B06/Main.jsx",
+          "bytes": 2039,
+          "sha256": "830c24b81ab538500eb452aab54482dc5f2eccde12111396644b35c8ebcb3d54"
+        },
+        {
+          "path": "templates/P-B06/params.json",
+          "bytes": 1088,
+          "sha256": "b1bfd14e23068c742713f9d5d2aeeb454330bda7983a32189b450e43d9d0aeee"
+        },
+        {
+          "path": "templates/P-B06/preview.html",
+          "bytes": 4767,
+          "sha256": "f4879eb37d8e9c54b7d8b99add23db4132606e193d6274fc4696cb128884f004"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-B06.jpg",
+          "bytes": 16050,
+          "sha256": "8485e5497bdae3437aa94ba450a7ffdb674eb4a2d9ef4c19fcfbc6fe94632fe0"
+        }
+      ],
+      "sha256": "830c24b81ab538500eb452aab54482dc5f2eccde12111396644b35c8ebcb3d54",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-B08",
+      "title": "单项目双路分工",
+      "tags": [
+        "分工协作",
+        "单项目双路分工"
+      ],
+      "usage": "讲并行协作，2.13秒分线，3.16秒分配任务。改a至g，示例不代表实测。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 B08",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《单项目双路分工》 P-B08 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-B08.jpg",
+      "audio": false,
+      "path": "templates/P-B08/Main.jsx",
+      "editable_source": "templates/P-B08/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.2,
+      "frames": 312,
+      "fps": 60,
+      "layout": "全屏",
+      "parameters": "templates/P-B08/params.json",
+      "player": "templates/P-B08/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-B08/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "a": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/P-B08/Main.jsx",
+          "bytes": 2211,
+          "sha256": "9d7bb7968ba539f2d2239c5ea25a937a9b29959959ea5b629302bee6082aea6c"
+        },
+        {
+          "path": "templates/P-B08/params.json",
+          "bytes": 1425,
+          "sha256": "80729c8a7df394b4bed37dddd994c58794bb5b471a384e5eb45588d97bf48543"
+        },
+        {
+          "path": "templates/P-B08/preview.html",
+          "bytes": 5296,
+          "sha256": "14dcd03a6d6f31a4afd6490aaa2291e309ee458e0cbc4edf76c4f8ab1108f38d"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-B08.jpg",
+          "bytes": 43550,
+          "sha256": "ee38f895c063858c5bb8bb9cb5364b0f81ec5c77640df62e93ca23dd3360d0f3"
+        }
+      ],
+      "sha256": "9d7bb7968ba539f2d2239c5ea25a937a9b29959959ea5b629302bee6082aea6c",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C02",
+      "title": "肩侧圆环与等待三点",
+      "tags": [
+        "步骤提示",
+        "肩侧圆环与等待三点"
+      ],
+      "usage": "早期圆环版，0.36秒升起，等待态三点循环。改rows的起止秒、位置、符号、标题与说明。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C02",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《肩侧圆环与等待三点》 P-C02 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C02.jpg",
+      "audio": false,
+      "path": "templates/P-C02/Main.jsx",
+      "editable_source": "templates/P-C02/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.0,
+      "frames": 270,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C02/params.json",
+      "player": "templates/P-C02/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C02/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C02/Main.jsx",
+          "bytes": 2200,
+          "sha256": "fdb2fa41f3f7153c9d23504dff8e8d862e7d111a303d468402e80bc0e870e1bc"
+        },
+        {
+          "path": "templates/P-C02/params.json",
+          "bytes": 181,
+          "sha256": "b4e658353cdd4332e4caeb647ab7f2bb6934c3fb467dfbc2d9bc7766ac69a5c2"
+        },
+        {
+          "path": "templates/P-C02/preview.html",
+          "bytes": 4105,
+          "sha256": "652d40f5bc99b062f72370f3f198f6686ef2893f1bc31a5060c7f350687af6f6"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C02.jpg",
+          "bytes": 9555,
+          "sha256": "b2da9f125c109df80320866d1f8186cbf9ab1bc500373564b65243f06ee756c2"
+        }
+      ],
+      "sha256": "fdb2fa41f3f7153c9d23504dff8e8d862e7d111a303d468402e80bc0e870e1bc",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C03",
+      "title": "裸字片名与下划线",
+      "tags": [
+        "工具亮相",
+        "裸字片名与下划线"
+      ],
+      "usage": "右肩标题，0.28秒划线。换工具名与副题，宜衬浅色画面。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C03",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《裸字片名与下划线》 P-C03 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C03.jpg",
+      "audio": false,
+      "path": "templates/P-C03/Main.jsx",
+      "editable_source": "templates/P-C03/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 2.8,
+      "frames": 84,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C03/params.json",
+      "player": "templates/P-C03/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C03/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C03/Main.jsx",
+          "bytes": 946,
+          "sha256": "d344a5475d3f3feb360975b9dd473262a6fad0d9c578b87f3c95d46ce61b83ae"
+        },
+        {
+          "path": "templates/P-C03/params.json",
+          "bytes": 177,
+          "sha256": "d95817840dddd7db32f777e59525ec90f8343f570ed18bd9c0c2dc2a9fe22000"
+        },
+        {
+          "path": "templates/P-C03/preview.html",
+          "bytes": 2798,
+          "sha256": "98841c3b41d410df8582d2ec47af9c04fd1af969168c6531cf53807515e4fd27"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C03.jpg",
+          "bytes": 11804,
+          "sha256": "d6e0ed05732017ca0f2a3c9e9049436a2c29ff5c7d1fe83fb5f3697e7e6fb8e0"
+        }
+      ],
+      "sha256": "d344a5475d3f3feb360975b9dd473262a6fad0d9c578b87f3c95d46ce61b83ae",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C04",
+      "title": "等待时五步轮播",
+      "tags": [
+        "概览与回顾",
+        "等待时五步轮播"
+      ],
+      "usage": "等待期间左侧逐卡回顾。改steps、visual和结尾提示，每3.19秒换一步。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C04",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《等待时五步轮播》 P-C04 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C04.jpg",
+      "audio": false,
+      "path": "templates/P-C04/Main.jsx",
+      "editable_source": "templates/P-C04/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 16.366666666666667,
+      "frames": 491,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C04/params.json",
+      "player": "templates/P-C04/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C04/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C04/Main.jsx",
+          "bytes": 5028,
+          "sha256": "47e0232ec25933be04d6fa16ae0b812fd1901dd5f6979b853e63b8d36607f71a"
+        },
+        {
+          "path": "templates/P-C04/params.json",
+          "bytes": 190,
+          "sha256": "611d3b72bfb77b35b7bda4a3bea206ccec2aaa2403751d9bab978dcedb1663b5"
+        },
+        {
+          "path": "templates/P-C04/preview.html",
+          "bytes": 7238,
+          "sha256": "4718ea4b10299856123ee51e5e93a433b0d14643eae2ba9744d03cfc9b502cbd"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C04.jpg",
+          "bytes": 17604,
+          "sha256": "4e3a900d56a43f33a115f82e623f2bd467895ee177a5ac67c4cdc5ab356899d4"
+        }
+      ],
+      "sha256": "47e0232ec25933be04d6fa16ae0b812fd1901dd5f6979b853e63b8d36607f71a",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C05",
+      "title": "五步收拢总表",
+      "tags": [
+        "概览与回顾",
+        "五步收拢总表"
+      ],
+      "usage": "五张等宽卡逐一落位，1.27秒出勾。改steps、visual及首尾两句。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C05",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《五步收拢总表》 P-C05 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C05.jpg",
+      "audio": false,
+      "path": "templates/P-C05/Main.jsx",
+      "editable_source": "templates/P-C05/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.1,
+      "frames": 153,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/P-C05/params.json",
+      "player": "templates/P-C05/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C05/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C05/Main.jsx",
+          "bytes": 4864,
+          "sha256": "63b8243f4aec76630947b59f2fdad16e59ce2b8ed56df352e5391a1383fd2d0e"
+        },
+        {
+          "path": "templates/P-C05/params.json",
+          "bytes": 172,
+          "sha256": "6e6b02eb75c7b00f2723d608c9bebd415cedee5732b291a3547880bb755fa8d4"
+        },
+        {
+          "path": "templates/P-C05/preview.html",
+          "bytes": 7059,
+          "sha256": "29f0f59f8ff142acf54f7aea8e5f652fb1abc2f21efc71dfd0e4112bdc066a49"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C05.jpg",
+          "bytes": 59043,
+          "sha256": "2bdfde41d64fed31ff48df90e0c15c4f4095d6299cc440247727e7c527acc3c4"
+        }
+      ],
+      "sha256": "63b8243f4aec76630947b59f2fdad16e59ce2b8ed56df352e5391a1383fd2d0e",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C06",
+      "title": "三主两辅五项概览",
+      "tags": [
+        "概览与回顾",
+        "三主两辅五项概览"
+      ],
+      "usage": "两拍换标题，1.8秒出片名，3.46与5.12秒依次强调下方两项。改items、标题及底栏。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C06",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《三主两辅五项概览》 P-C06 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C06.jpg",
+      "audio": false,
+      "path": "templates/P-C06/Main.jsx",
+      "editable_source": "templates/P-C06/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.133333333333334,
+      "frames": 184,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/P-C06/params.json",
+      "player": "templates/P-C06/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C06/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C06/Main.jsx",
+          "bytes": 5141,
+          "sha256": "1de1087a4f741debb773a896049b7f10061061f94ee1d5e9f3965a077c85b3ef"
+        },
+        {
+          "path": "templates/P-C06/params.json",
+          "bytes": 192,
+          "sha256": "675787aa3432d00774868f9fbe994651fc5d76b92a27e41158a8d21551937e4f"
+        },
+        {
+          "path": "templates/P-C06/preview.html",
+          "bytes": 7368,
+          "sha256": "ffed2f7499f7279af2bdb395a4ad6fba57dcfbbfa31e032ecb0dae4b6c4d692f"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C06.jpg",
+          "bytes": 50146,
+          "sha256": "d3d5c01633be0511e9579ecd77936a664a858481e0214b85553db82ed7d4a1b7"
+        }
+      ],
+      "sha256": "1de1087a4f741debb773a896049b7f10061061f94ee1d5e9f3965a077c85b3ef",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C07",
+      "title": "首页翻到资源页",
+      "tags": [
+        "步骤提示",
+        "首页翻到资源页"
+      ],
+      "usage": "左肩两层纸，1.32秒亮入口，2.83秒翻页。换入口名和两图。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C07",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《首页翻到资源页》 P-C07 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C07.jpg",
+      "audio": false,
+      "path": "templates/P-C07/Main.jsx",
+      "editable_source": "templates/P-C07/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.366666666666666,
+      "frames": 221,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C07/params.json",
+      "player": "templates/P-C07/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C07/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C07/Main.jsx",
+          "bytes": 3843,
+          "sha256": "dfcc8f3ea9557a1ee8f949ee355585fcdf76408a40c45e7f8bf85bd6e99b0677"
+        },
+        {
+          "path": "templates/P-C07/params.json",
+          "bytes": 189,
+          "sha256": "e63fc7762adb1bfefa4d4d429509d3cfbbf5b7c27949471556e22925d05e8d52"
+        },
+        {
+          "path": "templates/P-C07/preview.html",
+          "bytes": 5940,
+          "sha256": "1bb086823d505717251139eed6b5c11ffcd06dc5d444ec68e9cb0b118c81710e"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C07.jpg",
+          "bytes": 24597,
+          "sha256": "75d44beb48de6986641126ef47c57595f1d03408dfd1dd40582a3ce3171456fd"
+        }
+      ],
+      "sha256": "dfcc8f3ea9557a1ee8f949ee355585fcdf76408a40c45e7f8bf85bd6e99b0677",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C09",
+      "title": "邮件抵达与回执",
+      "tags": [
+        "操作反馈",
+        "邮件抵达与回执"
+      ],
+      "usage": "左肩信件飞入，2.71秒展开，5.68秒确认。可改time分支两组说明。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C09",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《邮件抵达与回执》 P-C09 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C09.jpg",
+      "audio": false,
+      "path": "templates/P-C09/Main.jsx",
+      "editable_source": "templates/P-C09/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 10.766666666666667,
+      "frames": 323,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C09/params.json",
+      "player": "templates/P-C09/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C09/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C09/Main.jsx",
+          "bytes": 3369,
+          "sha256": "395190dee08f8715c190c8d5fa804cbffa205e286729eb4c4302b6e27253ae14"
+        },
+        {
+          "path": "templates/P-C09/params.json",
+          "bytes": 190,
+          "sha256": "440e222aa6ec2bc45dca22093279994014e1dc0db28056d3dd1b1f5828eb9aea"
+        },
+        {
+          "path": "templates/P-C09/preview.html",
+          "bytes": 5401,
+          "sha256": "1f832a0919757bec8298a91bfeacd2a1cb515f874daaf28aeeb8e431e48675f8"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C09.jpg",
+          "bytes": 16761,
+          "sha256": "75e3871410c6ffc57f0c6fc685385d878c6d780887826900a314470e7443c5bd"
+        }
+      ],
+      "sha256": "395190dee08f8715c190c8d5fa804cbffa205e286729eb4c4302b6e27253ae14",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C10",
+      "title": "钥匙入锁提醒",
+      "tags": [
+        "安全与提醒",
+        "钥匙入锁提醒"
+      ],
+      "usage": "左肩提示，2.37秒移入，5.7秒落锁。改label和lead分支。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C10",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《钥匙入锁提醒》 P-C10 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C10.jpg",
+      "audio": false,
+      "path": "templates/P-C10/Main.jsx",
+      "editable_source": "templates/P-C10/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 13.6,
+      "frames": 408,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C10/params.json",
+      "player": "templates/P-C10/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C10/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C10/Main.jsx",
+          "bytes": 3102,
+          "sha256": "90f25197f49891f3a66a5148fd9789d886425463128661359498de1b3223a520"
+        },
+        {
+          "path": "templates/P-C10/params.json",
+          "bytes": 173,
+          "sha256": "17cf66d3db9c02b25d5262c9e068ef926f6a112bf648ac4baaf14ea0bf69a5c9"
+        },
+        {
+          "path": "templates/P-C10/preview.html",
+          "bytes": 5143,
+          "sha256": "90a33c3af2c325de9e33808598e00ce8be9c4562b23c310fc78adbf0af940046"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C10.jpg",
+          "bytes": 15324,
+          "sha256": "420975b3d7ef3d44217a3c4919d51ae4556f33733a5dbdf2741ed27742ec19b6"
+        }
+      ],
+      "sha256": "90f25197f49891f3a66a5148fd9789d886425463128661359498de1b3223a520",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C11",
+      "title": "双账号分工移焦",
+      "tags": [
+        "分工协作",
+        "双账号分工移焦"
+      ],
+      "usage": "左肩比较两个角色，3.49秒切焦，7.64秒换注释。改两组用途和底部提示。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C11",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《双账号分工移焦》 P-C11 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C11.jpg",
+      "audio": false,
+      "path": "templates/P-C11/Main.jsx",
+      "editable_source": "templates/P-C11/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 10.6,
+      "frames": 318,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C11/params.json",
+      "player": "templates/P-C11/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C11/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C11/Main.jsx",
+          "bytes": 2769,
+          "sha256": "861a2282b6195f377db4383af54f070c925e7057995cd7aa57b7ab9477b92ec7"
+        },
+        {
+          "path": "templates/P-C11/params.json",
+          "bytes": 176,
+          "sha256": "aeffab11eef5671ac41e344b5d2f528f31dbd7694cb407e71aa2258a5f935c85"
+        },
+        {
+          "path": "templates/P-C11/preview.html",
+          "bytes": 4675,
+          "sha256": "32021611f568084f3c958f9c8bcb9552d6b1020b3f0cd61f119b0843c867e8d6"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C11.jpg",
+          "bytes": 22925,
+          "sha256": "66dcee9e0c6a7f99bfd3863459c2f6a758f79463e6ba88d08964b056323eea9e"
+        }
+      ],
+      "sha256": "861a2282b6195f377db4383af54f070c925e7057995cd7aa57b7ab9477b92ec7",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C13",
+      "title": "单按钮圆角描边",
+      "tags": [
+        "控件标注",
+        "单按钮圆角描边"
+      ],
+      "usage": "单点提示，0.24秒匀速描完。改target位置、尺寸及圆角。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C13",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《单按钮圆角描边》 P-C13 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C13.jpg",
+      "audio": false,
+      "path": "templates/P-C13/Main.jsx",
+      "editable_source": "templates/P-C13/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 1.7,
+      "frames": 51,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C13/params.json",
+      "player": "templates/P-C13/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C13/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C13/Main.jsx",
+          "bytes": 614,
+          "sha256": "794e834a8c503b5cce059a06b6f106d13fd54da1e5ac1e02e9664ae311ae15d2"
+        },
+        {
+          "path": "templates/P-C13/params.json",
+          "bytes": 174,
+          "sha256": "f49c346257fb184766a9a499641aeffb625b5e81f68287891d7018bd1293d59e"
+        },
+        {
+          "path": "templates/P-C13/preview.html",
+          "bytes": 2424,
+          "sha256": "d40dfbd4d813b073bad5f344117821eec19cdca23397efc1da8531971c1b120e"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C13.jpg",
+          "bytes": 5981,
+          "sha256": "6d63e4ece58e07efb7f0c8f06ea992cf82dd80b17aef25fd43f0f8215b32d04a"
+        }
+      ],
+      "sha256": "794e834a8c503b5cce059a06b6f106d13fd54da1e5ac1e02e9664ae311ae15d2",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C14",
+      "title": "盾牌上锁三段提示",
+      "tags": [
+        "安全与提醒",
+        "盾牌上锁三段提示"
+      ],
+      "usage": "全屏安全说明，1.15秒合锁，3.4和7.1秒换段。改lines和底部提示。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C14",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《盾牌上锁三段提示》 P-C14 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C14.jpg",
+      "audio": false,
+      "path": "templates/P-C14/Main.jsx",
+      "editable_source": "templates/P-C14/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 11.6,
+      "frames": 348,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/P-C14/params.json",
+      "player": "templates/P-C14/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C14/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C14/Main.jsx",
+          "bytes": 3088,
+          "sha256": "d1e5f537f074a090de19899add0087fc9b3a32b8d724b65af800d216254b3d58"
+        },
+        {
+          "path": "templates/P-C14/params.json",
+          "bytes": 179,
+          "sha256": "e84d1ea2351ed2c9147cb4e7e46ecfaff68a9bfdbf6f69e7316d2033a35e3986"
+        },
+        {
+          "path": "templates/P-C14/preview.html",
+          "bytes": 5162,
+          "sha256": "02f81daf34ca7081a06cc993c7e3e405d0dfd31c147d2ddadad99032c3503abc"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C14.jpg",
+          "bytes": 52448,
+          "sha256": "63f74e912ac49086f8b6350bad326fb49b55419e59477880a744a1ba3bcd7109"
+        }
+      ],
+      "sha256": "d1e5f537f074a090de19899add0087fc9b3a32b8d724b65af800d216254b3d58",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C16",
+      "title": "两拍三卡亮相",
+      "tags": [
+        "工具亮相",
+        "两拍三卡亮相"
+      ],
+      "usage": "快速亮三个步骤，0.77秒移位，约1.3秒打勾。改stages与标题。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C16",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《两拍三卡亮相》 P-C16 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C16.jpg",
+      "audio": false,
+      "path": "templates/P-C16/Main.jsx",
+      "editable_source": "templates/P-C16/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 1.9,
+      "frames": 57,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/P-C16/params.json",
+      "player": "templates/P-C16/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C16/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C16/Main.jsx",
+          "bytes": 4356,
+          "sha256": "94f0f3289ccc7b8fd787b4279364943b8c2f0ba07d62e874d6db0f36217a8d91"
+        },
+        {
+          "path": "templates/P-C16/params.json",
+          "bytes": 171,
+          "sha256": "17a9ada6dd8385dba8f4443fe7deabf9ae3b8f03a01133362c7dc0a9e949fac4"
+        },
+        {
+          "path": "templates/P-C16/preview.html",
+          "bytes": 6385,
+          "sha256": "c03b7256e43dd52f2461f35a2c2a358eec7e0467390599cc7be35c22bdb4939f"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C16.jpg",
+          "bytes": 35204,
+          "sha256": "5fd2a855c39e25c4290d266d10706b7225b64d10f544d09206ede2de31e63e2f"
+        }
+      ],
+      "sha256": "94f0f3289ccc7b8fd787b4279364943b8c2f0ba07d62e874d6db0f36217a8d91",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C17",
+      "title": "外发阻断与回收",
+      "tags": [
+        "安全与提醒",
+        "外发阻断与回收"
+      ],
+      "usage": "全屏演示访问风险，2.23秒阻断，3.23秒回收。改两端标签和三句注释。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C17",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《外发阻断与回收》 P-C17 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C17.jpg",
+      "audio": false,
+      "path": "templates/P-C17/Main.jsx",
+      "editable_source": "templates/P-C17/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 11.6,
+      "frames": 348,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/P-C17/params.json",
+      "player": "templates/P-C17/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C17/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C17/Main.jsx",
+          "bytes": 4221,
+          "sha256": "cd25f31ca8099e2d1f112185da0711c4007d717f75e7bab043b9955c324b9420"
+        },
+        {
+          "path": "templates/P-C17/params.json",
+          "bytes": 176,
+          "sha256": "c967e02c20154218dc64ddfcdde09e8070d396f8310a064c7282978b1bfb33c2"
+        },
+        {
+          "path": "templates/P-C17/preview.html",
+          "bytes": 6418,
+          "sha256": "c7896d0a03023b795caba9e1a31a04767f3a9869a54db1bc1af42b0afdbe7956"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C17.jpg",
+          "bytes": 34731,
+          "sha256": "2ec9d54146b364ffb4c4366ad0d4c368a4e8158ef59fdd36d4d24adb9213b8d7"
+        }
+      ],
+      "sha256": "cd25f31ca8099e2d1f112185da0711c4007d717f75e7bab043b9955c324b9420",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C18",
+      "title": "刷新时三项核对",
+      "tags": [
+        "步骤提示",
+        "刷新时三项核对"
+      ],
+      "usage": "左肩列检查清单，3.5和5.56秒切换焦点。换三条短句。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C18",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《刷新时三项核对》 P-C18 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C18.jpg",
+      "audio": false,
+      "path": "templates/P-C18/Main.jsx",
+      "editable_source": "templates/P-C18/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.833333333333334,
+      "frames": 265,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C18/params.json",
+      "player": "templates/P-C18/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C18/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C18/Main.jsx",
+          "bytes": 2681,
+          "sha256": "491dc147b3d7c823ff63affd1aebf327ae2663de08901c8cf6a08169aa7b07f6"
+        },
+        {
+          "path": "templates/P-C18/params.json",
+          "bytes": 189,
+          "sha256": "3be133eed699b2e5bc696d37934d302bd6f87ae7bcca4d390792b0de0ea2aef9"
+        },
+        {
+          "path": "templates/P-C18/preview.html",
+          "bytes": 4628,
+          "sha256": "a755f02b5408e61ae514efdd4dde62ef4be424a9f64149571135384300a7ea57"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C18.jpg",
+          "bytes": 19055,
+          "sha256": "fe9c28665c8a4d2ca15862b20dc16bd83eb4c758f2f681818186138c9927f14a"
+        }
+      ],
+      "sha256": "491dc147b3d7c823ff63affd1aebf327ae2663de08901c8cf6a08169aa7b07f6",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C19",
+      "title": "步骤卡与文章划线",
+      "tags": [
+        "步骤提示",
+        "步骤卡与文章划线"
+      ],
+      "usage": "无地址版，1.35秒亮首页，2.89秒滑入文章，4.47秒划线。换图和文章名。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C19",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《步骤卡与文章划线》 P-C19 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C19.jpg",
+      "audio": false,
+      "path": "templates/P-C19/Main.jsx",
+      "editable_source": "templates/P-C19/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.066666666666666,
+      "frames": 212,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C19/params.json",
+      "player": "templates/P-C19/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C19/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C19/Main.jsx",
+          "bytes": 4102,
+          "sha256": "63542614691cfb0816f8220fa5a92a6ad39e64b5dfa895117f0699e85a2643db"
+        },
+        {
+          "path": "templates/P-C19/params.json",
+          "bytes": 192,
+          "sha256": "a2694b6e6391db603094b14e502c465b2d061f06256f7939f69837707898cef6"
+        },
+        {
+          "path": "templates/P-C19/preview.html",
+          "bytes": 6146,
+          "sha256": "d8e41c403dcd1bc6b46ac935a98d7570b8dd43340de9dc284d8e80c64b7b198f"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C19.jpg",
+          "bytes": 19584,
+          "sha256": "b44106beeacb9dcc5b26777c5da1f99128db514ecb8f334be7796de2ff6ceb96"
+        }
+      ],
+      "sha256": "63542614691cfb0816f8220fa5a92a6ad39e64b5dfa895117f0699e85a2643db",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C20",
+      "title": "四步横排收束",
+      "tags": [
+        "概览与回顾",
+        "四步横排收束"
+      ],
+      "usage": "四格回顾，每0.24秒进一格，1.6秒打勾。改steps与结论。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C20",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《四步横排收束》 P-C20 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C20.jpg",
+      "audio": false,
+      "path": "templates/P-C20/Main.jsx",
+      "editable_source": "templates/P-C20/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.1,
+      "frames": 153,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/P-C20/params.json",
+      "player": "templates/P-C20/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C20/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C20/Main.jsx",
+          "bytes": 4199,
+          "sha256": "041be9cbfe99869a6a4a97a17e138db389872dec26eefbd559afc4413b1abe93"
+        },
+        {
+          "path": "templates/P-C20/params.json",
+          "bytes": 172,
+          "sha256": "a67d4b63898a1bcf721d0062a64275f3058064fa0e80d5cce217ae31f726eb2c"
+        },
+        {
+          "path": "templates/P-C20/preview.html",
+          "bytes": 6262,
+          "sha256": "649234880a8a39bfc288df3083c098dcb53bb86537b210c293106cd7c7a6b87b"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C20.jpg",
+          "bytes": 52473,
+          "sha256": "5aa9f8f006699be98cf4a23399462e1dcdba1fe09a9ce07aa554c2e11a78ee4c"
+        }
+      ],
+      "sha256": "041be9cbfe99869a6a4a97a17e138db389872dec26eefbd559afc4413b1abe93",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C21",
+      "title": "安装包落袋",
+      "tags": [
+        "操作反馈",
+        "安装包落袋"
+      ],
+      "usage": "右下角下载反馈，0.87秒文件出现，1.24秒打勾。可换为实拍文件图。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C21",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《安装包落袋》 P-C21 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C21.jpg",
+      "audio": false,
+      "path": "templates/P-C21/Main.jsx",
+      "editable_source": "templates/P-C21/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 2.6666666666666665,
+      "frames": 80,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C21/params.json",
+      "player": "templates/P-C21/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C21/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C21/Main.jsx",
+          "bytes": 3744,
+          "sha256": "8d99411237cb9d0261c1e38f92669315096806b42fe70d30d02e990c0efa2f58"
+        },
+        {
+          "path": "templates/P-C21/params.json",
+          "bytes": 183,
+          "sha256": "f75ea27e05017085244c33c31d8c137ec636b0f8ccfead86fcf88cfa46c106d1"
+        },
+        {
+          "path": "templates/P-C21/preview.html",
+          "bytes": 5768,
+          "sha256": "49720e2c9ce596631630c9b316baae96dba6fbb06d50c19d851edb20144f9373"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C21.jpg",
+          "bytes": 11410,
+          "sha256": "18465a3fe0d66bf8ede6f0f3370cf2afac5d63628cc85c8a0b1629145af83d0b"
+        }
+      ],
+      "sha256": "8d99411237cb9d0261c1e38f92669315096806b42fe70d30d02e990c0efa2f58",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C22",
+      "title": "方案与现场双卡辨析",
+      "tags": [
+        "观点对比",
+        "方案与现场双卡辨析"
+      ],
+      "usage": "对比两个易混的状态，1.8秒连线，2.45秒出结论。改label、标题和图。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C22",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《方案与现场双卡辨析》 P-C22 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C22.jpg",
+      "audio": false,
+      "path": "templates/P-C22/Main.jsx",
+      "editable_source": "templates/P-C22/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.066666666666666,
+      "frames": 152,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/P-C22/params.json",
+      "player": "templates/P-C22/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C22/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C22/Main.jsx",
+          "bytes": 4361,
+          "sha256": "786aeb9c1729e5a36c4ac76740851bfdaf8449fb9d7489d597af6aeb6fccfcc7"
+        },
+        {
+          "path": "templates/P-C22/params.json",
+          "bytes": 195,
+          "sha256": "71d417bf2e56c7ea17de155cd3cf4fe4b74270d00b79038bfb52d51940991889"
+        },
+        {
+          "path": "templates/P-C22/preview.html",
+          "bytes": 6500,
+          "sha256": "ea35a2c8a6c0be4b9c8a26cb073a73ecee9204ed0371abde5dbabb9fa633865e"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C22.jpg",
+          "bytes": 40776,
+          "sha256": "05fbf57dea7ba3462801195074f442fd47c031be2615e32f4ad80da2bb3c164d"
+        }
+      ],
+      "sha256": "786aeb9c1729e5a36c4ac76740851bfdaf8449fb9d7489d597af6aeb6fccfcc7",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C23",
+      "title": "斜白卡片名落位",
+      "tags": [
+        "工具亮相",
+        "斜白卡片名落位"
+      ],
+      "usage": "真人右肩亮片名，0.18秒划线。替换工具名、副题。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C23",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《斜白卡片名落位》 P-C23 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C23.jpg",
+      "audio": false,
+      "path": "templates/P-C23/Main.jsx",
+      "editable_source": "templates/P-C23/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 1.7,
+      "frames": 51,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C23/params.json",
+      "player": "templates/P-C23/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C23/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C23/Main.jsx",
+          "bytes": 1728,
+          "sha256": "a2f9a3cc2da622e59057629c3a92b324232cde303c6680f423fc2e1e361639a8"
+        },
+        {
+          "path": "templates/P-C23/params.json",
+          "bytes": 174,
+          "sha256": "7e6e35ef80f59af323f5fa91f548d40598699cb199d00c8e07df698f908d01ff"
+        },
+        {
+          "path": "templates/P-C23/preview.html",
+          "bytes": 3634,
+          "sha256": "c32f99223fee99667561289ad98103977be23a1356ebf8493a57bb9afb0fcd1b"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C23.jpg",
+          "bytes": 13293,
+          "sha256": "517ff9ec58b27a4d47035ff5d2fbf7418687c3ea844137997e1fc12652da2327"
+        }
+      ],
+      "sha256": "a2f9a3cc2da622e59057629c3a92b324232cde303c6680f423fc2e1e361639a8",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C24",
+      "title": "等待时三卡翻叠",
+      "tags": [
+        "概览与回顾",
+        "等待时三卡翻叠"
+      ],
+      "usage": "左肩每3.55秒翻叠，11.36秒收成电脑提示。改rows及末句。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C24",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《等待时三卡翻叠》 P-C24 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C24.jpg",
+      "audio": false,
+      "path": "templates/P-C24/Main.jsx",
+      "editable_source": "templates/P-C24/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 16.366666666666667,
+      "frames": 491,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C24/params.json",
+      "player": "templates/P-C24/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C24/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C24/Main.jsx",
+          "bytes": 5150,
+          "sha256": "e7a9bf9eae28cbe1a52f23cc1ed4c7b2ecce5834f8cbc3aa6a63c63ae680a415"
+        },
+        {
+          "path": "templates/P-C24/params.json",
+          "bytes": 190,
+          "sha256": "d4df45f8626083015723e963a8b3d937af54cfba7455937f387195d167d91cdf"
+        },
+        {
+          "path": "templates/P-C24/preview.html",
+          "bytes": 7277,
+          "sha256": "6d0f229c487635d31ac457b683e1345852c21066f289a157c88f4c7516776e96"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C24.jpg",
+          "bytes": 17895,
+          "sha256": "51d21ef8c5e00de372ddc9d79cdf38ca8732d4b92a39bc3115d82e8b4aef9004"
+        }
+      ],
+      "sha256": "e7a9bf9eae28cbe1a52f23cc1ed4c7b2ecce5834f8cbc3aa6a63c63ae680a415",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C28",
+      "title": "折页归档与封签",
+      "tags": [
+        "安全与提醒",
+        "折页归档与封签"
+      ],
+      "usage": "全屏演示资料保护，4.33秒折页，6.07秒入袋，7.36秒盖章。改captions及标签。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C28",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《折页归档与封签》 P-C28 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C28.jpg",
+      "audio": false,
+      "path": "templates/P-C28/Main.jsx",
+      "editable_source": "templates/P-C28/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 13.933333333333334,
+      "frames": 418,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/P-C28/params.json",
+      "player": "templates/P-C28/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C28/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C28/Main.jsx",
+          "bytes": 4325,
+          "sha256": "2a6ff61798d9e8ed97440ed03ded7e5e8a404f0265451098c4371cbac1b46110"
+        },
+        {
+          "path": "templates/P-C28/params.json",
+          "bytes": 190,
+          "sha256": "068b7f1e2e9cb0c012c8e992b053ba9d550f1840707d7e99ee32789ad5a5952f"
+        },
+        {
+          "path": "templates/P-C28/preview.html",
+          "bytes": 6374,
+          "sha256": "981c77a04ae41e8f914eeef4ea0e4193a4b6d557338f33a8a152f2add461554e"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C28.jpg",
+          "bytes": 42488,
+          "sha256": "53a086fe0a5b46f0da9d91f5fa9ae0b4b057d799695abff74730859a4501810c"
+        }
+      ],
+      "sha256": "2a6ff61798d9e8ed97440ed03ded7e5e8a404f0265451098c4371cbac1b46110",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C29",
+      "title": "点赞收藏双拍",
+      "tags": [
+        "片尾互动",
+        "点赞收藏双拍"
+      ],
+      "usage": "赞和星分别在0.642与1.225秒点亮。用hit调点击时刻。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C29",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《点赞收藏双拍》 P-C29 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C29.jpg",
+      "audio": false,
+      "path": "templates/P-C29/Main.jsx",
+      "editable_source": "templates/P-C29/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 1.8,
+      "frames": 54,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C29/params.json",
+      "player": "templates/P-C29/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C29/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C29/Main.jsx",
+          "bytes": 3663,
+          "sha256": "6176d2eb6282784814c24196c969ef6c3be1d25cf06ca72decd29a06ca1f6f1c"
+        },
+        {
+          "path": "templates/P-C29/params.json",
+          "bytes": 171,
+          "sha256": "d6e5ea611f2e59a764d7021e1332a79063982b472dcf75ee420ca64ed706c79d"
+        },
+        {
+          "path": "templates/P-C29/preview.html",
+          "bytes": 5642,
+          "sha256": "d49e1f15f820886c653f3d2c50f55f74bb52f26c4f0b0de68eeac6457990df78"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C29.jpg",
+          "bytes": 15678,
+          "sha256": "dbfb5a1e86de708e892b72ac2f9c36617520f3bf545d5041dea2cf2ad9c6c2e5"
+        }
+      ],
+      "sha256": "6176d2eb6282784814c24196c969ef6c3be1d25cf06ca72decd29a06ca1f6f1c",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C30",
+      "title": "肩侧步骤与翻面提醒",
+      "tags": [
+        "步骤提示",
+        "肩侧步骤与翻面提醒"
+      ],
+      "usage": "编号、等待、提醒和完成四态。改rows的起止秒、位置、符号和两行文案，提醒满5秒换second。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C30",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《肩侧步骤与翻面提醒》 P-C30 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C30.jpg",
+      "audio": false,
+      "path": "templates/P-C30/Main.jsx",
+      "editable_source": "templates/P-C30/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 13.0,
+      "frames": 390,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C30/params.json",
+      "player": "templates/P-C30/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C30/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C30/Main.jsx",
+          "bytes": 2878,
+          "sha256": "5d7e889bee2fa51f15e89d62aad4ffe3fc42b8ca76c5892a8d5d4e18d25be0ff"
+        },
+        {
+          "path": "templates/P-C30/params.json",
+          "bytes": 182,
+          "sha256": "c451565377ff670230645f61c9c0d57735af6389b4b7c7675ee62209f4cfd611"
+        },
+        {
+          "path": "templates/P-C30/preview.html",
+          "bytes": 4778,
+          "sha256": "c8a79965b1976214b0cc10bdb3fa6b53c22994dbb365779c3502824c02aa7eb8"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C30.jpg",
+          "bytes": 10205,
+          "sha256": "e49714e791d73583740680ffbf6aee408287d28fbbb51fc4230c09b431757286"
+        }
+      ],
+      "sha256": "5d7e889bee2fa51f15e89d62aad4ffe3fc42b8ca76c5892a8d5d4e18d25be0ff",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "P-C31",
+      "title": "多按钮依次框选",
+      "tags": [
+        "控件标注",
+        "多按钮依次框选"
+      ],
+      "usage": "分步演示，0.27秒减速描边。binds每行是起止秒、左上角、宽高，按新录屏定位。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "往期实剪",
+        "original_id": "往期 C31",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《多按钮依次框选》 P-C31 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/P-C31.jpg",
+      "audio": false,
+      "path": "templates/P-C31/Main.jsx",
+      "editable_source": "templates/P-C31/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "frames": 135,
+      "fps": 30,
+      "layout": "透明叠加",
+      "parameters": "templates/P-C31/params.json",
+      "player": "templates/P-C31/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/P-C31/preview.html，拖动查看时序，编辑 Main.jsx 调整内容。",
+      "files": [
+        {
+          "path": "templates/P-C31/Main.jsx",
+          "bytes": 783,
+          "sha256": "06095f9cfbebb6df2416b7084855b8de4d008bfd099e52e7577cd443d3decefe"
+        },
+        {
+          "path": "templates/P-C31/params.json",
+          "bytes": 175,
+          "sha256": "87711f0b51e348b1ec78a152cf836dc62e4501f54964fd22a2eca786cdc2f9d9"
+        },
+        {
+          "path": "templates/P-C31/preview.html",
+          "bytes": 2599,
+          "sha256": "7821c3f390844e656f16bf38457c7b75fc4786f6c82ba9de4636980bd05e8a72"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/P-C31.jpg",
+          "bytes": 6019,
+          "sha256": "defa0e2d1a7b956cb8d06888b9da9ff664c855d882f4dc091115e7cb2e932a30"
+        }
+      ],
+      "sha256": "06095f9cfbebb6df2416b7084855b8de4d008bfd099e52e7577cd443d3decefe",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "T01",
+      "title": "开场堆叠白卡",
+      "tags": [
+        "工具亮相",
+        "开场堆叠白卡"
+      ],
+      "usage": "示例「一个人 · 搭个 AI 团队」。可改文案与节奏。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "白橙模板",
+        "original_id": "T01",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《开场堆叠白卡》 T01 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/T01.jpg",
+      "audio": false,
+      "path": "templates/T01/Main.jsx",
+      "editable_source": "templates/T01/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.0,
+      "frames": 150,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/T01/params.json",
+      "player": "templates/T01/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/T01/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/T01/Main.jsx",
+          "bytes": 4423,
+          "sha256": "d73f1c5899d67ba5a16cb92e24c14fd96be47e75696737c31b20bc7c7207ab9e"
+        },
+        {
+          "path": "templates/T01/params.json",
+          "bytes": 3311,
+          "sha256": "d24b79f2595f59cda3f05f3ea182cb7e8c672fcb4989213e2afe8b2af0583603"
+        },
+        {
+          "path": "templates/T01/preview.html",
+          "bytes": 9349,
+          "sha256": "afae81cb30561297371fa08d0887a3629a8593c029d46e80b059b88e89b6807b"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/T01.jpg",
+          "bytes": 54382,
+          "sha256": "82b258b47cec10c6ebbc89ef2994c4ee661a1b716605ea3ca775f357f9d6b910"
+        }
+      ],
+      "sha256": "d73f1c5899d67ba5a16cb92e24c14fd96be47e75696737c31b20bc7c7207ab9e",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "T02",
+      "title": "章节白板与档位",
+      "tags": [
+        "选档与试用",
+        "章节白板与档位"
+      ],
+      "usage": "示例「选对 AI 分工方式」。可改文案与节奏。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "白橙模板",
+        "original_id": "T02",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《章节白板与档位》 T02 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/T02.jpg",
+      "audio": false,
+      "path": "templates/T02/Main.jsx",
+      "editable_source": "templates/T02/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.0,
+      "frames": 180,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/T02/params.json",
+      "player": "templates/T02/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/T02/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/T02/Main.jsx",
+          "bytes": 4384,
+          "sha256": "0d87a12722b6dc84be8efcec3ee5690c3d949d82e52b5766833f43beca34e2c7"
+        },
+        {
+          "path": "templates/T02/params.json",
+          "bytes": 4104,
+          "sha256": "5618216f7a4d13a29127942999ed9787f179f8e368e65a3dd647025cffffe1c8"
+        },
+        {
+          "path": "templates/T02/preview.html",
+          "bytes": 10071,
+          "sha256": "0bdf34799cb9b56e7fbb948c311371d1a70379fac5d5c069f43cae082a3b8ae7"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/T02.jpg",
+          "bytes": 45680,
+          "sha256": "47723c732ae6385e35e42bf22bdd741650f389b090e3d15cbc65a3d31b22cf2f"
+        }
+      ],
+      "sha256": "0d87a12722b6dc84be8efcec3ee5690c3d949d82e52b5766833f43beca34e2c7",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "T03",
+      "title": "观点对比盖章",
+      "tags": [
+        "观点对比",
+        "观点对比盖章"
+      ],
+      "usage": "示例「让 AI 写网页，先说什么？」。可改文案与节奏。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "白橙模板",
+        "original_id": "T03",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《观点对比盖章》 T03 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/T03.jpg",
+      "audio": false,
+      "path": "templates/T03/Main.jsx",
+      "editable_source": "templates/T03/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.0,
+      "frames": 180,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/T03/params.json",
+      "player": "templates/T03/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/T03/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/T03/Main.jsx",
+          "bytes": 4608,
+          "sha256": "567d1bcf298df5e3a1ccd9c13112df15b722976aeae174327952b3e05db8042c"
+        },
+        {
+          "path": "templates/T03/params.json",
+          "bytes": 3599,
+          "sha256": "bd7ca75ef89be9be599e7d8b57d465c3a5d55a8291b89e1d73e6432b9f84b31d"
+        },
+        {
+          "path": "templates/T03/preview.html",
+          "bytes": 9761,
+          "sha256": "8d742e08be571c6f3ab3d57d2771d58133d7a92fd523ffffd9aff6c251c88842"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/T03.jpg",
+          "bytes": 53434,
+          "sha256": "0bcc0149431a0713e77e9605011dd9518dd16970cac35696230a05e90c2b7a61"
+        }
+      ],
+      "sha256": "567d1bcf298df5e3a1ccd9c13112df15b722976aeae174327952b3e05db8042c",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "T04",
+      "title": "额度槽与双柱",
+      "tags": [
+        "额度换算",
+        "额度槽与双柱"
+      ],
+      "usage": "示例「同一个任务，额度用在哪？」。可改文案与节奏。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "白橙模板",
+        "original_id": "T04",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《额度槽与双柱》 T04 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/T04.jpg",
+      "audio": false,
+      "path": "templates/T04/Main.jsx",
+      "editable_source": "templates/T04/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.0,
+      "frames": 210,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/T04/params.json",
+      "player": "templates/T04/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/T04/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/T04/Main.jsx",
+          "bytes": 5904,
+          "sha256": "c289bb2e8f4b65a81d6cff8bc99dee7dd689764bf6ec6abfa3405b6a483d09fd"
+        },
+        {
+          "path": "templates/T04/params.json",
+          "bytes": 3794,
+          "sha256": "9cba689939c256041550d744ab5ccd76275cf31a61325168f794bff9ee383d42"
+        },
+        {
+          "path": "templates/T04/preview.html",
+          "bytes": 11211,
+          "sha256": "d6602db529c2fd3658f18b5963cf77510d3bbde047f7fd3c7fa06ccdfe10baf1"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/T04.jpg",
+          "bytes": 47115,
+          "sha256": "103a67fb149af3b6d1f4d17cdc00d9ccf905ab6c9244d650473895a0c1fa80b1"
+        }
+      ],
+      "sha256": "c289bb2e8f4b65a81d6cff8bc99dee7dd689764bf6ec6abfa3405b6a483d09fd",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "T05",
+      "title": "Agent分工与交付",
+      "tags": [
+        "分工协作",
+        "Agent分工与交付"
+      ],
+      "usage": "示例「一个报名页，三个 Agent 怎么分工？」。可改文案与节奏。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "白橙模板",
+        "original_id": "T05",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《Agent分工与交付》 T05 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/T05.jpg",
+      "audio": false,
+      "path": "templates/T05/Main.jsx",
+      "editable_source": "templates/T05/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.0,
+      "frames": 240,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/T05/params.json",
+      "player": "templates/T05/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/T05/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/T05/Main.jsx",
+          "bytes": 6460,
+          "sha256": "9827bbdcfb0377b88b1f7a5ff33c29077e80815fc0dda78eee5e3104e6ebc4cc"
+        },
+        {
+          "path": "templates/T05/params.json",
+          "bytes": 4389,
+          "sha256": "e2c46d1b28db400f9044867492fcf55f1afcb5e87040e426752f1c96d89dc008"
+        },
+        {
+          "path": "templates/T05/preview.html",
+          "bytes": 12443,
+          "sha256": "b6916a206084037156b88e4ee39e7fe7b7394ffe4ade97b92395bf24fb1c4b2c"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/T05.jpg",
+          "bytes": 60100,
+          "sha256": "081e38d2c638a611316dcf291156ac8cbd2ddfae62c0b0984712a364b3a86d5f"
+        }
+      ],
+      "sha256": "9827bbdcfb0377b88b1f7a5ff33c29077e80815fc0dda78eee5e3104e6ebc4cc",
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    },
+    {
+      "id": "T06",
+      "title": "截图配置总表",
+      "tags": [
+        "概览与回顾",
+        "截图配置总表"
+      ],
+      "usage": "示例「报名页分工清单」。可改文案与节奏。",
+      "source": {
+        "author": "XiaoYu-AI-Creater-Studio",
+        "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+        "collection": "白橙模板",
+        "original_id": "T06",
+        "basis": "项目自制图形与动画，未包含外部参考片。"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_license": "MIT",
+      "code_license_url": "https://opensource.org/license/mit",
+      "attribution": "《截图配置总表》 T06 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+      "preview": "preview/T06.jpg",
+      "audio": false,
+      "path": "templates/T06/Main.jsx",
+      "editable_source": "templates/T06/Main.jsx",
+      "type": "motion-graphic",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.0,
+      "frames": 240,
+      "fps": 30,
+      "layout": "全屏",
+      "parameters": "templates/T06/params.json",
+      "player": "templates/T06/preview.html",
+      "dependencies": [
+        "React",
+        "Remotion",
+        "中文字体"
+      ],
+      "changes": "品牌图标替换为自绘角色或数字。仅保留图形与必要参数，离线重新生成预览。预览图移除完整色彩配置段，未重新编码。",
+      "example": "用浏览器打开 templates/T06/preview.html，调整属性并保存 JSON。",
+      "example_override": {
+        "title": "示例"
+      },
+      "files": [
+        {
+          "path": "templates/T06/Main.jsx",
+          "bytes": 5374,
+          "sha256": "4eed8a61d6b2e8ac8b752251b59d7a242ea1d6ab982db4f1223fde636b8f3e33"
+        },
+        {
+          "path": "templates/T06/params.json",
+          "bytes": 4681,
+          "sha256": "1ecb70cc6bef67422e5f574584cd072fdbeb7908c69b8378a370fe295537d5da"
+        },
+        {
+          "path": "templates/T06/preview.html",
+          "bytes": 11606,
+          "sha256": "e3d4f670f6bebb272ff9d0e19ea930e00c43a9306ccaa877829b0a9ce658d70b"
+        },
+        {
+          "path": "player.js",
+          "bytes": 4319,
+          "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+        },
+        {
+          "path": "preview/T06.jpg",
+          "bytes": 67975,
+          "sha256": "f4b2d7937e5524de0f2529ecc50ef664d6d6dee8f200933d85222f923836b4c4"
+        },
+        {
+          "path": "templates/T06-R02/Main.jsx",
+          "bytes": 8536,
+          "sha256": "8a20de995450eefa2fecaf3b85083c157d1557c6fca2f6125b84ea26ebf8a56e"
+        },
+        {
+          "path": "templates/T06-R02/params.json",
+          "bytes": 5111,
+          "sha256": "c252aef4609218046bb0383e9323d678aa7e972835fea33a3a07067d907760fb"
+        },
+        {
+          "path": "templates/T06-R02/preview.html",
+          "bytes": 14985,
+          "sha256": "0671b2ba8883703bea0c95790cfdc7862497852f631414fa60cf1feb3643918d"
+        },
+        {
+          "path": "preview/T06-R02.jpg",
+          "bytes": 67437,
+          "sha256": "9a53272a35e4ffb90cd94ed29daf8f05e8a8b0f04a788e33444ecdf5013ded96"
+        }
+      ],
+      "sha256": "4eed8a61d6b2e8ac8b752251b59d7a242ea1d6ab982db4f1223fde636b8f3e33",
+      "alternates": [
+        {
+          "id": "T06-R02",
+          "title": "截图配置总表 · 插画分栏",
+          "tags": [
+            "概览与回顾",
+            "截图配置总表 · 插画分栏"
+          ],
+          "usage": "示例「报名页分工清单」。可改文案与节奏。",
+          "source": {
+            "author": "XiaoYu-AI-Creater-Studio",
+            "url": "https://github.com/2528078765/XiaoYu-AI-Creater-Studio",
+            "collection": "白橙模板",
+            "original_id": "T06 / R02",
+            "basis": "项目自制图形与动画，未包含外部参考片。"
+          },
+          "license": "CC-BY-4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "code_license": "MIT",
+          "code_license_url": "https://opensource.org/license/mit",
+          "attribution": "《截图配置总表 · 插画分栏》 T06-R02 © XiaoYu-AI-Creater-Studio · https://github.com/2528078765/XiaoYu-AI-Creater-Studio · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+          "modifications": "请保留署名、来源、许可链接与既有修改说明，并说明自己的改动。",
+          "preview": "preview/T06-R02.jpg",
+          "audio": false,
+          "path": "templates/T06-R02/Main.jsx",
+          "editable_source": "templates/T06-R02/Main.jsx",
+          "type": "motion-graphic",
+          "width": 1920,
+          "height": 1080,
+          "duration_seconds": 8.0,
+          "frames": 240,
+          "fps": 30,
+          "layout": "全屏",
+          "parameters": "templates/T06-R02/params.json",
+          "player": "templates/T06-R02/preview.html",
+          "dependencies": [
+            "React",
+            "Remotion",
+            "中文字体"
+          ],
+          "changes": "用数字替换三个图标，保留自绘 SVG 插画，移除音轨与工程绑定。预览图移除完整色彩配置段，未重新编码。",
+          "example": "用浏览器打开 templates/T06-R02/preview.html，调整属性并保存 JSON。",
+          "example_override": {
+            "title": "示例"
+          },
+          "files": [
+            {
+              "path": "templates/T06-R02/Main.jsx",
+              "bytes": 8536,
+              "sha256": "8a20de995450eefa2fecaf3b85083c157d1557c6fca2f6125b84ea26ebf8a56e"
+            },
+            {
+              "path": "templates/T06-R02/params.json",
+              "bytes": 5111,
+              "sha256": "c252aef4609218046bb0383e9323d678aa7e972835fea33a3a07067d907760fb"
+            },
+            {
+              "path": "templates/T06-R02/preview.html",
+              "bytes": 14985,
+              "sha256": "0671b2ba8883703bea0c95790cfdc7862497852f631414fa60cf1feb3643918d"
+            },
+            {
+              "path": "player.js",
+              "bytes": 4319,
+              "sha256": "a99ef7a0c37c2e17bd8943af5499272aa28450435cad7674b78041029c8c1f27"
+            },
+            {
+              "path": "preview/T06-R02.jpg",
+              "bytes": 67437,
+              "sha256": "9a53272a35e4ffb90cd94ed29daf8f05e8a8b0f04a788e33444ecdf5013ded96"
+            }
+          ],
+          "sha256": "8a20de995450eefa2fecaf3b85083c157d1557c6fca2f6125b84ea26ebf8a56e"
+        }
+      ],
+      "license_scope": {
+        "artwork": "CC-BY-4.0",
+        "implementation_and_docs": "MIT",
+        "notice": "LICENSE.md"
+      }
+    }
+  ]
+}

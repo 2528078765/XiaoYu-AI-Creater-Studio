@@ -1,0 +1,209 @@
+{
+  "name": "T02 章节白板与档位",
+  "type": "motion-graphic",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 180,
+  "seconds": 6.0,
+  "properties": [
+    {
+      "key": "title",
+      "label": "章节标题",
+      "defaultValue": "选对 AI 分工方式",
+      "type": "text"
+    },
+    {
+      "key": "stepA",
+      "label": "步骤一",
+      "defaultValue": "定需求",
+      "type": "text"
+    },
+    {
+      "key": "stepB",
+      "label": "步骤二",
+      "defaultValue": "选分工",
+      "type": "text"
+    },
+    {
+      "key": "stepC",
+      "label": "步骤三",
+      "defaultValue": "看结果",
+      "type": "text"
+    },
+    {
+      "key": "num",
+      "label": "章节号",
+      "defaultValue": "02",
+      "type": "text"
+    },
+    {
+      "key": "a",
+      "label": "档位一",
+      "defaultValue": "单点提问",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "档位二",
+      "defaultValue": "两人接力",
+      "type": "text"
+    },
+    {
+      "key": "c",
+      "label": "档位三",
+      "defaultValue": "并行协作",
+      "type": "text"
+    },
+    {
+      "key": "x",
+      "label": "场景一",
+      "defaultValue": "改一句标题",
+      "type": "text"
+    },
+    {
+      "key": "y",
+      "label": "场景二",
+      "defaultValue": "写完再校对",
+      "type": "text"
+    },
+    {
+      "key": "z",
+      "label": "场景三",
+      "defaultValue": "同时做图和网页",
+      "type": "text"
+    },
+    {
+      "key": "active",
+      "label": "步骤 1–3",
+      "type": "number",
+      "defaultValue": 2
+    },
+    {
+      "key": "pick",
+      "label": "档位 1–3",
+      "type": "number",
+      "defaultValue": 2
+    },
+    {
+      "key": "enter",
+      "label": "白板出现",
+      "type": "number",
+      "defaultValue": 0.06
+    },
+    {
+      "key": "lift",
+      "label": "上移",
+      "type": "number",
+      "defaultValue": 1.22
+    },
+    {
+      "key": "one",
+      "label": "第一档",
+      "type": "number",
+      "defaultValue": 1.95
+    },
+    {
+      "key": "two",
+      "label": "第二档",
+      "type": "number",
+      "defaultValue": 2.58
+    },
+    {
+      "key": "three",
+      "label": "第三档",
+      "type": "number",
+      "defaultValue": 3.21
+    },
+    {
+      "key": "focus",
+      "label": "聚焦",
+      "type": "number",
+      "defaultValue": 4.08
+    },
+    {
+      "key": "seconds",
+      "label": "总时长（秒）",
+      "type": "number",
+      "defaultValue": 6
+    },
+    {
+      "key": "font",
+      "label": "字体",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "transparentBackground",
+      "label": "透明背景",
+      "defaultValue": false,
+      "type": "boolean"
+    },
+    {
+      "key": "bgLight",
+      "label": "暖白底",
+      "defaultValue": "#F5F2EB",
+      "type": "color"
+    },
+    {
+      "key": "surfaceWhite",
+      "label": "白卡",
+      "defaultValue": "#FFFFFF",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream",
+      "label": "米白",
+      "defaultValue": "#F7F6F2",
+      "type": "color"
+    },
+    {
+      "key": "surfaceCream3D",
+      "label": "厚卡",
+      "defaultValue": "#EFECE6",
+      "type": "color"
+    },
+    {
+      "key": "edge",
+      "label": "纸边",
+      "defaultValue": "#C9C4BA",
+      "type": "color"
+    },
+    {
+      "key": "accentOrange",
+      "label": "强调橙",
+      "defaultValue": "#EE6B2F",
+      "type": "color"
+    },
+    {
+      "key": "accentOrangeDeep",
+      "label": "深橙",
+      "defaultValue": "#D9541E",
+      "type": "color"
+    },
+    {
+      "key": "textDark",
+      "label": "正文",
+      "defaultValue": "#1A1C20",
+      "type": "color"
+    },
+    {
+      "key": "textMuted",
+      "label": "次要字",
+      "defaultValue": "#64605B",
+      "type": "color"
+    },
+    {
+      "key": "grid",
+      "label": "细网格",
+      "defaultValue": "#E9E5DD",
+      "type": "color"
+    },
+    {
+      "key": "shade",
+      "label": "阴影",
+      "defaultValue": "#795638",
+      "type": "color"
+    }
+  ]
+}

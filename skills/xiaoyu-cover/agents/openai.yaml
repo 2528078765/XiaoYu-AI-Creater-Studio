@@ -1,0 +1,4 @@
+interface:
+  display_name: "XiaoYu-Cover"
+  short_description: "提取成片证据与主视觉，完成双比例封面检查和分端文案交接"
+  default_prompt: "用 $xiaoyu-cover 按成片给出两种比例的封面构图和本地投稿文案。"

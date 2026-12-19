@@ -1,0 +1,4 @@
+interface:
+  display_name: "XiaoYu-Media"
+  short_description: "按观众需要看见的内容找素材，规划不遮操作与证据的插入时机"
+  default_prompt: "用 $xiaoyu-media 为这段讲解挑选有来源的辅助画面，标明何时切回。"

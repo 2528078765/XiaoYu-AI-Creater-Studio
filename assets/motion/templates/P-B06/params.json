@@ -1,0 +1,59 @@
+{
+  "name": "P-B06 三个痛点收成工具",
+  "type": "motion-graphic",
+  "width": 650,
+  "height": 680,
+  "fps": 60,
+  "frames": 749,
+  "seconds": 12.483333333333333,
+  "properties": [
+    {
+      "key": "font",
+      "label": "font",
+      "defaultValue": "Noto Sans SC",
+      "type": "font"
+    },
+    {
+      "key": "accent",
+      "label": "accent",
+      "defaultValue": "#ed6327",
+      "type": "color"
+    },
+    {
+      "key": "ink",
+      "label": "ink",
+      "defaultValue": "#161d28",
+      "type": "color"
+    },
+    {
+      "key": "a",
+      "label": "a",
+      "defaultValue": "项目多",
+      "type": "text"
+    },
+    {
+      "key": "b",
+      "label": "b",
+      "defaultValue": "窗口多",
+      "type": "text"
+    },
+    {
+      "key": "c",
+      "label": "c",
+      "defaultValue": "来回切换",
+      "type": "text"
+    },
+    {
+      "key": "title",
+      "label": "title",
+      "defaultValue": "工具名",
+      "type": "text"
+    },
+    {
+      "key": "sub",
+      "label": "sub",
+      "defaultValue": "统一查看",
+      "type": "text"
+    }
+  ]
+}

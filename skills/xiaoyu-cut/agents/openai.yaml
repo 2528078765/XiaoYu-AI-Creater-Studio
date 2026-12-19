@@ -1,0 +1,4 @@
+interface:
+  display_name: "XiaoYu-Cut"
+  short_description: "为重录口播和操作录屏选择自然的一遍，保住气口与关键证据"
+  default_prompt: "用 $xiaoyu-cut 分析这期原片的重复和气口，先交可退回的粗剪与灰区。"
