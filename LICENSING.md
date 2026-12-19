@@ -1,7 +1,14 @@
 # 使用与署名
 
 - 原创代码、技能、岗位模板、合成文字案例和配套文档适用 [MIT](LICENSE)。分发时保留完整版权及许可文字。详见 [MIT 许可](https://opensource.org/license/mit)。
-- 只有在 `assets/b-roll/` 或 `assets/motion/` 下且在随附清单中逐项明确标为原创、可再许可的 B-roll 和 MG 作品，适用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（[法律文本](https://creativecommons.org/licenses/by/4.0/legalcode)）。这包括预览图、视频、交互演示和模板中原创的美术与动作。渲染脚本、HTML、JS、着色器、JSX 中的程序实现和参数结构按各包 LICENSE-MIT.txt 许可。同一模板转发时请同时保留两类许可。素材随安装迁移后仍按原清单识别。未登记的文件、用户导入的素材或外部链接不享有这项授权。
+- 只有在 `assets/b-roll/`、`assets/motion/` 下且在随附清单中逐项明确标为原创、可再许可的 B-roll 和 MG 作品，以及由上述原创作品直接派生、放在 `docs/showcase/` 下的展示动图，适用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（[法律文本](https://creativecommons.org/licenses/by/4.0/legalcode)）。这包括预览图、展示 GIF、视频、交互演示和模板中原创的美术与动作。渲染脚本、HTML、JS、着色器、JSX 中的程序实现和参数结构按各包 LICENSE-MIT.txt 许可。同一模板转发时请同时保留两类许可。素材随安装迁移后仍按原清单识别。未登记的文件、用户导入的素材或外部链接不享有这项授权。
+- `docs/showcase/` 展示动图清单与来源素材编号（全部按 CC BY 4.0 许可，无音轨、无第三方嵌入色彩配置或私有路径元数据）：
+  - `docs/showcase/mg-t05-agent-workflow.gif`：源自 `assets/motion/` 模板 `T05`（《Agent分工与交付》），从离线预览逐帧采样并缩编为 576×324、12 fps 动图。
+  - `docs/showcase/mg-t03-contrast-stamp.gif`：源自 `assets/motion/` 模板 `T03`（《观点对比盖章》），从离线预览逐帧采样并缩编为 576×324、12 fps 动图。
+  - `docs/showcase/mg-t04-quota-bars.gif`：源自 `assets/motion/` 模板 `T04`（《额度槽与双柱》），从离线预览逐帧采样并缩编为 576×324、12 fps 动图。
+  - `docs/showcase/mg-m06-local-cloud.gif`：源自 `assets/motion/` 模板 `M06`（《本地与云端协作》），从离线预览逐帧采样并缩编为 576×324、12 fps 动图。
+  - `docs/showcase/broll-b17-ai-chip.gif`：源自 `assets/b-roll/` 镜头 `B17`（《芯片上电与数据传输》），截取 0.6–2.6 秒并缩编为 480×270、12 fps 动图。
+  - `docs/showcase/broll-b21-nighttide.gif`：源自 `assets/b-roll/` 镜头 `B21`（《夜航》），截取 6.2–8.4 秒并缩编为 480×270、12 fps 动图。
 - 署名时沿用清单给出的作者、作品名、版权和来源，保留许可链接、提供的声明与既有改动说明，标明本次修改，勿暗示作者代言。下面的示例请替换括号内的信息。
 
 > 《会员抽屉开合》 B01 © [XiaoYu-AI-Creater-Studio](https://github.com/2528078765/XiaoYu-AI-Creater-Studio)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原版移除音轨和容器中的附加信息，渲染改为外部依赖和本机字体名。本次另改为竖屏并裁去前两秒。
